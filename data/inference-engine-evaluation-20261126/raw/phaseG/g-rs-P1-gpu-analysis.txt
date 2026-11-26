@@ -1,0 +1,13 @@
+tokens=1527 wall median 12377 us, mean 13372 us, closure 1.000
+Komponente            krit. Pfad us  Anteil  Kernelzeit us
+wait_cpu_experts               3467   25.9%           3474
+gdn                            3322   24.8%           3932
+routed_gpu                     1626   12.2%           1717
+head                           1334   10.0%           1334
+attention                       901    6.7%            964
+gpu_idle                        815    6.1%              0
+transfer_only                   715    5.3%              0
+router                          515    3.8%            729
+shared                          451    3.4%            749
+norm_other                      227    1.7%            231
+Kernel/Token 714, Kopien/Token 17.2, H2D 7.05 MB, D2H 0.0 kB, Kopierzeit 715 us

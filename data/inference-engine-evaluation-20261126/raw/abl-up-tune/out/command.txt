@@ -1,0 +1,1 @@
+build/bin/llama-server -m /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf -ngl 99 -ncmoe 40 -fa on -t 10 -b 1024 -ub 1024 -c 32768 -np 1 -lm dio --fit off

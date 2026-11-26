@@ -168,10 +168,12 @@ the per-request results it was computed from.
 | Quant formats as a transport problem | `tensor-transport-20261125/` |
 | Prefetching experts | `prefill-ueberlappung-20261125/` |
 | Restarting in five seconds: experts in a memfd | `schnelleres-laden-20261126/` |
+| Other engines on the same card: PolyStrata 1.6–1.9× decode, exact | `inference-engine-evaluation-20261126/` |
+| Server-side sampling: tool test and screenshots after the deploy | `kontrolle-sampling-2026-11-26/`, `vision-sampling-2026-11-26/` |
 
 Glossary for file names: *auswertung* = evaluation, *lauf* = run, *roh* = raw, *kalt/warm* = cold/warm page
 cache, *dauer* = duration, *stabilitaet* = stability, *nachtest* = follow-up test, *bild* = image,
-*an/aus* = on/off, *reihe* = series.
+*an/aus* = on/off, *reihe* = series, *uebersicht* = overview, *kontrolle* = check, *vergleich* = comparison.
 
 ## License
 

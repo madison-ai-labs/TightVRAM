@@ -1,0 +1,43 @@
+Basis 12.172 ms/Token (Streuung der 4 Basisblöcke 0.072); k = 53.0 us
+Bed.     ms/Tok  dT us H2D GB/s  lat50 Upl/Tok Miss/Tok IMC rd    wr    io cpuGB/s
+base     12.072   -100     0.00  0.000     0.0     51.9  11.27  2.50  2.56    0.00
+base2    12.135    -37     0.00  0.000     0.0     53.2  11.33  2.50  2.54    0.00
+base3    12.230     58     0.00  0.000     0.0     53.4  11.47  2.52  2.58    0.00
+base4    12.250     78     0.00  0.000     0.0     52.5  11.31  2.48  2.54    0.00
+cpu2     14.679   2507     0.00  0.000     0.0     55.1  24.90  2.26  2.28   18.98
+cpu4     17.687   5515     0.00  0.000     0.0     52.8  27.68  1.83  1.53   23.00
+cpu8     23.357  11185     0.00  0.000     0.0     52.3  26.68  2.20  1.28   26.68
+r1L      12.175      3     1.00  0.159     6.3     51.7  12.18  2.53  3.62    0.00
+r1S      12.214     42     1.00  0.159     6.4     52.3  12.30  2.52  3.60    0.00
+r2L      12.613    441     2.00  0.158    13.1     54.9  13.30  2.57  4.66    0.00
+r2S      12.359    188     2.00  0.159    12.9     52.4  13.23  2.51  4.63    0.00
+r4L      12.707    535     4.00  0.158    26.5     52.9  15.23  2.57  6.75    0.00
+r4S      12.952    780     4.00  0.159    27.0     57.3  15.31  2.48  6.72    0.00
+r6L      12.869    697     6.00  0.158    40.2     50.6  16.88  2.52  8.86    0.00
+r6S      13.114    942     6.00  0.159    41.0     54.4  17.26  2.47  8.86    0.00
+r8L      13.655   1483     8.00  0.159    56.9     56.5  19.04  2.54 10.74    0.00
+r8S      13.425   1253     8.00  0.159    55.9     54.0  19.00  2.47 10.78    0.00
+rmaxL    13.547   1375     9.59  0.158    67.7     54.7  19.27  2.55 11.02    0.00
+rmaxS    13.314   1143     9.63  0.158    66.8     52.2  19.06  2.45 11.06    0.00
+
+σ je Rate: σ_DRAM = (dT_L - dT_S)/(Upl·k), σ_PCIe = dT_S/(Upl·k), σ_ges = dT_L/(Upl·k)
+  r1   Upl/Tok   6.4  σ_ges  0.010  σ_PCIe  0.125  σ_DRAM -0.115
+  r2   Upl/Tok  13.0  σ_ges  0.639  σ_PCIe  0.272  σ_DRAM  0.367
+  r4   Upl/Tok  26.7  σ_ges  0.378  σ_PCIe  0.551  σ_DRAM -0.173
+  r6   Upl/Tok  40.6  σ_ges  0.324  σ_PCIe  0.438  σ_DRAM -0.114
+  r8   Upl/Tok  56.4  σ_ges  0.496  σ_PCIe  0.419  σ_DRAM  0.077
+  rmax Upl/Tok  67.2  σ_ges  0.386  σ_PCIe  0.321  σ_DRAM  0.065
+  Fit groß (DRAM) : dT =  22.59 us/Upload +    -36 us, R² = 0.908  -> σ = 0.426
+  Fit klein (L3)  : dT =  19.62 us/Upload +     37 us, R² = 0.887  -> σ = 0.370
+  Fit Differenz   : dT =   2.97 us/Upload +    -73 us, R² = 0.089  -> σ = 0.056
+
+S2 Lastgenerator allein vs. während Decode (GB/s, lat p50 ms):
+  r1L    allein   1.00 / 0.157  Decode   1.00 / 0.159  IMC allein rd 1.04 io 1.03
+  r1S    allein   1.00 / 0.157  Decode   1.00 / 0.159  IMC allein rd 1.04 io 1.03
+  r4L    allein   4.00 / 0.157  Decode   4.00 / 0.158  IMC allein rd 4.14 io 4.13
+  r4S    allein   4.00 / 0.158  Decode   4.00 / 0.159  IMC allein rd 4.14 io 4.13
+  r8L    allein   8.00 / 0.157  Decode   8.00 / 0.159  IMC allein rd 8.27 io 8.26
+  r8S    allein   8.00 / 0.157  Decode   8.00 / 0.159  IMC allein rd 8.27 io 8.26
+  rmaxL  allein  11.90 / 0.157  Decode   9.59 / 0.158  IMC allein rd 12.30 io 12.29
+  rmaxS  allein  11.88 / 0.157  Decode   9.63 / 0.158  IMC allein rd 12.28 io 12.27
+  idle IMC rd 0.03 wr 0.05 io 0.00

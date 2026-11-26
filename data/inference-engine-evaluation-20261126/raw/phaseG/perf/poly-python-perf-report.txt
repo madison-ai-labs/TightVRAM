@@ -1,0 +1,60 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 66  of event 'cpu/cycles/P'
+# Event count (approx.): 188095112
+#
+# Overhead  Command          Shared Object      Symbol                                   
+# ........  ...............  .................  .........................................
+#
+    14.76%  Thread-15 (proc  python3.14         [.] _PyEval_EvalFrameDefault
+            |
+            ---_PyEval_EvalFrameDefault
+               0x58cce4
+               0x5edd80
+               _PyEval_EvalFrameDefault
+               0x58cce4
+               |          
+               |--14.22%--0x5ede9a
+               |          0x70f083
+               |          _PyEval_EvalFrameDefault
+               |          0x58cce4
+               |          0x5ede9a
+               |          0x70d445
+               |          0x67808c
+               |          0x7e39e72a3dba
+               |          0x7e39e733758c
+               |          
+                --0.53%--0x5eddeb
+                          0x5a58fd
+                          _PyEval_EvalFrameDefault
+                          0x5cc4d4
+                          0x5c8e04
+                          PySequence_List
+                          0x5e9b88
+                          _PyEval_EvalFrameDefault
+                          0x58cce4
+                          0x5eddeb
+                          0x5a58fd
+                          _PyEval_EvalFrameDefault
+                          0x58cce4
+                          0x5eddeb
+                          0x5a58fd
+                          _PyEval_EvalFrameDefault
+                          0x58cce4
+                          0x5edd80
+                          _PyEval_EvalFrameDefault
+                          0x58cce4
+                          0x5ede9a
+                          0x70f083
+                          _PyEval_EvalFrameDefault
+                          0x58cce4
+                          0x5ede9a
+                          0x70d445
+                          0x67808c
+                          0x7e39e72a3dba
+                          0x7e39e733758c
+    13.41%  Thread-4 (_loop  [kernel.kallsyms]  [k] osDevReadReg032
+            |

@@ -1,0 +1,42 @@
+# HELP strata_up 1 when a model is loaded and not loading.
+# TYPE strata_up gauge
+strata_up 1
+# HELP strata_slots Requests generated at once (--parallel).
+# TYPE strata_slots gauge
+strata_slots 1
+# HELP strata_busy Replies being generated.
+# TYPE strata_busy gauge
+strata_busy 0
+# HELP strata_waiting Requests being read, generated or queued.
+# TYPE strata_waiting gauge
+strata_waiting 0
+# HELP strata_uptime_seconds Seconds since the server started.
+# TYPE strata_uptime_seconds counter
+strata_uptime_seconds 43
+# HELP strata_requests_total Chat requests answered since start.
+# TYPE strata_requests_total counter
+strata_requests_total 9
+# HELP strata_prompt_tokens_total Prompt tokens of answered requests.
+# TYPE strata_prompt_tokens_total counter
+strata_prompt_tokens_total 6623
+# HELP strata_cached_prompt_tokens_total Prompt tokens reused from earlier requests.
+# TYPE strata_cached_prompt_tokens_total counter
+strata_cached_prompt_tokens_total 20
+# HELP strata_completion_tokens_total Reply tokens of answered requests.
+# TYPE strata_completion_tokens_total counter
+strata_completion_tokens_total 1796
+# HELP strata_vram_used_bytes Device memory in use.
+# TYPE strata_vram_used_bytes gauge
+strata_vram_used_bytes 7781416960
+# HELP strata_vram_total_bytes Device memory in total.
+# TYPE strata_vram_total_bytes gauge
+strata_vram_total_bytes 8219852800
+# HELP strata_ram_cap_bytes Host RAM cap (total minus margin, or --max-ram).
+# TYPE strata_ram_cap_bytes gauge
+strata_ram_cap_bytes 32403615744
+# HELP strata_expert_hits_total Routed experts found on the GPU since the model loaded.
+# TYPE strata_expert_hits_total counter
+strata_expert_hits_total 409054
+# HELP strata_expert_misses_total Routed experts computed on the CPU since the model loaded.
+# TYPE strata_expert_misses_total counter
+strata_expert_misses_total 194146

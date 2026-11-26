@@ -1,0 +1,46 @@
+{
+ "erstellt": "Phase F3b, nach dem ersten Validierungslauf (v2 verfehlt), VOR dem Holdout-Lauf. rs-serve-v21 = Politik nach Code korrigiert (Pools, settle, reset_counts). Kostenmodell unverändert (Fit 'alle').",
+ "kriterium": "Treffer ±3 Pkt, Decode t/s ±7 % (Median n=2)",
+ "punkte": {
+  "32768:agent-quelltext": {
+   "v21": {
+    "hit": 0.6892,
+    "tps": 52.17
+   },
+   "v2": {
+    "hit": 0.6323,
+    "tps": 49.76
+   }
+  },
+  "32768:doku-deutsch": {
+   "v21": {
+    "hit": 0.7434,
+    "tps": 54.58
+   },
+   "v2": {
+    "hit": 0.6634,
+    "tps": 50.95
+   }
+  },
+  "131072:agent-quelltext": {
+   "v21": {
+    "hit": 0.506,
+    "tps": 45.12
+   },
+   "v2": {
+    "hit": 0.4861,
+    "tps": 44.47
+   }
+  },
+  "131072:doku-deutsch": {
+   "v21": {
+    "hit": 0.568,
+    "tps": 47.19
+   },
+   "v2": {
+    "hit": 0.5292,
+    "tps": 45.82
+   }
+  }
+ }
+}

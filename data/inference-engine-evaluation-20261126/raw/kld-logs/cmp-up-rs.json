@@ -1,0 +1,52 @@
+chunk 1/36
+chunk 2/36
+chunk 3/36
+chunk 4/36
+chunk 5/36
+chunk 6/36
+chunk 7/36
+chunk 8/36
+chunk 9/36
+chunk 10/36
+chunk 11/36
+chunk 12/36
+chunk 13/36
+chunk 14/36
+chunk 15/36
+chunk 16/36
+chunk 17/36
+chunk 18/36
+chunk 19/36
+chunk 20/36
+chunk 21/36
+chunk 22/36
+chunk 23/36
+chunk 24/36
+chunk 25/36
+chunk 26/36
+chunk 27/36
+chunk 28/36
+chunk 29/36
+chunk 30/36
+chunk 31/36
+chunk 32/36
+chunk 33/36
+chunk 34/36
+chunk 35/36
+chunk 36/36
+{
+ "chunks": 36,
+ "tokens": 9180,
+ "kl_mean": 0.00621392756043416,
+ "kl_p50": 0.0026693609022168524,
+ "kl_p95": 0.021455348173153754,
+ "kl_p99": 0.0575491359976465,
+ "kl_max": 0.609785210410907,
+ "kl_sem": 0.00015206224913626715,
+ "top1_agree": 0.9606753812636165,
+ "top5_overlap": 0.9493246187363834,
+ "a_top1_in_b_top5": 0.9997821350762527,
+ "ppl_a": 9.610951565629492,
+ "ppl_b": 9.629680345835734,
+ "ln_ppl_b_over_a": 0.0019467953243546
+}

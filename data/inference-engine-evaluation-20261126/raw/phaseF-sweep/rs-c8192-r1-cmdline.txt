@@ -1,0 +1,1 @@
+~/src/iee/rustingstrata-target/release/rustingstrata serve --model /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf --gpu --backend cuda --device 0 --addr 127.0.0.1:8092 --ctx 8192 --kv f16 --mtp 0 --parallel 1 --threads 10 --vram-margin 512 --cache-ram 1024 

@@ -1,0 +1,35 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/kontrolle-tools/tool-test.py",
+ "profil": "coding",
+ "profile_hash_erwartet": "a20ddae484ef",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "version: 0.9.0-dev (build 12156, commit 45b6604b2)",
+ "exe": "/opt/llama.cpp/b12156-45b6604b2-pf/llama-server",
+ "beginn": "2026-11-26T12:31:58+01:00",
+ "ende": "2026-11-26T12:46:30+01:00",
+ "vorher": {
+  "profil": "coding",
+  "profile_hash": "a20ddae484efb1dbb13124d590c0e3022198a1388c3b93200f1f3d01b405c361",
+  "pid": 421444,
+  "seit": "Thu 2026-11-26 12:31:26 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "nachher": {
+  "profil": "coding",
+  "profile_hash": "a20ddae484efb1dbb13124d590c0e3022198a1388c3b93200f1f3d01b405c361",
+  "pid": 421444,
+  "seit": "Thu 2026-11-26 12:31:26 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "fertig": true,
+ "grund": null
+}

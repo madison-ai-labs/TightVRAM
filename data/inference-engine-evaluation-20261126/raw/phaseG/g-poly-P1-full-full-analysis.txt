@@ -1,0 +1,24 @@
+g-poly-P1-full-trace.389064.tsv tokens=1013 wall median 12704 us mean 13040 us
+host-blockierende Driver-Aufrufe (Synchronize, sync Memcpy): 0 us/Token
+Kopien je Token: Art Quelle Aufruf | Anzahl | Bytes | GPU-us
+  H2D pinned async | 21.9 | 42384.7 kB | 3816
+  D2H device async | 1.1 | 2022.0 kB | 218
+  D2H device cudaGraphLaunch_v10000 | 1.0 | 0.0 kB | 2
+Syncs je Token (CUPTI Synchronization): Typ | Anzahl | us
+  event | 82.7 | 7695
+  stream | 3.0 | 1463
+  stream-wait | 38.3 | 31
+API je Token (Top 14 nach Zeit): Art Name | Anzahl | us
+  R cudaEventSynchronize_v3020 | 40.0 | 7682
+  R cudaStreamSynchronize_v3020 | 3.0 | 1464
+  R cudaGraphLaunch_v10000 | 121.0 | 1266
+  R cudaLaunchKernel_v7000 | 280.9 | 1023
+  R cudaMemcpyAsync_v3020 | 23.0 | 133
+  R cudaEventRecord_v3020 | 88.5 | 79
+  R cudaEventQuery_v3020 | 61.0 | 51
+  R cudaStreamWaitEvent_v3020 | 38.3 | 51
+  R cudaGetLastError_v3020 | 175.7 | 18
+Driver-Aufrufe je Thread: tid | Anzahl | us
+  ('R', 4022325248) | 684.0 | 11352
+  ('R', 2784964608) | 142.7 | 403
+  ('R', 2776571904) | 4.6 | 13

@@ -1,0 +1,9 @@
+# H4c-Wiederholung 2026-11-26 12:28, Messfenster 20261126-122753-36c3; IDs raw/phaseG/poly-chat-ids-nothink.txt (78 Token, enable_thinking=False)
+poly n=64 rep=1 wall=13.171552140 exit=0
+poly n=576 rep=1 wall=16.200247696 exit=0
+poly n=64 rep=2 wall=9.726662563 exit=0
+poly n=576 rep=2 wall=15.319048467 exit=0
+n576-r1: prompt 78 tokens 227.4 tok/s, generated 576 tokens 74.18 tok/s (length); experts from VRAM 91.6%, CPU experts 1.8 ms/token, router wait 8.1 ms/token, 2189 experts swapped into VRAM, 13495 experts uploaded ahead for 13378 uses
+n576-r2: prompt 78 tokens 227.5 tok/s, generated 576 tokens 74.15 tok/s (length); experts from VRAM 91.7%, CPU experts 1.8 ms/token, router wait 8.2 ms/token, 2167 experts swapped into VRAM, 13562 experts uploaded ahead for 13457 uses
+n64-r1: prompt 78 tokens 218.6 tok/s, generated 64 tokens 61.84 tok/s (length); experts from VRAM 74.8%, CPU experts 2.7 ms/token, router wait 4.7 ms/token, 936 experts swapped into VRAM, 1990 experts uploaded ahead for 1961 uses
+n64-r2: prompt 78 tokens 226.2 tok/s, generated 64 tokens 64.44 tok/s (length); experts from VRAM 74.8%, CPU experts 2.5 ms/token, router wait 4.7 ms/token, 940 experts swapped into VRAM, 1978 experts uploaded ahead for 1938 uses

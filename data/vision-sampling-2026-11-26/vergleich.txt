@@ -1,0 +1,24 @@
+code-1280.jpg
+  11-11 T0   : probes 6/9 cer 1.7% zeile 1.7% tok 364 stop
+  11-26 Card1: probes 6/9 cer 1.0% zeile 1.1% tok 363 stop
+  11-26 Card2: probes 7/9 cer 0.9% zeile 1.0% tok 414 stop
+diagramm-1280.jpg
+  11-11 T0   : probes 10/10 cer 50.8% zeile 0.0% tok 96 stop
+  11-26 Card1: probes 10/10 cer 50.8% zeile 0.0% tok 96 stop
+  11-26 Card2: probes 10/10 cer 50.8% zeile 0.0% tok 96 stop
+fehler-1280.jpg
+  11-11 T0   : probes 8/8 cer 0.3% zeile 0.3% tok 756 stop
+  11-26 Card1: probes 6/8 cer 0.6% zeile 0.6% tok 780 stop
+  11-26 Card2: probes 8/8 cer 0.3% zeile 0.3% tok 755 stop
+leiter-1280.jpg
+  11-11 T0   : probes 31/48 cer 1.8% zeile 1.2% tok 1425 stop leiter 31/48
+  11-26 Card1: probes 32/48 cer 1.9% zeile 1.3% tok 1424 stop leiter 32/48
+  11-26 Card2: probes 29/48 cer 2.0% zeile 1.4% tok 1423 stop leiter 29/48
+tabelle-1280.jpg
+  11-11 T0   : probes 10/10 cer 2.9% zeile 0.0% tok 654 stop
+  11-26 Card1: probes 10/10 cer 10.0% zeile 67.4% tok 667 stop
+  11-26 Card2: probes 10/10 cer 2.9% zeile 0.0% tok 654 stop
+webseite-1280.jpg
+  11-11 T0   : probes 8/8 cer 6.6% zeile 0.2% tok 332 stop
+  11-26 Card1: probes 8/8 cer 6.6% zeile 0.2% tok 332 stop
+  11-26 Card2: probes 8/8 cer 7.1% zeile 49.4% tok 312 stop

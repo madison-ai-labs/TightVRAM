@@ -1,0 +1,7 @@
+prompt 76 tokens 217.2 tok/s, generated 576 tokens 66.41 tok/s (length); experts from VRAM 86.3%, CPU experts 3.1 ms/token, router wait 8.1 ms/token, 2758 experts swapped into VRAM, 17297 experts uploaded ahead for 17158 uses, 0 left out, 0 of 0 guessed tokens right
+prompt 76 tokens 221.6 tok/s, generated 576 tokens 66.49 tok/s (length); experts from VRAM 86.0%, CPU experts 3.1 ms/token, router wait 8.2 ms/token, 2824 experts swapped into VRAM, 17516 experts uploaded ahead for 17377 uses, 0 left out, 0 of 0 guessed tokens right
+prompt 76 tokens 206.2 tok/s, generated 64 tokens 54.86 tok/s (length); experts from VRAM 66.9%, CPU experts 3.8 ms/token, router wait 4.8 ms/token, 1386 experts swapped into VRAM, 2299 experts uploaded ahead for 2246 uses, 0 left out, 0 of 0 guessed tokens right
+prompt 76 tokens 220.3 tok/s, generated 64 tokens 52.25 tok/s (length); experts from VRAM 66.5%, CPU experts 4.1 ms/token, router wait 4.7 ms/token, 1388 experts swapped into VRAM, 2305 experts uploaded ahead for 2267 uses, 0 left out, 0 of 0 guessed tokens right
+[12:09:22] worker busy 4733.5 µs/token, worker stalls 0
+[12:10:15] worker busy 6003.1 µs/token, worker stalls 0
+[12:09:50] worker busy 7805.5 µs/token, worker stalls 0

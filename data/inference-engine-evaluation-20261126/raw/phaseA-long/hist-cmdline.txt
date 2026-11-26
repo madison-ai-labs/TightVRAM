@@ -1,0 +1,1 @@
+/opt/llama.cpp/b12156-45b6604b2-pf/llama-server -m /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf -ngl 99 -ncmoe 40 -fa on -t 10 -b 4096 -ub 4096 -c 131072 -np 1 --fit off --cache-ram 4096 --load-mode dio --mmproj /path/to/models/Qwen3.6-35B-A3B-mmproj-F16.gguf --no-mmproj-offload --host 127.0.0.1 --port 8090 --no-webui 

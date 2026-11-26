@@ -1,0 +1,60 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 12K of event 'cpu/cycles/P'
+# Event count (approx.): 95994522784
+#
+# Overhead  Command          Shared Object         Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+# ........  ...............  ....................  .................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+#
+    23.66%  strata-experts-  rustingstrata         [.] rusting_strata::cpu_moe::avx2::dot_q4k
+            |          
+             --23.64%--rusting_strata::cpu_moe::avx2::dot_q4k
+    19.51%  rustingstrata    rustingstrata         [.] <rusting_strata::cuda::Gpu as rusting_strata::backend::Backend>::dtoh
+            |
+            ---<rusting_strata::cuda::Gpu as rusting_strata::backend::Backend>::dtoh
+               0x1
+    14.64%  strata-experts-  rustingstrata         [.] rusting_strata::cpu_moe::avx2::dot_q5k
+            |          
+             --14.63%--rusting_strata::cpu_moe::avx2::dot_q5k
+    10.46%  strata-experts-  rustingstrata         [.] <rayon_core::thread_pool::ThreadPool>::install::<<rusting_strata::cpu_worker::CpuWorker>::new::{closure#3}::{closure#0}, ()>::{closure#0}
+            |
+            ---<rayon_core::thread_pool::ThreadPool>::install::<<rusting_strata::cpu_worker::CpuWorker>::new::{closure#3}::{closure#0}, ()>::{closure#0}
+               |          
+               |--4.96%--0x620769ce1810
+               |          
+               |--0.89%--0x62077605e3d0
+               |          
+               |--0.86%--0x620766009440
+               |          
+               |--0.82%--0x620761b7b3c0
+               |          
+               |--0.80%--0x62076df5e420
+               |          
+               |--0.74%--0x62076600ac40
+               |          
+               |--0.73%--0x6207621fa1c0
+               |          
+                --0.66%--0x62077605d000
+     4.43%  strata-experts-  rustingstrata         [.] rayon::iter::plumbing::bridge_producer_consumer::helper::<rayon::iter::enumerate::EnumerateProducer<rayon::slice::chunks::ChunksMutProducer<f32>>, rayon::iter::map_with::MapInitConsumer<rayon::iter::noop::NoopConsumer, rusting_strata::cpu_moe::batch_rows::{closure#1}, rusting_strata::cpu_moe::batch_rows::{closure#2}>>
+            |          
+             --4.36%--rayon::iter::plumbing::bridge_producer_consumer::helper::<rayon::iter::enumerate::EnumerateProducer<rayon::slice::chunks::ChunksMutProducer<f32>>, rayon::iter::map_with::MapInitConsumer<rayon::iter::noop::NoopConsumer, rusting_strata::cpu_moe::batch_rows::{closure#1}, rusting_strata::cpu_moe::batch_rows::{closure#2}>>
+     3.15%  rustingstrata    libc.so.6             [.] 0x0000000000197d47
+            |          
+             --3.02%--0x7adfbd197d49
+     2.42%  strata-experts-  rustingstrata         [.] crossbeam_epoch::default::with_handle::<crossbeam_epoch::default::pin::{closure#0}, crossbeam_epoch::guard::Guard>
+            |          
+             --2.41%--crossbeam_epoch::default::with_handle::<crossbeam_epoch::default::pin::{closure#0}, crossbeam_epoch::guard::Guard>
+                       |          
+                       |--0.53%--0x1
+                       |          
+                        --0.53%--0xd01
+                                  0x1
+     2.36%  strata-experts-  rustingstrata         [.] rusting_strata::cpu_moe::avx2::dot_q6k
+            |
+            ---rusting_strata::cpu_moe::avx2::dot_q6k
+     2.08%  strata-experts-  rustingstrata         [.] <rayon_core::registry::WorkerThread>::wait_until_cold
+            |          
+             --2.00%--<rayon_core::registry::WorkerThread>::wait_until_cold

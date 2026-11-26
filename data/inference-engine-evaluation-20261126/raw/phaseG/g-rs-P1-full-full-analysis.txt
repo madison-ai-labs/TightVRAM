@@ -1,0 +1,23 @@
+g-rs-P1-full-trace.387220.tsv tokens=1017 wall median 12437 us mean 13488 us
+host-blockierende Driver-Aufrufe (Synchronize, sync Memcpy): 17 us/Token
+Kopien je Token: Art Quelle Aufruf | Anzahl | Bytes | GPU-us
+  H2D pinned async | 11.0 | 7078.2 kB | 698
+  H2D pageable async | 5.2 | 10.4 kB | 2
+  D2H device async | 1.0 | 0.0 kB | 1
+Syncs je Token (CUPTI Synchronization): Typ | Anzahl | us
+  event | 23.1 | 15
+  stream | 1.0 | 1
+API je Token (Top 14 nach Zeit): Art Name | Anzahl | us
+  D cuGraphLaunch | 1.0 | 713
+  D cuEventQuery | 1173.3 | 351
+  D cuMemcpyHtoDAsync_v2 | 16.2 | 57
+  D cuLaunchKernel | 2.0 | 16
+  D cuEventSynchronize | 22.1 | 16
+  D cuMemcpyDtoHAsync_v2 | 1.0 | 12
+  D cuEventRecord | 12.0 | 7
+  D cuCtxGetCurrent | 78.4 | 7
+  D cuEventCreate | 11.0 | 4
+  D cuEventDestroy_v2 | 11.0 | 3
+  D cuStreamSynchronize | 1.0 | 1
+Driver-Aufrufe je Thread: tid | Anzahl | us
+  ('D', 1372269696) | 1329.2 | 1187

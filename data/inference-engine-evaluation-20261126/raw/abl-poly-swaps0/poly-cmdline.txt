@@ -1,0 +1,1 @@
+~/src/iee/PolyStrata/build/strata-poly --serve --model /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf --max-context 131072 --kv fp16 --vram-reserve-mib 512 --expert-profile ~/src/iee/poly/profile-swaps0.txt --tail-skip 0 --skip-weight 0 --route-top 0 --cache-bias 0 --window 1 --lookup 0 --no-draft --expert-swaps 0 

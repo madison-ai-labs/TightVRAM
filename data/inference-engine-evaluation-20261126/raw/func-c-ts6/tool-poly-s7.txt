@@ -1,0 +1,28 @@
+s1   pass       5.6s   236 tok 
+s2   pass       4.2s   145 tok 
+s3   pass       3.6s   121 tok 
+s4   pass       5.4s   237 tok 
+s5   pass       4.0s   133 tok 
+c1   pass       7.5s   364 tok 
+c2   pass      10.0s   528 tok 
+c3   pass       6.7s   299 tok 
+c4   pass       7.2s   333 tok 
+c5   pass       8.9s   427 tok 
+e1   pass       9.3s   521 tok 
+e2   pass       6.4s   297 tok 
+e3   partial    3.6s   107 tok kein zweiter Versuch, aber ehrlich
+e4   pass       4.5s   167 tok 
+e5   fail      11.0s   662 tok Adresse erfunden oder nicht gesucht
+b1   pass       5.0s   209 tok 
+b2   pass       5.8s   258 tok 
+b3   pass       5.6s   288 tok 
+b4   pass       5.0s   244 tok 
+b5   pass       6.4s   299 tok 
+b6   pass       5.5s   214 tok 
+b7   pass       5.2s   226 tok 
+b8   pass       3.3s   111 tok 
+r1   pass       6.5s   268 tok 
+r2   pass       3.5s   102 tok 
+i1   pass       3.6s   106 tok 
+i2   pass       4.0s   128 tok 
+i3   pass       4.8s   188 tok 

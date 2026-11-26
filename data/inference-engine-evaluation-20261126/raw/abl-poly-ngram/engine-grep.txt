@@ -1,0 +1,15 @@
+      1 strata-poly: loaded in 10.0 s; 2303 of 10240 routed experts in VRAM (4.1 GiB), 14 CPU threads
+      1 strata-poly: STRATA_FDEC: decode attention through the tensor-core decode kernel from 4,096 tokens of context (STRATA_FDEC=0 turns it off)
+      1 strata-poly: STRATA_FATTN: prompt attention through llama.cpp's flash-attention kernel (STRATA_FATTN=0 turns it off)
+      1 strata serve: prompt 94 tokens = 0 reused + 94 read in 625 ms (150.3 tok/s), 512 generated in 7651 ms (66.9 tok/s), drafts accepted 1 of 2
+      1 strata serve: prompt 94 tokens = 0 reused + 94 read in 357 ms (263.2 tok/s), 512 generated in 7457 ms (68.7 tok/s), drafts accepted 8 of 40
+      1 strata serve: prompt 92 tokens = 0 reused + 92 read in 446 ms (206.3 tok/s), 256 generated in 4000 ms (64.0 tok/s), drafts accepted 4 of 7
+      1 strata serve: prompt 92 tokens = 0 reused + 92 read in 379 ms (242.8 tok/s), 256 generated in 3769 ms (67.9 tok/s), drafts accepted 2 of 5
+      1 strata serve: prompt 80 tokens = 0 reused + 80 read in 329 ms (242.9 tok/s), 512 generated in 7674 ms (66.7 tok/s), drafts accepted 8 of 42
+      1 strata serve: prompt 78 tokens = 0 reused + 78 read in 398 ms (196.1 tok/s), 256 generated in 3688 ms (69.4 tok/s), drafts accepted 7 of 12
+      1 strata serve: prompt 77138 tokens = 0 reused + 77138 read in 34625 ms (2227.8 tok/s), 256 generated in 5134 ms (49.9 tok/s), drafts accepted 26 of 61
+      1 strata serve: prompt 77138 tokens = 0 reused + 77138 read in 34535 ms (2233.6 tok/s), 256 generated in 5144 ms (49.8 tok/s), drafts accepted 27 of 73
+      1 strata serve: prompt 3016 tokens = 0 reused + 3016 read in 2357 ms (1279.7 tok/s), 256 generated in 3545 ms (72.2 tok/s), drafts accepted 96 of 110
+      1 strata serve: prompt 3016 tokens = 0 reused + 3016 read in 2324 ms (1297.6 tok/s), 256 generated in 3551 ms (72.1 tok/s), drafts accepted 109 of 145
+      1 strata serve: prompt 22213 tokens = 0 reused + 22213 read in 9222 ms (2408.7 tok/s), 256 generated in 4548 ms (56.3 tok/s), drafts accepted 22 of 43
+      1 strata serve: prompt 22213 tokens = 0 reused + 22213 read in 9216 ms (2410.4 tok/s), 256 generated in 4578 ms (55.9 tok/s), drafts accepted 15 of 40

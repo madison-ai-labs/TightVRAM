@@ -1,0 +1,4 @@
+poly n=64 rep=1 wall=7.211777100 exit=0
+poly n=576 rep=1 wall=18.063198744 exit=0
+poly n=64 rep=2 wall=10.235238531 exit=0
+poly n=576 rep=2 wall=19.256814441 exit=0

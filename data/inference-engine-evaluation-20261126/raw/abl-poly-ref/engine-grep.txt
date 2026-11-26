@@ -1,0 +1,4 @@
+      1 strata-poly: loaded in 7.4 s; 2411 of 10240 routed experts in VRAM (4.3 GiB), 14 CPU threads
+      1 strata-poly: STRATA_FDEC: decode attention through the tensor-core decode kernel from 4,096 tokens of context (STRATA_FDEC=0 turns it off)
+      1 strata-poly: STRATA_FATTN: prompt attention through llama.cpp's flash-attention kernel (STRATA_FATTN=0 turns it off)
+      1 [strata] 2026-11-26 04:37:33 engine started: ~/src/iee/PolyStrata/build/strata-poly --serve --model /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf --max-context 131072 --kv fp16 --vram-res

@@ -1,0 +1,5 @@
+    41.98%  Thread-15 (proc
+    22.26%  Thread-4 (_loop
+    20.55%  Thread-14 (proc
+    14.68%  Thread-3 (_pump
+     0.53%  strata-console 

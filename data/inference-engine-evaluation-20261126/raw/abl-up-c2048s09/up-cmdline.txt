@@ -1,0 +1,1 @@
+~/src/iee/llama.cpp-up/build/bin/llama-server -m /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf -ngl 99 -ncmoe 40 -fa on -t 10 -b 1024 -ub 1024 -c 32768 -np 1 --fit off --cache-ram 4096 -lm dio --host 127.0.0.1 --port 8090 --no-webui --moe-cache-mib 2048 --moe-cache-cpu-share 0.9 
