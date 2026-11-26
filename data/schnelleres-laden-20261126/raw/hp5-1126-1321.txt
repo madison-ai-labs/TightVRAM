@@ -1,0 +1,45 @@
+== 18 GB
+register 0.844 s (1 Stuecke)  h2d 12.46 GB/s
+== 20.21 GB
+register FAIL invalid argument nach 0 Stuecken a 18.82 GiB
+== trace
+pin_user_pages start=761b44600000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=761b44800000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=761b4ca0d000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=761b45400000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=761b5f600000 nr=4395008 flags=101
+  __gup_longterm_locked nr=4395008
+  <- __gup_longterm_locked ret=4395008
+  -> ret=4395008
+  os_lock_user_pages status=0
+pin_user_pages start=7b5760600000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=7b5760800000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0
+pin_user_pages start=7b577419f000 nr=512 flags=101
+  __gup_longterm_locked nr=512
+  <- __gup_longterm_locked ret=512
+  -> ret=512
+  os_lock_user_pages status=0

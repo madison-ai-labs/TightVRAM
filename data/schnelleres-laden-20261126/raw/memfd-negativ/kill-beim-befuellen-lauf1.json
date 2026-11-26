@@ -1,0 +1,56 @@
+{
+ "fall": "kill-beim-befuellen",
+ "ok": false,
+ "pruef": {
+  "store_leer_nach_kill": true,
+  "shmem_frei_nach_kill": false,
+  "zweimal_neu_angelegt": true,
+  "nichts_wiederhergestellt": true,
+  "veroeffentlicht": true,
+  "store_1_nach_neustart": true,
+  "antwort_gleich_ref": true
+ },
+ "mem_basis": {
+  "MemAvailable": 31.67,
+  "MemFree": 27.15,
+  "Cached": 4.83,
+  "Shmem": 0.01
+ },
+ "mem_beim_kill": {
+  "MemAvailable": 10.51,
+  "MemFree": 6.26,
+  "Cached": 24.8,
+  "Shmem": 20.23
+ },
+ "mem_1s_nach_kill": {
+  "MemAvailable": 11.0,
+  "MemFree": 6.76,
+  "Cached": 8.76,
+  "Shmem": 4.19
+ },
+ "unit_1s_nach_kill": {
+  "ActiveState": "active",
+  "MainPID": "465724",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "store_1s_nach_kill": [],
+ "bis_health_ab_kill_s": 20.84,
+ "store_nach": [
+  [
+   "llama-experten",
+   9631
+  ]
+ ],
+ "journal": [
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd: neu angelegt: 20.21 GB, fallocate 2.781 s, register 4.133 s, MemAvailable vorher 31.41 GB; wird nach dem Laden veroeffentlicht",
+  "llama-memfd-test.service: Main process exited, code=killed, status=9/KILL",
+  "llama-memfd-test.service: Failed with result 'signal'.",
+  "llama-memfd-test.service: Consumed 9.994s CPU time over 11.120s wall clock time, 19.3G memory peak.",
+  "llama-memfd-test.service: Scheduled restart job, restart counter is at 1.",
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd: neu angelegt: 20.21 GB, fallocate 2.762 s, register 4.090 s, MemAvailable vorher 31.29 GB; wird nach dem Laden veroeffentlicht",
+  "llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
+ ]
+}

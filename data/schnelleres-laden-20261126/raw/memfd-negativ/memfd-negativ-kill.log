@@ -1,0 +1,3 @@
+Basis: {'MemAvailable': 31.61, 'MemFree': 9.29, 'Cached': 22.62, 'Shmem': 0.01}
+OK   kill-beim-befuellen {"store_leer_nach_kill": true, "shmem_frei_nach_kill": true, "zweimal_neu_angelegt": true, "nichts_wiederhergestellt": true, "veroeffentlicht": true, "store_1_nach_neustart": true, "antwort_gleich_ref": true} Shmem frei nach 1.17 s {'MemAvailable': 10.76, 'MemFree': 2.62, 'Cached': 28.7, 'Shmem': 20.23} -> {'MemAvailable': 10.95, 'MemFree': 2.81, 'Cached': 8.62, 'Shmem': 0.14}
+GESAMT: GRUEN

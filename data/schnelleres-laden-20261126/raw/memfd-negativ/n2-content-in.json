@@ -1,0 +1,78 @@
+{
+ "schritt": "n2-content-in",
+ "aktion": "restart",
+ "erwartung": "inject=content-in verify= memfd=True",
+ "bis_health_s": 18.76,
+ "mem_vor": {
+  "MemAvailable": 8.24,
+  "MemFree": 3.24,
+  "Cached": 26.77,
+  "Shmem": 21.44
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.18,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.34,
+  "max_belegt_GB": 24.43
+ },
+ "mem_nach": {
+  "MemAvailable": 8.19,
+  "MemFree": 3.31,
+  "Cached": 26.64,
+  "Shmem": 21.44
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "465138",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": [
+  "Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\"...",
+  "llama-memfd-test.service: Deactivated successfully.",
+  "Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd-test.service: Consumed 30.981s CPU time over 21.493s wall clock time, 21.4G memory peak.",
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "memfd-inject: content-in an Offset 4096: 0x2 -> 0xfd",
+  "llama-memfd: memfd aus dem FD-Store erhalten (fd 3)",
+  "llama-memfd: ungueltig: Inhalt weicht von der GGUF ab",
+  "llama-memfd: gespeicherter memfd verworfen (ungueltig, siehe oben): Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt",
+  "llama-memfd: Freigabe 20.21 GB in 1.205 s",
+  "llama-memfd: neu angelegt: 20.21 GB, fallocate 2.750 s, register 4.031 s, MemAvailable vorher 31.27 GB; wird nach dem Laden veroeffentlicht",
+  "llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
+ ],
+ "fall": "n2-content-in",
+ "ok": true,
+ "store_vor": [
+  [
+   "llama-experten",
+   19762
+  ]
+ ],
+ "store_nach": [
+  [
+   "llama-experten",
+   239
+  ]
+ ],
+ "pruef": {
+  "log": {
+   "memfd-inject: content-in": true,
+   "ungueltig: Inhalt weicht von der GGUF ab": true,
+   "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+   "neu angelegt": true,
+   "veroeffentlicht (FDSTORE=1)": true
+  },
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "speicher": {
+  "min_MemAvailable_GB": 8.18,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.34,
+  "max_belegt_GB": 24.43
+ }
+}

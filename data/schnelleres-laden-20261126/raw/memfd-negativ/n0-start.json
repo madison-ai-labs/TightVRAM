@@ -1,0 +1,61 @@
+{
+ "schritt": "n0-start",
+ "aktion": "start",
+ "erwartung": "inject= verify= memfd=True",
+ "bis_health_s": 17.32,
+ "mem_vor": {
+  "MemAvailable": 31.59,
+  "MemFree": 8.92,
+  "Cached": 22.95,
+  "Shmem": 0.01
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.51,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 22.95,
+  "max_belegt_GB": 24.1
+ },
+ "mem_nach": {
+  "MemAvailable": 8.51,
+  "MemFree": 2.17,
+  "Cached": 28.1,
+  "Shmem": 21.44
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "464590",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": [
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd: neu angelegt: 20.21 GB, fallocate 2.767 s, register 4.507 s, MemAvailable vorher 31.35 GB; wird nach dem Laden veroeffentlicht",
+  "llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
+ ],
+ "fall": "n0-start",
+ "ok": true,
+ "store_vor": [],
+ "store_nach": [
+  [
+   "llama-experten",
+   1280
+  ]
+ ],
+ "pruef": {
+  "log": {
+   "neu angelegt": true,
+   "veroeffentlicht (FDSTORE=1)": true
+  },
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "speicher": {
+  "min_MemAvailable_GB": 8.51,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 22.95,
+  "max_belegt_GB": 24.1
+ }
+}

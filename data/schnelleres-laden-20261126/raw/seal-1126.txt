@@ -1,0 +1,7 @@
+cudaDevAttrHostRegisterReadOnlySupported = 0
+RW, default                                  ok, h2d 12.42 GB/s 
+RW, ReadOnly-Flag                            register: operation not supported
+FUTURE_WRITE, PROT_READ, default             register: invalid argument
+WRITE, PROT_READ, default                    register: invalid argument
+SHRINK|GROW|SEAL, RW, default, dann mprotect RO ok, h2d 12.41 GB/s 
+SHRINK|GROW|SEAL, RW, Portable, mprotect RO  ok, h2d 12.42 GB/s 

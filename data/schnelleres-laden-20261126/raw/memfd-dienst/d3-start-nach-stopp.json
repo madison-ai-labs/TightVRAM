@@ -1,0 +1,31 @@
+{
+ "schritt": "d3-start-nach-stopp",
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "469010",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0",
+  "ExecMainStartTimestampMonotonic": "97049706984"
+ },
+ "start": "Thu 2026-11-26 14:15:49 CET",
+ "bis_bereit_s": null,
+ "store": [
+  [
+   "llama-experten",
+   10660
+  ]
+ ],
+ "mem": {
+  "MemAvailable": 8.13,
+  "Shmem": 21.43
+ },
+ "health": "{\"status\":\"ok\"}",
+ "antwort_gleich_ref": true,
+ "decode_tps": 34.87272937723241,
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "memfd_log": [
+  "llama-server[469010]: llama-memfd: neu angelegt: 20.21 GB, fallocate 2.745 s, register 4.110 s, MemAvailable vorher 31.39 GB; wird nach dem Laden veroeffentlicht",
+  "llama-server[469010]: llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
+ ],
+ "profil": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf\nQwen3.6-35B-A3B-mmproj-F16.gguf"
+}

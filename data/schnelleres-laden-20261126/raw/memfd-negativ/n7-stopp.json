@@ -1,0 +1,59 @@
+{
+ "schritt": "n7-stopp",
+ "aktion": "stop",
+ "erwartung": "inject= verify= memfd=True",
+ "bis_health_s": null,
+ "mem_vor": {
+  "MemAvailable": 8.1,
+  "MemFree": 4.12,
+  "Cached": 25.74,
+  "Shmem": 21.44
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.1,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 4.3,
+  "max_belegt_GB": 24.51
+ },
+ "mem_nach": {
+  "MemAvailable": 31.6,
+  "MemFree": 27.6,
+  "Cached": 4.31,
+  "Shmem": 0.01
+ },
+ "unit": {
+  "ActiveState": "inactive",
+  "MainPID": "0",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": [
+  "Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\"...",
+  "llama-memfd-test.service: Deactivated successfully.",
+  "Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec ~/bench/laden/memfd-inject \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd-test.service: Consumed 31.467s CPU time over 22.445s wall clock time, 21.6G memory peak."
+ ],
+ "fall": "n7-stopp",
+ "ok": true,
+ "store_vor": [
+  [
+   "llama-experten",
+   9631
+  ]
+ ],
+ "store_nach": [],
+ "pruef": {
+  "log": {},
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": null,
+ "speicher": {
+  "min_MemAvailable_GB": 8.1,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 4.3,
+  "max_belegt_GB": 24.51
+ }
+}

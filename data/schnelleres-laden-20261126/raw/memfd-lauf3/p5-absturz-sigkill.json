@@ -1,0 +1,39 @@
+{
+ "schritt": "p5-absturz-sigkill",
+ "aktion": "kill",
+ "erwartung": "Restart=on-failure, Store bleibt, wiederhergestellt",
+ "bis_health_s": 7.24,
+ "mem_vor": {
+  "MemAvailable": 8.46,
+  "MemFree": 7.61,
+  "Cached": 22.62,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.43,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 1.19,
+  "max_belegt_GB": 24.18
+ },
+ "mem_nach": {
+  "MemAvailable": 8.44,
+  "MemFree": 7.61,
+  "Cached": 22.59,
+  "Shmem": 21.43
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461799",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "1"
+ },
+ "journal": [
+  "llama-memfd-test.service: Main process exited, code=killed, status=9/KILL",
+  "llama-memfd-test.service: Failed with result 'signal'.",
+  "llama-memfd-test.service: Consumed 5.490s CPU time over 6.075s wall clock time, 2.6G memory peak.",
+  "llama-memfd-test.service: Scheduled restart job, restart counter is at 1.",
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd: memfd aus dem FD-Store erhalten (fd 3)",
+  "llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.003 s, register 1.972 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
+ ]
+}

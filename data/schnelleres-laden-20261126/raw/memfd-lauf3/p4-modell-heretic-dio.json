@@ -1,0 +1,43 @@
+{
+ "schritt": "p4-modell-heretic-dio",
+ "aktion": "restart",
+ "erwartung": "Modellidentitaet weicht ab -> FDSTOREREMOVE, neuer memfd, kein doppelter RAM",
+ "bis_health_s": 17.15,
+ "mem_vor": {
+  "MemAvailable": 8.44,
+  "MemFree": 7.61,
+  "Cached": 22.59,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.44,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 1.19,
+  "max_belegt_GB": 24.16
+ },
+ "mem_nach": {
+  "MemAvailable": 9.66,
+  "MemFree": 9.21,
+  "Cached": 21.79,
+  "Shmem": 21.01
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461865",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": [
+  "Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\"...",
+  "llama-memfd-test.service: Deactivated successfully.",
+  "Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd-test.service: Consumed 5.564s CPU time over 8.415s wall clock time, 2.7G memory peak.",
+  "Started llama-memfd-test.service - [systemd-run] /bin/bash -c \"exec \\$LLAMA_BIN \\$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui\".",
+  "llama-memfd: memfd aus dem FD-Store erhalten (fd 3)",
+  "llama-memfd: ungueltig: Groesse 20211634176 statt 19789582336",
+  "llama-memfd: gespeicherter memfd verworfen (ungueltig, siehe oben): FDSTOREREMOVE gesendet, von systemd bestaetigt",
+  "llama-memfd: auf Freigabe des verworfenen memfd gewartet: 0.65 s, MemAvailable jetzt 21.95 GB",
+  "llama-memfd: neu angelegt: 19.79 GB, fallocate 3.330 s, register 3.655 s; wird nach dem Laden veroeffentlicht",
+  "llama-memfd: veroeffentlicht (FDSTORE=1): 19.79 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-uncensored-heretic-Q4_K_M.gguf"
+ ]
+}

@@ -1,0 +1,121 @@
+Basis: {'MemAvailable': 31.33, 'MemFree': 9.85, 'Cached': 21.76, 'Shmem': 0.0}
+=== p0_alt: Referenz: bisheriger Dienst-Build (pf), coding-pf, gleiche Unit-Bedingungen.
+{"schritt": "p0-alt-start", "bis_health_s": 14.59, "speicher_waehrend": {"min_MemAvailable_GB": 8.49, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 21.76, "max_belegt_GB": 24.14}, "mem_nach": {"MemAvailable": 8.49, "MemFree": 2.12, "Cached": 28.11, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459040', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  bench alt 0: {'prompt_n': 7239, 'pp_tps': 2095.7, 'predicted_n': 256, 'tg_tps': 35.58}
+  bench alt 1: {'prompt_n': 7281, 'pp_tps': 2189.5, 'predicted_n': 256, 'tg_tps': 36.01}
+  bench alt 2: {'prompt_n': 7268, 'pp_tps': 2186.9, 'predicted_n': 256, 'tg_tps': 35.86}
+{"schritt": "p0-alt-stop", "bis_health_s": null, "speicher_waehrend": {"min_MemAvailable_GB": 7.49, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 5.95, "max_belegt_GB": 25.14}, "mem_nach": {"MemAvailable": 31.68, "MemFree": 26.0, "Cached": 5.96, "Shmem": 0.0}}
+  unit: {'ActiveState': 'inactive', 'MainPID': '0', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 3min 59.476s CPU time over 49.490s wall clock time, 23.1G memory peak.
+=== p1_erster_start: 
+{"schritt": "p1-erster-start", "bis_health_s": 17.07, "speicher_waehrend": {"min_MemAvailable_GB": 8.48, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 1.07, "max_belegt_GB": 24.13}, "mem_nach": {"MemAvailable": 8.48, "MemFree": 7.75, "Cached": 22.5, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459176', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: neu angelegt: 20.21 GB, fallocate 2.715 s, register 4.114 s; wird nach dem Laden veroeffentlicht
+  | llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+  bench neu-frisch 0: {'prompt_n': 7242, 'pp_tps': 2095.7, 'predicted_n': 256, 'tg_tps': 34.65}
+  bench neu-frisch 1: {'prompt_n': 7284, 'pp_tps': 2188.5, 'predicted_n': 256, 'tg_tps': 35.56}
+  bench neu-frisch 2: {'prompt_n': 7271, 'pp_tps': 2185.0, 'predicted_n': 256, 'tg_tps': 35.8}
+=== p2_warm: 
+{"schritt": "p2-warmer-neustart", "bis_health_s": 5.51, "speicher_waehrend": {"min_MemAvailable_GB": 7.52, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 1.16, "max_belegt_GB": 25.08}, "mem_nach": {"MemAvailable": 8.54, "MemFree": 7.75, "Cached": 22.56, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459250', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 4min 3.789s CPU time over 51.126s wall clock time, 23.1G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.102 s, register 2.087 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+  bench neu-wiederhergestellt 0: {'prompt_n': 7244, 'pp_tps': 2122.4, 'predicted_n': 256, 'tg_tps': 35.47}
+  bench neu-wiederhergestellt 1: {'prompt_n': 7286, 'pp_tps': 2189.4, 'predicted_n': 256, 'tg_tps': 35.78}
+  bench neu-wiederhergestellt 2: {'prompt_n': 7272, 'pp_tps': 2188.2, 'predicted_n': 256, 'tg_tps': 35.87}
+{"schritt": "p2-warmer-neustart-2", "bis_health_s": 5.21, "speicher_waehrend": {"min_MemAvailable_GB": 7.5, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 1.17, "max_belegt_GB": 25.11}, "mem_nach": {"MemAvailable": 8.52, "MemFree": 7.81, "Cached": 22.48, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459423', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 3min 52.281s CPU time over 38.160s wall clock time, 4G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.096 s, register 1.962 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+=== p3_profilwechsel: 
+{"schritt": "p3-profil-coding-fast", "bis_health_s": 5.23, "speicher_waehrend": {"min_MemAvailable_GB": 8.22, "max_Shmem_GB": 21.57, "max_Cached_ohne_Shmem_GB": 1.11, "max_belegt_GB": 24.38}, "mem_nach": {"MemAvailable": 8.22, "MemFree": 7.45, "Cached": 22.67, "Shmem": 21.57}}
+  unit: {'ActiveState': 'active', 'MainPID': '459484', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 5.454s CPU time over 6.114s wall clock time, 2.5G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.003 s, register 2.036 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+{"schritt": "p3-profil-zurueck-coding-pf", "bis_health_s": 5.5, "speicher_waehrend": {"min_MemAvailable_GB": 8.22, "max_Shmem_GB": 21.57, "max_Cached_ohne_Shmem_GB": 1.14, "max_belegt_GB": 24.39}, "mem_nach": {"MemAvailable": 8.5, "MemFree": 7.73, "Cached": 22.53, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459545', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 5.852s CPU time over 6.447s wall clock time, 3.5G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.102 s, register 2.225 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+=== p5_absturz: 
+{"schritt": "p5-absturz-sigkill", "bis_health_s": 7.3, "speicher_waehrend": {"min_MemAvailable_GB": 8.2, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 1.12, "max_belegt_GB": 24.41}, "mem_nach": {"MemAvailable": 8.22, "MemFree": 7.42, "Cached": 22.56, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459613', 'NFileDescriptorStore': '1', 'NRestarts': '1'}
+  | llama-memfd-test.service: Main process exited, code=killed, status=9/KILL
+  | llama-memfd-test.service: Failed with result 'signal'.
+  | llama-memfd-test.service: Consumed 5.577s CPU time over 6.384s wall clock time, 2.8G memory peak.
+  | llama-memfd-test.service: Scheduled restart job, restart counter is at 1.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: wiederhergestellt: 20.21 GB, 121 Tensoren, Pruefung 0.102 s, register 1.979 s, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+=== p4_modellwechsel: 
+{"schritt": "p4-modell-heretic-dio", "bis_health_s": 14.43, "speicher_waehrend": {"min_MemAvailable_GB": 8.22, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 1.15, "max_belegt_GB": 24.39}, "mem_nach": {"MemAvailable": 9.72, "MemFree": 8.89, "Cached": 22.16, "Shmem": 21.01}}
+  unit: {'ActiveState': 'active', 'MainPID': '459673', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 5.769s CPU time over 8.482s wall clock time, 2.8G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: ungueltig: Groesse 20211634176 statt 19789582336
+  | llama-memfd: gespeicherter memfd verworfen (ungueltig, siehe oben): FDSTOREREMOVE gesendet, von systemd bestaetigt
+  | llama-memfd: zu wenig RAM fuer den memfd (MemAvailable 11.10 GB, gebraucht 19.79 GB + 2 GiB) -> bisheriger Pfad
+{"schritt": "p4-heretic-dio-neustart", "bis_health_s": 17.34, "speicher_waehrend": {"min_MemAvailable_GB": 9.71, "max_Shmem_GB": 21.01, "max_Cached_ohne_Shmem_GB": 1.15, "max_belegt_GB": 22.89}, "mem_nach": {"MemAvailable": 9.84, "MemFree": 9.29, "Cached": 21.89, "Shmem": 21.01}}
+  unit: {'ActiveState': 'active', 'MainPID': '459751', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 12.714s CPU time over 16.497s wall clock time, 20G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: neu angelegt: 19.79 GB, fallocate 2.642 s, register 3.613 s; wird nach dem Laden veroeffentlicht
+  | llama-memfd: veroeffentlicht (FDSTORE=1): 19.79 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-uncensored-heretic-Q4_K_M.gguf
+{"schritt": "p4-modell-heretic-auto", "bis_health_s": 8.63, "speicher_waehrend": {"min_MemAvailable_GB": 9.84, "max_Shmem_GB": 21.01, "max_Cached_ohne_Shmem_GB": 22.12, "max_belegt_GB": 22.77}, "mem_nach": {"MemAvailable": 29.95, "MemFree": 8.18, "Cached": 23.34, "Shmem": 1.22}}
+  unit: {'ActiveState': 'active', 'MainPID': '459830', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 13.259s CPU time over 17.202s wall clock time, 20G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: memfd aus dem FD-Store erhalten (fd 3)
+  | llama-memfd: gespeicherter memfd verworfen (dieser Start nutzt keinen memfd (LLAMA_EXPERT_MEMFD/--load-mode dio)): FDSTOREREMOVE gesendet, von systemd bestaetigt
+{"schritt": "p4-zurueck-coding-pf", "bis_health_s": 17.07, "speicher_waehrend": {"min_MemAvailable_GB": 8.51, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 22.13, "max_belegt_GB": 24.09}, "mem_nach": {"MemAvailable": 8.51, "MemFree": 1.67, "Cached": 28.6, "Shmem": 21.43}}
+  unit: {'ActiveState': 'active', 'MainPID': '459895', 'NFileDescriptorStore': '1', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 4.613s CPU time over 9.257s wall clock time, 21.3G memory peak.
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd: neu angelegt: 20.21 GB, fallocate 2.825 s, register 3.897 s; wird nach dem Laden veroeffentlicht
+  | llama-memfd: veroeffentlicht (FDSTORE=1): 20.21 GB, Seals 0x7, /path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+=== p6_stopp: 
+{"schritt": "p6-stopp", "bis_health_s": null, "speicher_waehrend": {"min_MemAvailable_GB": 8.51, "max_Shmem_GB": 21.43, "max_Cached_ohne_Shmem_GB": 7.2, "max_belegt_GB": 24.09}, "mem_nach": {"MemAvailable": 31.7, "MemFree": 24.8, "Cached": 7.2, "Shmem": 0.0}}
+  unit: {'ActiveState': 'inactive', 'MainPID': '0', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 14.490s CPU time over 18.791s wall clock time, 22.1G memory peak, 2.6M memory swap peak.
+Ende: {'MemAvailable': 31.7, 'MemFree': 24.8, 'Cached': 7.2, 'Shmem': 0.0} {'ActiveState': 'inactive', 'MainPID': '0', 'NFileDescriptorStore': '0', 'NRestarts': '0'}

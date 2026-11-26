@@ -1,0 +1,125 @@
+diff --git a/src/llama-mmap.cpp b/src/llama-mmap.cpp
+index 4d1cd31e9..bc27634e3 100644
+--- a/src/llama-mmap.cpp
++++ b/src/llama-mmap.cpp
+@@ -66,6 +66,8 @@ static std::string llama_format_win_err(DWORD err) {
+ 
+ // llama_file
+ 
++llama_load_prof g_llama_load_prof;
++
+ struct llama_file::impl {
+ #if defined(_WIN32)
+     HANDLE fp_win32;
+@@ -318,6 +320,8 @@ struct llama_file::impl {
+     }
+ 
+     void read_aligned_chunk(void * dest, size_t size) {
++        const int64_t lp_t0 = ggml_time_us();
++        g_llama_load_prof.calls++;
+         size_t offset = tell();
+         off_t aligned_offset = offset & ~(alignment - 1);
+         off_t offset_from_alignment = offset - aligned_offset;
+@@ -336,6 +340,7 @@ struct llama_file::impl {
+             void operator()(void * p) const { free(p); }
+         };
+         std::unique_ptr<void, aligned_buffer_deleter> buffer(raw_buffer);
++        g_llama_load_prof.t_alloc_us += ggml_time_us() - lp_t0;
+ 
+         seek(aligned_offset, SEEK_SET);
+ 
+@@ -343,15 +348,24 @@ struct llama_file::impl {
+         size_t copied = 0;
+         for (size_t done = 0; done < bytes_to_read; ) {
+             const size_t n = std::min(buffer_size, bytes_to_read - done);
++            const int64_t lp_t1 = ggml_time_us();
+             read_raw_unsafe(buffer.get(), n);
++            const int64_t lp_t2 = ggml_time_us();
+ 
+             const size_t count = std::min(n - skip, size - copied);
+             memcpy(reinterpret_cast<char *>(dest) + copied, reinterpret_cast<char *>(buffer.get()) + skip, count);
++            g_llama_load_prof.t_read_us += lp_t2 - lp_t1;
++            g_llama_load_prof.t_copy_us += ggml_time_us() - lp_t2;
++            g_llama_load_prof.bytes += n;
++            g_llama_load_prof.chunks++;
+ 
+             copied += count;
+             skip    = 0;
+             done   += n;
+         }
++        const int64_t lp_t3 = ggml_time_us();
++        buffer.reset();
++        g_llama_load_prof.t_free_us += ggml_time_us() - lp_t3;
+     }
+ 
+     void read_raw(void * ptr, size_t len) {
+diff --git a/src/llama-mmap.h b/src/llama-mmap.h
+index 6c6393d57..31aa1006a 100644
+--- a/src/llama-mmap.h
++++ b/src/llama-mmap.h
+@@ -9,6 +9,13 @@
+ // staging buffer size for direct I/O reads, 64MB works well for NVMe drives
+ #define LLAMA_DIRECT_IO_BUFFER_SIZE (64 * 1024 * 1024)
+ 
++// LOADPROF: Zeitanteile des Ladens (Schritt 0, docs/idee-schnelleres-laden.md)
++struct llama_load_prof {
++    int64_t t_alloc_us = 0, t_read_us = 0, t_copy_us = 0, t_free_us = 0;
++    size_t  bytes = 0, calls = 0, chunks = 0;
++};
++extern llama_load_prof g_llama_load_prof;
++
+ struct llama_file;
+ struct llama_mmap;
+ struct llama_mlock;
+diff --git a/src/llama-model-loader.cpp b/src/llama-model-loader.cpp
+index 485483ba1..852efd94c 100644
+--- a/src/llama-model-loader.cpp
++++ b/src/llama-model-loader.cpp
+@@ -1575,6 +1575,8 @@ bool llama_model_loader::load_all_data(
+         return true;
+     }
+     GGML_ASSERT(size_data != 0 && "call init_mappings() first");
++    const int64_t lp_load_t0 = ggml_time_us();
++    const llama_load_prof lp_before = g_llama_load_prof;
+ 
+     std::vector<std::future<std::pair<ggml_tensor *, bool>>> validation_result;
+ 
+@@ -1848,6 +1850,15 @@ bool llama_model_loader::load_all_data(
+         ggml_backend_event_synchronize(event);
+         ggml_backend_event_free(event);
+     }
++    {
++        const llama_load_prof & a = lp_before, & b = g_llama_load_prof;
++        fprintf(stderr, "LOADPROF load_all_data %.3f s | dio-host: calls %zu chunks %zu bytes %.2f GB alloc %.3f s read %.3f s (%.2f GB/s) copy %.3f s (%.2f GB/s) free %.3f s\n",
++            (ggml_time_us() - lp_load_t0) / 1e6, b.calls - a.calls, b.chunks - a.chunks, (b.bytes - a.bytes) / 1e9,
++            (b.t_alloc_us - a.t_alloc_us) / 1e6, (b.t_read_us - a.t_read_us) / 1e6,
++            (b.bytes - a.bytes) / 1e3 / std::max<int64_t>(1, b.t_read_us - a.t_read_us),
++            (b.t_copy_us - a.t_copy_us) / 1e6, (b.bytes - a.bytes) / 1e3 / std::max<int64_t>(1, b.t_copy_us - a.t_copy_us),
++            (b.t_free_us - a.t_free_us) / 1e6);
++    }
+     for (auto * buf : host_buffers) {
+         ggml_backend_buffer_free(buf);
+     }
+diff --git a/src/llama-model.cpp b/src/llama-model.cpp
+index 03aab320f..aead6bb04 100644
+--- a/src/llama-model.cpp
++++ b/src/llama-model.cpp
+@@ -2050,7 +2050,10 @@ bool llama_model_base::load_tensors(llama_model_loader & ml) {
+                     t->buffer = buf; // set dummy buffer for weights so that the backend scheduler won't try to allocate them
+                 }
+             } else {
++                const int64_t lp_a0 = ggml_time_us();
+                 buf = ggml_backend_alloc_ctx_tensors_from_buft(ctx, buft); // real buffer
++                fprintf(stderr, "LOADPROF alloc %s %.2f GB %.3f s\n", ggml_backend_buft_name(buft),
++                    buf ? ggml_backend_buffer_get_size(buf) / 1e9 : 0.0, (ggml_time_us() - lp_a0) / 1e6);
+             }
+             if (buf == nullptr) {
+                 throw std::runtime_error(format("unable to allocate %s buffer", ggml_backend_buft_name(buft)));
+@@ -2127,6 +2130,7 @@ bool llama_model_base::load_tensors(llama_model_loader & ml) {
+ 
+     // load tensor data
+     for (auto & [ctx, bufs] : ctx_bufs) {
++        fprintf(stderr, "LOADPROF t_since_start %.3f s (vor load_all_data)\n", ggml_time_us() / 1e6);
+         if (!ml.load_all_data(ctx, bufs, use_mlock ? &pimpl->mlock_mmaps : NULL, params.progress_callback, params.progress_callback_user_data)) {
+             return false;
+         }

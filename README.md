@@ -98,6 +98,7 @@ All patches apply cleanly to llama.cpp `45b6604b2` (checked with `git apply --ch
 | `patch-prefetch-port.diff` | Expert prefetch: uploads the next layer's experts on a second backend instance (second CUDA stream) while the current layer computes. Enable with `GGML_SCHED_PREFETCH_EXPERTS=N` (N slots, `<=1` means 3, max 8). `GGML_SCHED_PREFETCH_DEBUG=1` prints slot size and count once. Without the variable the binary behaves like an unpatched one. |
 | `port-prefetch.py` | The script that produced the diff above, by anchor-based search/replace. Useful if your checkout is a little newer: `python3 port-prefetch.py ggml/src/ggml-backend.cpp` fails loudly when an anchor doesn't match. |
 | `patch-prof.diff` | Profiling build (`ggml-backend.cpp` and `src/llama-context.cpp`): timers in `compute_splits` with explicit synchronizes, split into upload and compute per graph. `LLAMA_PREFILL_PROF=1`. Measurement only, it slows things down. |
+| `patch-memfd.diff` | Fast restarts with `--load-mode dio`: the pinned expert buffer (~20 GB) lives in a memfd that systemd keeps in the unit's file descriptor store across `systemctl restart`. A restart maps it, re-registers it with CUDA and skips reading the experts: 5–6 s to `/health` instead of 14–18 s. A stop frees it. On only with `LLAMA_EXPERT_MEMFD=1`, `--load-mode dio` and running under systemd with `FileDescriptorStoreMax=1` and `NotifyAccess=main` (`config/fdstore.conf`); on any error it uses the normal path. `LLAMA_EXPERT_MEMFD_VERIFY=full` compares every byte against the GGUF on restore (diagnosis, ~8 s). Applies alone or on top of the prefetch port. Linux only. |
 | `patch-allocdump.diff` | Enables the allocator debug output and dumps compute-buffer allocations when `GGML_ALLOC_DUMP=1`. Measurement only. |
 
 ```sh
@@ -166,6 +167,7 @@ the per-request results it was computed from.
 | The simulation said +23 % | `moe-trace/`, `mtp-fork-check/` |
 | Quant formats as a transport problem | `tensor-transport-20261125/` |
 | Prefetching experts | `prefill-ueberlappung-20261125/` |
+| Restarting in five seconds: experts in a memfd | `schnelleres-laden-20261126/` |
 
 Glossary for file names: *auswertung* = evaluation, *lauf* = run, *roh* = raw, *kalt/warm* = cold/warm page
 cache, *dauer* = duration, *stabilitaet* = stability, *nachtest* = follow-up test, *bild* = image,

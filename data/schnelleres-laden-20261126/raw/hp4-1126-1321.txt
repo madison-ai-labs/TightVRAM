@@ -1,0 +1,30 @@
+CmaTotal:              0 kB
+CmaFree:         2758300 kB
+BOOT_IMAGE=/vmlinuz-7.0.0-43-generic root=/dev/mapper/ubuntu--vg-ubuntu--lv ro crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+Node 0, zone      DMA	        spanned  4095	        present  3998	        managed  3841
+Node 0, zone    DMA32	        spanned  1044480	        present  627672	        managed  479186
+Node 0, zone   Normal	        spanned  7716864	        present  7716864	        managed  7559084
+Node 0, zone  Movable	        spanned  0	        present  0	        managed  0
+Node 0, zone   Device	        spanned  2031616	        present  0	        managed  0
+pgmigrate_success 202466934
+pgmigrate_fail 487598441
+thp_migration_success 0
+thp_migration_fail 0
+thp_migration_split 0
+compact_migrate_scanned 3291193460
+== surplus-Limit 11500, 20.21 GB
+register FAIL invalid argument nach 0 Stuecken a 18.82 GiB
+  [nach close] MemFree=31209696 kB Cached=88656 kB HugePages_Total=0 HugePages_Surp=0
+== surplus-Limit 14000, 20.21 GB
+register FAIL invalid argument nach 0 Stuecken a 18.82 GiB
+  [nach close] MemFree=31193496 kB Cached=89056 kB HugePages_Total=0 HugePages_Surp=0
+pgmigrate_success 203521667
+pgmigrate_fail 487603293
+== 17 GB / 18 GB knapp
+size 17.00 GB = 8107 Hugepages
+register 0.337 s (1 Stuecke)  h2d 12.46 GB/s
+size 18.00 GB = 8584 Hugepages
+register 0.436 s (1 Stuecke)  h2d 12.46 GB/s
+== dmesg
+[93773.019459] Cannot map memory with base addr 0x7053e2800000 and size of 0x4b4a00 pages
+[93775.068697] Cannot map memory with base addr 0x7da792400000 and size of 0x4b4a00 pages

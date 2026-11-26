@@ -1,0 +1,45 @@
+8192
+== A surplus 4.29
+size 4.29 GB = 2046 Hugepages
+  [vorher] MemFree=10254612 kB Cached=20966668 kB HugePages_Total=0 HugePages_Surp=0
+mmap (Reservierung) 0.236 s
+  [nach mmap] MemFree=9018916 kB Cached=18131908 kB HugePages_Total=2046 HugePages_Surp=2046
+fill 0.145 s (29.6 GB/s)
+  [nach fill] MemFree=9018664 kB Cached=18131912 kB HugePages_Total=2046 HugePages_Surp=2046
+register 0.536 s  h2d 12.60 GB/s
+munmap+close 0.008 s
+  [nach close] MemFree=16050144 kB Cached=15241912 kB HugePages_Total=0 HugePages_Surp=0
+== B pool 4.29
+size 4.29 GB = 2046 Hugepages
+  [vorher] MemFree=11772620 kB Cached=15237384 kB HugePages_Total=2100 HugePages_Surp=0
+mmap (Reservierung) 0.000 s
+  [nach mmap] MemFree=11772620 kB Cached=15237384 kB HugePages_Total=2100 HugePages_Surp=0
+fill 0.149 s (28.9 GB/s)
+  [nach fill] MemFree=11772368 kB Cached=15237736 kB HugePages_Total=2100 HugePages_Surp=0
+register 0.334 s  h2d 12.60 GB/s
+munmap+close 0.001 s
+  [nach close] MemFree=11642088 kB Cached=15245748 kB HugePages_Total=2100 HugePages_Surp=0
+== C pool 20.21
+HugePages_Total:    9700
+size 20.21 GB = 9637 Hugepages
+  [vorher] MemFree=8818824 kB Cached=2421140 kB HugePages_Total=9700 HugePages_Surp=0
+mmap (Reservierung) 0.000 s
+  [nach mmap] MemFree=8818824 kB Cached=2421140 kB HugePages_Total=9700 HugePages_Surp=0
+fill 0.706 s (28.6 GB/s)
+  [nach fill] MemFree=8864556 kB Cached=2421332 kB HugePages_Total=9700 HugePages_Surp=0
+register FAIL invalid argument
+munmap+close 0.006 s
+  [nach close] MemFree=10761872 kB Cached=679804 kB HugePages_Total=9700 HugePages_Surp=0
+== D surplus 20.21
+size 20.21 GB = 9637 Hugepages
+  [vorher] MemFree=30645444 kB Cached=671480 kB HugePages_Total=0 HugePages_Surp=0
+mmap (Reservierung) 0.908 s
+  [nach mmap] MemFree=10906200 kB Cached=671920 kB HugePages_Total=9637 HugePages_Surp=9637
+fill 0.735 s (27.5 GB/s)
+  [nach fill] MemFree=10887940 kB Cached=677780 kB HugePages_Total=9637 HugePages_Surp=9637
+register FAIL invalid argument
+munmap+close 0.040 s
+  [nach close] MemFree=31169980 kB Cached=130428 kB HugePages_Total=0 HugePages_Surp=0
+== dmesg
+[93644.390886] Cannot map memory with base addr 0x7946b7000000 and size of 0x4b4a00 pages
+[93646.605350] Cannot map memory with base addr 0x740351000000 and size of 0x4b4a00 pages

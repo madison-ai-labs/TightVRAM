@@ -1,0 +1,20 @@
+[
+ {
+  "prompt_n": 7239,
+  "pp_tps": 2094.7,
+  "predicted_n": 256,
+  "tg_tps": 34.64
+ },
+ {
+  "prompt_n": 7282,
+  "pp_tps": 2190.6,
+  "predicted_n": 256,
+  "tg_tps": 35.29
+ },
+ {
+  "prompt_n": 7269,
+  "pp_tps": 2186.5,
+  "predicted_n": 256,
+  "tg_tps": 35.29
+ }
+]

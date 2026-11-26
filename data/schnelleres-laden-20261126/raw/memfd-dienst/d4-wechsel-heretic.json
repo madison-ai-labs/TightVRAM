@@ -1,0 +1,27 @@
+{
+ "schritt": "d4-wechsel-heretic",
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "469319",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0",
+  "ExecMainStartTimestampMonotonic": "97076077945"
+ },
+ "start": "Thu 2026-11-26 14:16:15 CET",
+ "bis_bereit_s": null,
+ "store": [],
+ "mem": {
+  "MemAvailable": 29.61,
+  "Shmem": 1.22
+ },
+ "health": "{\"status\":\"ok\"}",
+ "antwort_gleich_ref": false,
+ "decode_tps": 36.94076979848417,
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\n\ndef fibonacci",
+ "memfd_log": [
+  "llama-server[469319]: llama-memfd: memfd aus dem FD-Store erhalten (fd 3)",
+  "llama-server[469319]: llama-memfd: gespeicherter memfd verworfen (dieser Start nutzt keinen memfd (LLAMA_EXPERT_MEMFD/--load-mode dio)): Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt",
+  "llama-server[469319]: llama-memfd: Freigabe 20.21 GB in 1.205 s"
+ ],
+ "profil": "Qwen3.6-35B-A3B-uncensored-heretic-Q4_K_M.gguf"
+}

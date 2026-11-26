@@ -1,0 +1,16 @@
+0.00.041.941 I srv  llama_server: initializing ...
+0.00.041.951 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.043.121 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.045.418 I srv    load_model: loading model '/path/to/models/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf'
+LOADPROF alloc CUDA0 2.14 GB 0.000 s
+LOADPROF alloc CUDA_Host 20.21 GB 4.891 s
+LOADPROF t_since_start 93199.195 s (vor load_all_data)
+LOADPROF load_all_data 0.779 s | dio-host: calls 0 chunks 0 bytes 0.00 GB alloc 0.000 s read 0.000 s (0.00 GB/s) copy 0.000 s (0.00 GB/s) free 0.000 s
+LOADPROF t_since_start 93199.998 s (vor load_all_data)
+LOADPROF load_all_data 7.568 s | dio-host: calls 121 chunks 373 bytes 20.21 GB alloc 0.001 s read 5.997 s (3.37 GB/s) copy 1.331 s (15.19 GB/s) free 0.237 s
+0.14.031.402 I cmn          init: llama threadpool init, n_threads = 10
+0.14.253.824 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 131072, kv_unified = 'false'
+0.14.261.306 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.14.261.356 I srv  server_run_i: model loaded
+0.14.261.362 I srv  server_on_li: listening on http://127.0.0.1:18081
+0.14.439.105 I srv    operator(): operator(): cleaning up before exit...

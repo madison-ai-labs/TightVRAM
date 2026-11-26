@@ -37,7 +37,9 @@ cmake --build build -j
 ```
 
 - **stock**: as above. Used for everything before 2026-11-25 and for `reference/rtx3070/`.
-- **-pf**: plus `patches/patch-prefetch-port.diff`. Production since 2026-11-25.
+- **-pf**: plus `patches/patch-prefetch-port.diff`. Production 2026-11-25 to 2026-11-26.
+- **-pf-memfd**: -pf plus `patches/patch-memfd.diff`. Production since 2026-11-26. Without `LLAMA_EXPERT_MEMFD=1`
+  it behaves exactly like -pf.
 
 ## Server profiles
 
@@ -45,10 +47,18 @@ cmake --build build -j
 
 | Profile | Use | Key difference |
 |---|---|---|
-| `coding-pf.env` | **production** | pinned experts (`--load-mode dio`) + prefetch, 128k |
+| `coding-pf.env` | **production** | pinned experts (`--load-mode dio`) + prefetch + memfd restarts, 128k |
 | `coding-fast.env` | long prompts < 64k | ub 8192, 64k context |
 | `coding.env` | stock baseline | mmap'd experts, no prefetch; the shape of the reference numbers |
 | `coding-dio.env` | stock build, pinned | +10–12 % on agent turns vs. `coding` |
+
+### Expert buffer across restarts (memfd)
+
+The three dio profiles set `LLAMA_EXPERT_MEMFD=1`. It needs the -pf-memfd build and the drop-in
+`fdstore.conf` (copy to `/etc/systemd/system/llama-server.service.d/`, then `systemctl daemon-reload`). Other builds
+ignore the variable. `FileDescriptorStorePreserve` stays at its default (`restart`): `systemctl restart` keeps the
+buffer, `systemctl stop` frees it. Measurements, negative tests and the limits of the integrity check:
+`data/schnelleres-laden-20261126/auswertung.md` (German).
 
 Models, from `unsloth/Qwen3.6-35B-A3B-GGUF` at revision `a483e9e6cbd595906af30beda3187c2663a1118c`:
 

@@ -1,0 +1,15 @@
+size 4.29 GB
+cudaHostAlloc          alloc 1.012 s (4.2 GB/s)  h2d 12.38 GB/s
+cudaHostAlloc          free 0.377 s
+memfd-4k               fill 1.228 s (3.5 GB/s)
+memfd-4k               register 0.184 s (23.3 GB/s)  h2d 12.43 GB/s  unregister 0.049 s
+memfd-4k re-mmap       register 0.447 s (9.6 GB/s)  h2d 12.43 GB/s  unregister 0.049 s
+memfd-thp              fill 1.180 s (3.6 GB/s)
+memfd-thp              register 0.075 s (57.4 GB/s)  h2d 12.58 GB/s  unregister 0.046 s
+memfd-thp re-mmap      register 0.074 s (58.2 GB/s)  h2d 12.59 GB/s  unregister 0.045 s
+memfd-hugetlb          fill 0.145 s (29.5 GB/s)
+memfd-hugetlb          register 0.070 s (61.3 GB/s)  h2d 12.60 GB/s  unregister 0.044 s
+memfd-hugetlb re-mmap  register 0.048 s (89.0 GB/s)  h2d 12.59 GB/s  unregister 0.044 s
+gguf-mmap              fault-in 1.320 s
+gguf-mmap ro           register FAIL operation not supported (0.000 s)
+gguf-mmap default      register FAIL invalid argument (0.001 s)
