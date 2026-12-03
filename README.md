@@ -175,6 +175,10 @@ Glossary for file names: *auswertung* = evaluation, *lauf* = run, *roh* = raw, *
 cache, *dauer* = duration, *stabilitaet* = stability, *nachtest* = follow-up test, *bild* = image,
 *an/aus* = on/off, *reihe* = series, *uebersicht* = overview, *kontrolle* = check, *vergleich* = comparison.
 
+## Blog series
+
+The 7-part series "Efficient inference" on lisawelsch.com is backed by this repo. The experiment index, limitations, measurement protocols (mostly German) and benchmark scripts are in [`research/`](research/); start with [`research/EXPERIMENTS.md`](research/EXPERIMENTS.md). Raw data lives in `data/`.
+
 ## License
 
 MIT, see `LICENSE`. The patches are derived from llama.cpp, which is also MIT.

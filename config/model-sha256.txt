@@ -1,0 +1,6 @@
+cc86a17b751cc6246c4477d01da39d57b7707d4c5c2c9c06fdfaeb5a9c14b5bd  mlabonne_Qwen3-4B-abliterated-Q8_0.gguf
+4ac6a06bce551257267f49ad2226f8671a22519ccc1a4dde9d5b433d1f2a410d  Qwen3.6-35B-A3B-Q4_K_M.gguf
+707a55a8a4397ecde44de0c499d3e68c1ad1d240d1da65826b4949d1043f4450  Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe  Ternary-Bonsai-2.5-27B-PTQ1_0.gguf
+e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431  Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903  Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf

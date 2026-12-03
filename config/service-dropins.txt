@@ -1,0 +1,25 @@
+### claim.conf
+# /etc/systemd/system/llama-server.service.d/claim.conf — installed by the machine-control tooling
+# (llama("server", op="setup"); source: the tooling's claim.conf).
+# The running server holds ~/.the-box/gpu.lock as owner "llama-server", bound to its PID, so
+# every other session sees who has the card. Stop (or crash) releases it.
+[Service]
+ExecStartPost=/usr/local/bin/llama-claim hold $MAINPID
+ExecStopPost=/usr/local/bin/llama-claim drop
+### engine.conf
+# /etc/systemd/system/llama-server.service.d/engine.conf — Gegenstueck zu poly-server.service
+# (docs/plans/poly-dienst.md). Conflicts: ein Start von PolyStrata stoppt llama-server wirklich
+# (gibt den fdstore frei) und umgekehrt. ExecCondition: beim Booten startet llama-server nur, wenn
+# das aktive Profil keine andere Engine nennt (ENGINE fehlt = llama, alle bisherigen Profile).
+[Unit]
+Conflicts=poly-server.service poly-tls.service
+
+[Service]
+# Engine nach der Regel aus llama-profile --engine (Auswahl-Datei engine/<profil>, sonst ENGINE=).
+ExecCondition=/bin/sh -c 'test "$$(/usr/local/bin/llama-profile --engine)" = llama'
+### fdstore.conf
+# memfd-Experten (2026-11-26): Experten-Puffer ueberlebt restart im systemd-FD-Store, stop gibt ihn frei
+# (FileDescriptorStorePreserve bleibt Default = restart). Nur wirksam mit LLAMA_EXPERT_MEMFD=1 im Profil.
+[Service]
+FileDescriptorStoreMax=1
+NotifyAccess=main

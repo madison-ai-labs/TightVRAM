@@ -1,0 +1,58 @@
+# /etc/systemd/system/llama-server.service
+# /etc/systemd/system/llama-server.service
+# Ein Dienst, ein Modell. Welches, bestimmt /etc/llama-server/active.env
+# (Symlink auf ein Profil in /etc/llama-server/profiles/, umschalten mit llama-profile).
+# TLS (D28): Blatt aus der <internal-project>-CA in /etc/llama-server/tls/ (root:<user>, Key 0640), nur https auf :8080.
+[Unit]
+Description=llama-server (the-box Inferenz, Profil aus /etc/llama-server/active.env)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=<user>
+Group=<user>
+EnvironmentFile=/etc/llama-server/active.env
+# $LLAMA_ARGS ungequotet: systemd splittet an Leerzeichen
+# Binary: LLAMA_BIN im Profil, sonst /opt/llama.cpp/current/llama-server (llama-server-exec, 2026-11-29)
+ExecStart=/usr/local/bin/llama-server-exec $LLAMA_ARGS \
+  --host 0.0.0.0 --port 8080 --api-key-file /etc/llama-server/api-keys \
+  --ssl-cert-file /etc/llama-server/tls/<host>.crt --ssl-key-file /etc/llama-server/tls/<host>.key \
+  --no-webui --metrics
+# Journal-Tag wie vor llama-server-exec (sonst hiesse er nach dem Wrapper)
+SyslogIdentifier=llama-server
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/llama-server.service.d/claim.conf
+# /etc/systemd/system/llama-server.service.d/claim.conf — installed by the machine-control tooling
+# (llama("server", op="setup"); source: the tooling's claim.conf).
+# The running server holds ~/.the-box/gpu.lock as owner "llama-server", bound to its PID, so
+# every other session sees who has the card. Stop (or crash) releases it.
+[Service]
+ExecStartPost=/usr/local/bin/llama-claim hold $MAINPID
+ExecStopPost=/usr/local/bin/llama-claim drop
+
+# /etc/systemd/system/llama-server.service.d/engine.conf
+# /etc/systemd/system/llama-server.service.d/engine.conf — Gegenstueck zu poly-server.service
+# (docs/plans/poly-dienst.md). Conflicts: ein Start von PolyStrata stoppt llama-server wirklich
+# (gibt den fdstore frei) und umgekehrt. ExecCondition: beim Booten startet llama-server nur, wenn
+# das aktive Profil keine andere Engine nennt (ENGINE fehlt = llama, alle bisherigen Profile).
+[Unit]
+Conflicts=poly-server.service poly-tls.service
+
+[Service]
+# Engine nach der Regel aus llama-profile --engine (Auswahl-Datei engine/<profil>, sonst ENGINE=).
+ExecCondition=/bin/sh -c 'test "$$(/usr/local/bin/llama-profile --engine)" = llama'
+
+# /etc/systemd/system/llama-server.service.d/fdstore.conf
+# memfd-Experten (2026-11-26): Experten-Puffer ueberlebt restart im systemd-FD-Store, stop gibt ihn frei
+# (FileDescriptorStorePreserve bleibt Default = restart). Nur wirksam mit LLAMA_EXPERT_MEMFD=1 im Profil.
+[Service]
+FileDescriptorStoreMax=1
+NotifyAccess=main
