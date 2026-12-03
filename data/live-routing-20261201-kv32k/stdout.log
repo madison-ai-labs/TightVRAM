@@ -1,0 +1,24 @@
+note: removed from the inherited environment: GEMINI_API_KEY, OPENAI_API_KEY
+{"pruefung": "explain kurz", "profil": "(kein Wunsch)", "http": 200}
+{"pruefung": "explain kurz", "profil": "bonsai-27b-mtp", "http": 200}
+{"pruefung": "explain kurz", "profil": "bonsai-27b", "http": 200}
+{"pruefung": "explain lang ~20.5k", "profil": "(kein Wunsch)", "http": 200}
+{"pruefung": "explain lang ~20.5k", "profil": "bonsai-27b-mtp", "http": 200}
+{"pruefung": "explain lang ~20.5k", "profil": "bonsai-27b", "http": 200}
+{"pruefung": "explain ueber 32768", "profil": "(kein Wunsch)", "http": 200}
+{"pruefung": "explain ueber 32768", "profil": "bonsai-27b-mtp", "http": 200}
+{"pruefung": "explain ueber 32768", "profil": "bonsai-27b", "http": 200}
+warte auf go/go-bonsai-27b
+{"pruefung": "explain vor roundtrip", "profil": "bonsai-27b", "http": 200}
+{"pruefung": "roundtrip kurz 1 tool_call", "profil": "bonsai-27b", "http": 200, "ok": true}
+{"pruefung": "roundtrip kurz 2 tool_result -> antwort", "profil": "bonsai-27b", "http": 200, "ok": true}
+{"pruefung": "case3 chat bonsai-27b ~20k (Wunsch strikt)", "profil": "bonsai-27b", "http": 403, "ok": true}
+warte auf go/go-bonsai-27b-mtp
+{"pruefung": "explain vor roundtrip", "profil": "bonsai-27b-mtp", "http": 200}
+{"pruefung": "case3 chat bonsai-27b ~20k bei GELADENEM mtp (kein Fallback)", "profil": "bonsai-27b", "http": 403, "ok": true}
+{"pruefung": "case2 chat ueber 32768 (mtp geladen)", "profil": "bonsai-27b-mtp", "http": 422, "ok": true}
+{"pruefung": "roundtrip kurz 1 tool_call", "profil": "bonsai-27b-mtp", "http": 200, "ok": true}
+{"pruefung": "roundtrip kurz 2 tool_result -> antwort", "profil": "bonsai-27b-mtp", "http": 200, "ok": true}
+{"pruefung": "roundtrip lang ~20k 1 tool_call", "profil": "bonsai-27b-mtp", "http": 200, "ok": true}
+{"pruefung": "roundtrip lang ~20k 2 tool_result -> antwort", "profil": "bonsai-27b-mtp", "http": 200, "ok": true}
+fertig

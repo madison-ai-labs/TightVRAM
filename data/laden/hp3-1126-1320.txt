@@ -1,0 +1,32 @@
+== hugetlb 8 GB
+size 8.00 GB = 3815 Hugepages
+register 0.574 s (1 Stuecke)  h2d 12.52 GB/s
+== hugetlb 12 GB
+size 12.00 GB = 5723 Hugepages
+register 0.616 s (1 Stuecke)  h2d 12.48 GB/s
+== hugetlb 16 GB
+size 16.00 GB = 7630 Hugepages
+register 0.665 s (1 Stuecke)  h2d 12.46 GB/s
+== hugetlb 20.21 GB, CHUNK_GB=4
+size 20.21 GB = 9637 Hugepages
+mmap (Reservierung) 0.933 s
+fill 0.700 s (28.9 GB/s)
+  [nach fill] MemFree=7540156 kB Cached=3918280 kB HugePages_Total=9637 HugePages_Surp=9637
+register FAIL invalid argument nach 3 Stuecken a 4.00 GiB
+munmap+close 0.019 s
+  [nach close] MemFree=16760276 kB Cached=1776064 kB HugePages_Total=6144 HugePages_Surp=6144
+== hugetlb 20.21 GB, CHUNK_GB=8
+register FAIL invalid argument nach 2 Stuecken a 8.00 GiB
+== 4K memfd 20.21 GB ganz
+fill 5.657 s (3.6 GB/s)
+  [nach fill] MemFree=10680596 kB Cached=20532944 kB HugePages_Total=0 HugePages_Surp=0
+register 1.223 s (1 Stuecke)  h2d 12.40 GB/s
+== 4K memfd 20.21 GB, CHUNK_GB=4
+fill 5.719 s (3.5 GB/s)
+  [nach fill] MemFree=10597292 kB Cached=20537844 kB HugePages_Total=0 HugePages_Surp=0
+register 0.908 s (5 Stuecke)  h2d 12.41 GB/s
+  ueber Stueckgrenze: h2d 90143.30 GB/s invalid argument
+== dmesg
+[93721.074269] Cannot map memory with base addr 0x7bc0c4400000 and size of 0x100000 pages
+[93723.111198] workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+[93723.455631] Cannot map memory with base addr 0x7b1067400000 and size of 0xb4a00 pages

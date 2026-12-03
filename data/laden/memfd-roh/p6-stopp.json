@@ -1,0 +1,31 @@
+{
+ "schritt": "p6-stopp",
+ "aktion": "stop",
+ "erwartung": "Unit weg, Store geschlossen, Shmem/MemAvailable wie vor p1",
+ "bis_health_s": null,
+ "mem_vor": {
+  "MemAvailable": 8.51,
+  "MemFree": 1.75,
+  "Cached": 28.52,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.51,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 7.12,
+  "max_belegt_GB": 24.1
+ },
+ "mem_nach": {
+  "MemAvailable": 31.7,
+  "MemFree": 24.89,
+  "Cached": 7.12,
+  "Shmem": 0.0
+ },
+ "unit": {
+  "ActiveState": "inactive",
+  "MainPID": "0",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 446 chars]"
+}

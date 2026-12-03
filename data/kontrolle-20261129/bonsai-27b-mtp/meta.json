@@ -1,0 +1,37 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/kontrolle-tools/tool-test.py",
+ "profil": "bonsai-27b-mtp",
+ "engine": "llama",
+ "against": "llama-server.service",
+ "profile_hash_erwartet": "4eb2d59f96c9",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "version: 0.7.0-dev (build 12262, commit 43f31f400)",
+ "exe": "/opt/llama.cpp/prism-43f31f400/llama-server",
+ "beginn": "2026-11-29T20:54:43+01:00",
+ "ende": "2026-11-29T20:58:26+01:00",
+ "vorher": {
+  "profil": "bonsai-27b-mtp",
+  "profile_hash": "4eb2d59f96c9a3ff821dc265b7c638fc7e2ea97281ad14546a03d78205070b06",
+  "pid": 70828,
+  "seit": "Sun 2026-11-29 20:54:36 CET",
+  "alias": "ternary-bonsai-2.5-27b-mtp"
+ },
+ "nachher": {
+  "profil": "bonsai-27b-mtp",
+  "profile_hash": "4eb2d59f96c9a3ff821dc265b7c638fc7e2ea97281ad14546a03d78205070b06",
+  "pid": 70828,
+  "seit": "Sun 2026-11-29 20:54:36 CET",
+  "alias": "ternary-bonsai-2.5-27b-mtp"
+ },
+ "fertig": true,
+ "grund": null
+}

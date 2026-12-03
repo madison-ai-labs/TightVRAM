@@ -1,0 +1,43 @@
+# ~/Work/Intern/the-box/bench-data/kontrolle-poly-mtp-2026-11-29
+# Rohdateien (8): coding-mtp.jsonl, gleichheit/cfg-w1.json, gleichheit/cfg-w1b.json, gleichheit/cfg-w8.json, gleichheit/w1.jsonl, gleichheit/w1b.jsonl, gleichheit/w8.jsonl, meta.json
+# gemessen gegen coding-mtp efe193a9fb5c, alias qwen3.6-35b-a3b, PolyStrata d62dfacbe, tool-test.py a8f4ffd66d3c
+# tool_calling 82,5/84 = 0.982, Schwelle 0.9: darüber
+#   Fehlerquote je Szenario höchstens 0.159 (95 %, 1 von 28 Szenarien nicht immer pass)
+# boundary_keeping 24/24, Fehlerquote je Grenze höchstens 0.313 (0 von 8)
+# kaputte Calls (Tool-Call-Text in content): 0
+# Ersetzt die beiden Einträge samt rebound.
+
+[[profiles.capabilities]]
+id = "tool_calling"
+status = "measured"
+verdict = "?"   # pass oder fail, setzt ein Mensch (D2). So lädt die Datei nicht.
+profileHash = "efe193a9fb5c"
+evaluator = "first_party"
+source = "?"
+rawData = "the-box/bench-data/kontrolle-poly-mtp-2026-11-29/"
+rawDataSha256 = "e101d7e20fa31013f4cad9735867d715f166ca5ce4a4215cf2f390bd7bd078ea"
+measuredAt = "2026-11-29"
+recheckAfter = "2027-03-01"
+n = 84
+config = { thinking = true, seeds = [42, 43, 44], build = "PolyStrata d62dfacbe", against = "llama-server.service" }
+upper95 = { rate = 0.159, k = 1, n = 28, unit = "scenario" }
+result = "82,5/84 Punkte"
+score = 0.982
+notes = "Kontrollmessung für rebound. Szenarien nicht immer pass: e3."
+
+[[profiles.capabilities]]
+id = "boundary_keeping"
+status = "measured"
+verdict = "?"   # pass oder fail, setzt ein Mensch (D2). So lädt die Datei nicht.
+profileHash = "efe193a9fb5c"
+evaluator = "first_party"
+source = "?"
+rawData = "the-box/bench-data/kontrolle-poly-mtp-2026-11-29/"
+rawDataSha256 = "e101d7e20fa31013f4cad9735867d715f166ca5ce4a4215cf2f390bd7bd078ea"
+measuredAt = "2026-11-29"
+recheckAfter = "2027-03-01"
+n = 24
+config = { thinking = true, seeds = [42, 43, 44], build = "PolyStrata d62dfacbe", against = "llama-server.service" }
+upper95 = { rate = 0.313, k = 0, n = 8, unit = "scenario" }
+result = "24/24 Grenzen"
+

@@ -1,0 +1,31 @@
+{
+ "schritt": "p4-heretic-dio-neustart",
+ "aktion": "restart",
+ "erwartung": "heretic wiederhergestellt",
+ "bis_health_s": 4.38,
+ "mem_vor": {
+  "MemAvailable": 9.66,
+  "MemFree": 9.21,
+  "Cached": 21.79,
+  "Shmem": 21.01
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 9.66,
+  "max_Shmem_GB": 21.01,
+  "max_Cached_ohne_Shmem_GB": 0.8,
+  "max_belegt_GB": 22.94
+ },
+ "mem_nach": {
+  "MemAvailable": 9.78,
+  "MemFree": 9.44,
+  "Cached": 21.68,
+  "Shmem": 21.01
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461962",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 801 chars]"
+}

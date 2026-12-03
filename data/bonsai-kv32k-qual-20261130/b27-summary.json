@@ -1,0 +1,25 @@
+{
+ "kind": "b27",
+ "args": "-m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 32768 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload -ctk q8_0 -ctv q8_0 --host 127.0.0.1 --port 8091 --no-webui",
+ "bin": "/opt/llama.cpp/prism-43f31f400/llama-server",
+ "usable": 7840,
+ "peak_total": 7189,
+ "spare": 651,
+ "peak_by_phase": {
+  "end": 7189,
+  "load": 7101,
+  "long": 7189,
+  "long-16k": 7189,
+  "long-24k": 7189,
+  "long-30k": 7189,
+  "long-8k": 7189,
+  "over": 7189,
+  "qual": 7189,
+  "roundtrip": 7189
+ },
+ "temp_max": 81,
+ "sw_thermal_samples": 1009,
+ "hw_slowdown_samples": 4,
+ "n_samples": 1886,
+ "crashed": false
+}

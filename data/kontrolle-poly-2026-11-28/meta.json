@@ -1,0 +1,37 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/heretic/tool-test.py",
+ "profil": "coding",
+ "engine": "poly",
+ "against": "poly-server.service",
+ "profile_hash_erwartet": "7cab868e9d6d",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "PolyStrata d62dfacbe",
+ "exe": "/usr/bin/python3.14",
+ "beginn": "2026-11-28T19:23:03+01:00",
+ "ende": "2026-11-28T19:32:56+01:00",
+ "vorher": {
+  "profil": "coding",
+  "profile_hash": "7cab868e9d6db21b0e39a0e755b7318c41458c495408819fc109b458c7510f6a",
+  "pid": 52549,
+  "seit": "Sat 2026-11-28 14:56:22 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "nachher": {
+  "profil": "coding",
+  "profile_hash": "7cab868e9d6db21b0e39a0e755b7318c41458c495408819fc109b458c7510f6a",
+  "pid": 52549,
+  "seit": "Sat 2026-11-28 14:56:22 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "fertig": true,
+ "grund": null
+}

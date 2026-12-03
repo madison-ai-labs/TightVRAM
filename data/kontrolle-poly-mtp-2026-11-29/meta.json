@@ -1,0 +1,37 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/heretic/tool-test.py",
+ "profil": "coding-mtp",
+ "engine": "poly",
+ "against": "poly-server.service",
+ "profile_hash_erwartet": "efe193a9fb5c",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "PolyStrata d62dfacbe",
+ "exe": "/usr/bin/python3.14",
+ "beginn": "2026-11-29T14:26:38+01:00",
+ "ende": "2026-11-29T14:34:14+01:00",
+ "vorher": {
+  "profil": "coding-mtp",
+  "profile_hash": "efe193a9fb5c7480a053a990dda372250331d67ddaf75e67e0858d7941118cfe",
+  "pid": 34896,
+  "seit": "Sun 2026-11-29 14:26:18 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "nachher": {
+  "profil": "coding-mtp",
+  "profile_hash": "efe193a9fb5c7480a053a990dda372250331d67ddaf75e67e0858d7941118cfe",
+  "pid": 34896,
+  "seit": "Sun 2026-11-29 14:26:18 CET",
+  "alias": "qwen3.6-35b-a3b"
+ },
+ "fertig": true,
+ "grund": null
+}

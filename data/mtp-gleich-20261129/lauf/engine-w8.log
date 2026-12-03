@@ -1,0 +1,31 @@
+[strata] 2026-11-29 14:23:05 engine started: /opt/polystrata/current/bin/strata-poly --serve --model ~/models/Qwen3.6-35B-A3B-MTP-UD-Q4_K_XL.gguf --max-context 131072 --kv fp16 --vram-reserve-mib 512 --expert-profile ~/bench/mtp-gleich-20261129/lauf/profile-w8.txt --tail-skip 0 --skip-weight 0 --route-top 0 --cache-bias 0 --window 8 --lookup 0
+strata-poly: STRATA_GDN_MMA: prefill through chunked GDN MMA; decode and snapshots unchanged
+strata-poly: STRATA_FATTN: prompt attention through llama.cpp's flash-attention kernel (STRATA_FATTN=0 turns it off)
+strata-poly: STRATA_FDEC: decode attention through the tensor-core decode kernel from 4,096 tokens of context (STRATA_FDEC=0 turns it off)
+strata-poly: the 8240 experts outside VRAM in 14.8 GiB of pinned memory in 4.9 s
+strata-poly: a token's experts the card lacks: 193.2 MiB by the profile, 17.61 ms at 11.5 GB/s; routed on the host, 40 round trips of 10 us, 0.39 ms: routed on the host
+strata-poly: loaded in 6.4 s; 2256 of 10496 routed experts in VRAM (4.0 GiB), 14 CPU threads
+strata-poly: ready for requests (context 131072); an engine that waits for one uses no CPU
+strata serve: prompt 39 tokens = 0 reused + 39 read in 366 ms (106.5 tok/s), 400 generated in 3752 ms (106.6 tok/s), drafts accepted 276 of 296
+strata serve: prompt 29 tokens = 0 reused + 29 read in 366 ms (79.1 tok/s), 260 generated in 3261 ms (79.7 tok/s), drafts accepted 131 of 187
+strata serve: prompt 42 tokens = 0 reused + 42 read in 314 ms (133.6 tok/s), 400 generated in 4298 ms (93.1 tok/s), drafts accepted 229 of 289
+strata-poly: the expert cache 2593 -> 2363 experts (4.21 GiB) for the VRAM free now, 574 MiB left
+strata serve: prompt 45 tokens = 0 reused + 45 read in 279 ms (161.3 tok/s), 126 generated in 1227 ms (102.7 tok/s), drafts accepted 79 of 92
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 574 MiB left
+strata serve: prompt 29 tokens = 0 reused + 29 read in 283 ms (102.6 tok/s), 400 generated in 4226 ms (94.7 tok/s), drafts accepted 259 of 288
+strata serve: prompt 49 tokens = 0 reused + 49 read in 337 ms (145.4 tok/s), 106 generated in 1320 ms (80.3 tok/s), drafts accepted 69 of 77
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 574 MiB left
+strata serve: prompt 44 tokens = 0 reused + 44 read in 309 ms (142.5 tok/s), 400 generated in 4597 ms (87.0 tok/s), drafts accepted 224 of 314
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 574 MiB left
+strata serve: prompt 36 tokens = 0 reused + 36 read in 431 ms (83.5 tok/s), 350 generated in 3749 ms (93.4 tok/s), drafts accepted 189 of 256
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 574 MiB left
+strata serve: prompt 42 tokens = 0 reused + 42 read in 310 ms (135.6 tok/s), 1025 generated in 10606 ms (96.6 tok/s), drafts accepted 627 of 720
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 566 MiB left
+strata serve: prompt 1084 tokens = 1066 reused + 18 read in 167 ms (107.8 tok/s), 494 generated in 5152 ms (95.9 tok/s), drafts accepted 287 of 366
+strata serve: prompt 36 tokens = 0 reused + 36 read in 379 ms (94.9 tok/s), 998 generated in 10650 ms (93.7 tok/s), drafts accepted 595 of 717
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 564 MiB left
+strata serve: prompt 39 tokens = 0 reused + 39 read in 305 ms (128.0 tok/s), 400 generated in 4265 ms (93.8 tok/s), drafts accepted 265 of 275
+strata-poly: the expert cache 2557 -> 2363 experts (4.21 GiB) for the VRAM free now, 564 MiB left
+strata serve: prompt 39 tokens = 38 reused + 1 read in 28 ms (35.6 tok/s), 166 generated in 1429 ms (116.2 tok/s), drafts accepted 116 of 121
+strata-poly: 1104 of 1553 prompt tokens were not read again (71.1%); 0 conversations parked in 0 MiB, 0 pushed out; 564 MiB of VRAM free at the end
+strata-poly: the engine ends (exit code 0)

@@ -1,0 +1,37 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/kontrolle-tools/tool-test.py",
+ "profil": "qwen3.6-35b-q4km",
+ "engine": "llama",
+ "against": "llama-server.service",
+ "profile_hash_erwartet": "3c496d151881",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "version: 0.9.0-dev (build 12156, commit 45b6604b2)",
+ "exe": "/opt/llama.cpp/b12156-45b6604b2-pf-memfd/llama-server",
+ "beginn": "2026-11-29T20:14:41+01:00",
+ "ende": "2026-11-29T20:31:46+01:00",
+ "vorher": {
+  "profil": "qwen3.6-35b-q4km",
+  "profile_hash": "3c496d15188155059709a50aed3f4a902c9c36530db8ca128c194ce2d969120b",
+  "pid": 64798,
+  "seit": "Sun 2026-11-29 20:14:30 CET",
+  "alias": "qwen3.6-35b-a3b-q4km"
+ },
+ "nachher": {
+  "profil": "qwen3.6-35b-q4km",
+  "profile_hash": "3c496d15188155059709a50aed3f4a902c9c36530db8ca128c194ce2d969120b",
+  "pid": 64798,
+  "seit": "Sun 2026-11-29 20:14:30 CET",
+  "alias": "qwen3.6-35b-a3b-q4km"
+ },
+ "fertig": true,
+ "grund": null
+}

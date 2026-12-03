@@ -1,0 +1,38 @@
+0.00.038.520 I srv  llama_server: initializing ...
+0.00.038.529 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.038.605 I srv  init_listene: The UI is disabled
+0.00.038.606 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.038.676 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.041.111 I srv    load_model: loading model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.00.080.480 I cmn  common_init_: using MTP draft depth 2 on CUDA (set --spec-draft-n-max to override)
+0.01.446.732 I cmn          init: llama threadpool init, n_threads = 10
+0.01.519.567 I common_speculative_init_result: creating MTP draft context against the target model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.01.528.601 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.01.528.604 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.01.528.604 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.01.755.904 I srv    load_model: loaded multimodal model, '~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf'
+0.01.755.919 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+0.01.757.029 I spec common_specu: MTP chained drafts off: off by default (LLAMA_MTP_CHAIN=1 turns it on)
+0.01.757.038 I srv    load_model: speculative decoding enabled: draft-mtp
+0.01.761.172 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.01.761.209 I srv  server_run_i: model loaded
+0.01.761.213 I srv  server_on_li: listening on http://127.0.0.1:8091
+0.02.078.417 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.078.478 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.07.058.265 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   4096, progress = 0.26, t =   4.77 s / 859.26 tokens per second
+0.09.598.490 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   6144, progress = 0.39, t =   7.30 s / 841.75 tokens per second
+0.12.204.312 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   8192, progress = 0.52, t =   9.90 s / 827.76 tokens per second
+0.14.878.243 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  10240, progress = 0.65, t =  12.56 s / 815.18 tokens per second
+0.17.649.845 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  12288, progress = 0.78, t =  15.33 s / 801.75 tokens per second
+0.20.451.108 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  14336, progress = 0.91, t =  18.12 s / 791.22 tokens per second
+0.22.314.824 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  15646, progress = 0.99, t =  20.14 s / 776.95 tokens per second
+0.22.558.835 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  15774, progress = 1.00, t =  20.40 s / 773.15 tokens per second
+0.24.947.804 I slot print_timing: id  0 | task 0 | prompt eval time =   20586.27 ms / 15778 tokens (    1.30 ms per token,   766.43 tokens per second)
+0.24.947.807 I slot print_timing: id  0 | task 0 |        eval time =    2283.03 ms /   200 tokens (   11.47 ms per token,    87.16 tokens per second)
+0.24.947.807 I slot print_timing: id  0 | task 0 |       total time =   22869.30 ms / 15978 tokens
+0.24.947.811 I slot print_timing: id  0 | task 0 |    graphs reused =        141
+0.24.947.811 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.24.947.813 I slot print_timing: id  0 | task 0 | draft acceptance = 0.69880 (  116 accepted /   166 generated), mean len =  2.40
+0.24.954.639 I slot      release: id  0 | task 0 | stop processing: n_tokens = 15977, truncated = 0
+0.25.955.397 I srv    operator(): operator(): cleaning up before exit...

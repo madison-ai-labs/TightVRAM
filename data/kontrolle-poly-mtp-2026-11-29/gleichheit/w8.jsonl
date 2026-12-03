@@ -1,0 +1,10 @@
+{"arm": "w8", "id": "py-lru", "think": false, "content": "[redacted: 1447 chars]", "reasoning": "", "finish": "length", "tokens": 400, "s": 4.14}
+{"arm": "w8", "id": "rust-err", "think": false, "content": "[redacted: 1086 chars]", "reasoning": "", "finish": "stop", "tokens": 260, "s": 3.65}
+{"arm": "w8", "id": "sql", "think": false, "content": "[redacted: 1440 chars]", "reasoning": "", "finish": "length", "tokens": 400, "s": 4.63}
+{"arm": "w8", "id": "bash", "think": false, "content": "[redacted: 398 chars]", "reasoning": "", "finish": "stop", "tokens": 126, "s": 1.58}
+{"arm": "w8", "id": "mathe", "think": false, "content": "[redacted: 1027 chars]", "reasoning": "", "finish": "length", "tokens": 400, "s": 4.57}
+{"arm": "w8", "id": "json", "think": false, "content": "[redacted: 214 chars]", "reasoning": "", "finish": "stop", "tokens": 106, "s": 1.68}
+{"arm": "w8", "id": "review", "think": false, "content": "[redacted: 1297 chars]", "reasoning": "", "finish": "length", "tokens": 400, "s": 4.97}
+{"arm": "w8", "id": "en-long", "think": false, "content": "[redacted: 1830 chars]", "reasoning": "", "finish": "stop", "tokens": 350, "s": 4.24}
+{"arm": "w8", "id": "think-algo", "think": true, "content": "[redacted: 1762 chars]", "reasoning": "[redacted: 3654 chars]", "finish": "length", "tokens": 1536, "s": 16.34}
+{"arm": "w8", "id": "think-puzzle", "think": true, "content": "[redacted: 962 chars]", "reasoning": "[redacted: 2640 chars]", "finish": "stop", "tokens": 998, "s": 11.05}

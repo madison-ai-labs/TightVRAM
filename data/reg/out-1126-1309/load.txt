@@ -1,0 +1,4 @@
+prof-r1 health_after=17.428089317 s
+prof-r2 health_after=15.589645962 s
+prof-r3 health_after=14.163902415 s
+dienst-r1 health_after=14.194888819 s

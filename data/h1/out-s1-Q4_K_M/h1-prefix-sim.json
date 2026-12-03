@@ -1,0 +1,7046 @@
+{
+ "meta": {
+  "source_repo": "https://github.com/ggml-org/llama.cpp",
+  "commit": "a866b4ade63921826c530307a368fbca3a334a0b",
+  "seed": 1,
+  "scale": 1.0,
+  "generator": "h5_session_gen.py",
+  "n_messages": 73,
+  "n_user": 8,
+  "n_batch": 4096,
+  "n_ubatch": 4096,
+  "gguf": "Qwen3.6-35B-A3B-Q4_K_M.gguf"
+ },
+ "variants": {
+  "think_on-client_reasoning_no-preserve_no": [
+   {
+    "step": 1,
+    "after": "user",
+    "prompt": 430,
+    "gen": 586,
+    "lcp": 0,
+    "llama_cms8192": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "llama_cms2048": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "poly": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": null,
+     "checkpoints": 2
+    },
+    "rs": {
+     "start": 400,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 3,
+    "after": "tool",
+    "prompt": 892,
+    "gen": 439,
+    "lcp": 429,
+    "llama_cms8192": {
+     "start": 426,
+     "new": 463,
+     "ckpt_loss": 3,
+     "processed": 466,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 426,
+     "new": 463,
+     "ckpt_loss": 3,
+     "processed": 466,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "poly": {
+     "start": 429,
+     "new": 463,
+     "ckpt_loss": 0,
+     "processed": 463,
+     "batches": null,
+     "checkpoints": 4
+    },
+    "rs": {
+     "start": 425,
+     "new": 463,
+     "ckpt_loss": 4,
+     "processed": 467,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 5,
+    "after": "tool",
+    "prompt": 3112,
+    "gen": 613,
+    "lcp": 891,
+    "llama_cms8192": {
+     "start": 888,
+     "new": 2221,
+     "ckpt_loss": 3,
+     "processed": 2224,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 888,
+     "new": 2221,
+     "ckpt_loss": 3,
+     "processed": 2224,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 891,
+     "new": 2221,
+     "ckpt_loss": 0,
+     "processed": 2221,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 887,
+     "new": 2221,
+     "ckpt_loss": 4,
+     "processed": 2225,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 7,
+    "after": "tool",
+    "prompt": 5159,
+    "gen": 608,
+    "lcp": 3111,
+    "llama_cms8192": {
+     "start": 3108,
+     "new": 2048,
+     "ckpt_loss": 3,
+     "processed": 2051,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 3108,
+     "new": 2048,
+     "ckpt_loss": 3,
+     "processed": 2051,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 3111,
+     "new": 2048,
+     "ckpt_loss": 0,
+     "processed": 2048,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 3107,
+     "new": 2048,
+     "ckpt_loss": 4,
+     "processed": 2052,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 9,
+    "after": "tool",
+    "prompt": 7268,
+    "gen": 249,
+    "lcp": 5158,
+    "llama_cms8192": {
+     "start": 5155,
+     "new": 2110,
+     "ckpt_loss": 3,
+     "processed": 2113,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 5155,
+     "new": 2110,
+     "ckpt_loss": 3,
+     "processed": 2113,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 5158,
+     "new": 2110,
+     "ckpt_loss": 0,
+     "processed": 2110,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 5154,
+     "new": 2110,
+     "ckpt_loss": 4,
+     "processed": 2114,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 11,
+    "after": "tool",
+    "prompt": 7526,
+    "gen": 560,
+    "lcp": 7267,
+    "llama_cms8192": {
+     "start": 7264,
+     "new": 259,
+     "ckpt_loss": 3,
+     "processed": 262,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 7264,
+     "new": 259,
+     "ckpt_loss": 3,
+     "processed": 262,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 7267,
+     "new": 259,
+     "ckpt_loss": 0,
+     "processed": 259,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7263,
+     "new": 259,
+     "ckpt_loss": 4,
+     "processed": 263,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 13,
+    "after": "user",
+    "prompt": 7687,
+    "gen": 186,
+    "lcp": 428,
+    "llama_cms8192": {
+     "start": 426,
+     "new": 7259,
+     "ckpt_loss": 2,
+     "processed": 7261,
+     "batches": 4,
+     "checkpoints": 6
+    },
+    "llama_cms2048": {
+     "start": 426,
+     "new": 7259,
+     "ckpt_loss": 2,
+     "processed": 7261,
+     "batches": 6,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 425,
+     "new": 7259,
+     "ckpt_loss": 3,
+     "processed": 7262,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 7259,
+     "ckpt_loss": 28,
+     "processed": 7287,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 15,
+    "after": "tool",
+    "prompt": 8296,
+    "gen": 344,
+    "lcp": 7686,
+    "llama_cms8192": {
+     "start": 7683,
+     "new": 610,
+     "ckpt_loss": 3,
+     "processed": 613,
+     "batches": 3,
+     "checkpoints": 9
+    },
+    "llama_cms2048": {
+     "start": 7683,
+     "new": 610,
+     "ckpt_loss": 3,
+     "processed": 613,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 7686,
+     "new": 610,
+     "ckpt_loss": 0,
+     "processed": 610,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7682,
+     "new": 610,
+     "ckpt_loss": 4,
+     "processed": 614,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 17,
+    "after": "tool",
+    "prompt": 10383,
+    "gen": 276,
+    "lcp": 8295,
+    "llama_cms8192": {
+     "start": 8292,
+     "new": 2088,
+     "ckpt_loss": 3,
+     "processed": 2091,
+     "batches": 3,
+     "checkpoints": 12
+    },
+    "llama_cms2048": {
+     "start": 8292,
+     "new": 2088,
+     "ckpt_loss": 3,
+     "processed": 2091,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 8295,
+     "new": 2088,
+     "ckpt_loss": 0,
+     "processed": 2088,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 8291,
+     "new": 2088,
+     "ckpt_loss": 4,
+     "processed": 2092,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 19,
+    "after": "tool",
+    "prompt": 12093,
+    "gen": 334,
+    "lcp": 10382,
+    "llama_cms8192": {
+     "start": 10379,
+     "new": 1711,
+     "ckpt_loss": 3,
+     "processed": 1714,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "llama_cms2048": {
+     "start": 10379,
+     "new": 1711,
+     "ckpt_loss": 3,
+     "processed": 1714,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 10382,
+     "new": 1711,
+     "ckpt_loss": 0,
+     "processed": 1711,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 10378,
+     "new": 1711,
+     "ckpt_loss": 4,
+     "processed": 1715,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 21,
+    "after": "tool",
+    "prompt": 12159,
+    "gen": 420,
+    "lcp": 12092,
+    "llama_cms8192": {
+     "start": 12089,
+     "new": 67,
+     "ckpt_loss": 3,
+     "processed": 70,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "llama_cms2048": {
+     "start": 12089,
+     "new": 67,
+     "ckpt_loss": 3,
+     "processed": 70,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 12092,
+     "new": 67,
+     "ckpt_loss": 0,
+     "processed": 67,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12088,
+     "new": 67,
+     "ckpt_loss": 4,
+     "processed": 71,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 23,
+    "after": "user",
+    "prompt": 12234,
+    "gen": 321,
+    "lcp": 7685,
+    "llama_cms8192": {
+     "start": 7683,
+     "new": 4549,
+     "ckpt_loss": 2,
+     "processed": 4551,
+     "batches": 4,
+     "checkpoints": 10
+    },
+    "llama_cms2048": {
+     "start": 7683,
+     "new": 4549,
+     "ckpt_loss": 2,
+     "processed": 4551,
+     "batches": 6,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 6144,
+     "new": 4549,
+     "ckpt_loss": 1541,
+     "processed": 6090,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 4549,
+     "ckpt_loss": 7285,
+     "processed": 11834,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 25,
+    "after": "tool",
+    "prompt": 12356,
+    "gen": 217,
+    "lcp": 12233,
+    "llama_cms8192": {
+     "start": 12230,
+     "new": 123,
+     "ckpt_loss": 3,
+     "processed": 126,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "llama_cms2048": {
+     "start": 12230,
+     "new": 123,
+     "ckpt_loss": 3,
+     "processed": 126,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 12233,
+     "new": 123,
+     "ckpt_loss": 0,
+     "processed": 123,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12229,
+     "new": 123,
+     "ckpt_loss": 4,
+     "processed": 127,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 27,
+    "after": "tool",
+    "prompt": 12570,
+    "gen": 393,
+    "lcp": 12355,
+    "llama_cms8192": {
+     "start": 12352,
+     "new": 215,
+     "ckpt_loss": 3,
+     "processed": 218,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "llama_cms2048": {
+     "start": 12352,
+     "new": 215,
+     "ckpt_loss": 3,
+     "processed": 218,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 12355,
+     "new": 215,
+     "ckpt_loss": 0,
+     "processed": 215,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12351,
+     "new": 215,
+     "ckpt_loss": 4,
+     "processed": 219,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 29,
+    "after": "tool",
+    "prompt": 15683,
+    "gen": 253,
+    "lcp": 12569,
+    "llama_cms8192": {
+     "start": 12566,
+     "new": 3114,
+     "ckpt_loss": 3,
+     "processed": 3117,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "llama_cms2048": {
+     "start": 12566,
+     "new": 3114,
+     "ckpt_loss": 3,
+     "processed": 3117,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 12569,
+     "new": 3114,
+     "ckpt_loss": 0,
+     "processed": 3114,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12565,
+     "new": 3114,
+     "ckpt_loss": 4,
+     "processed": 3118,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 31,
+    "after": "tool",
+    "prompt": 17580,
+    "gen": 399,
+    "lcp": 15682,
+    "llama_cms8192": {
+     "start": 15679,
+     "new": 1898,
+     "ckpt_loss": 3,
+     "processed": 1901,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "llama_cms2048": {
+     "start": 15679,
+     "new": 1898,
+     "ckpt_loss": 3,
+     "processed": 1901,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 15682,
+     "new": 1898,
+     "ckpt_loss": 0,
+     "processed": 1898,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 15678,
+     "new": 1898,
+     "ckpt_loss": 4,
+     "processed": 1902,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 33,
+    "after": "user",
+    "prompt": 17785,
+    "gen": 379,
+    "lcp": 12232,
+    "llama_cms8192": {
+     "start": 12230,
+     "new": 5553,
+     "ckpt_loss": 2,
+     "processed": 5555,
+     "batches": 4,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 12230,
+     "new": 5553,
+     "ckpt_loss": 2,
+     "processed": 5555,
+     "batches": 5,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 8192,
+     "new": 5553,
+     "ckpt_loss": 4040,
+     "processed": 9593,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 5553,
+     "ckpt_loss": 11832,
+     "processed": 17385,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 35,
+    "after": "tool",
+    "prompt": 18093,
+    "gen": 230,
+    "lcp": 17784,
+    "llama_cms8192": {
+     "start": 17781,
+     "new": 309,
+     "ckpt_loss": 3,
+     "processed": 312,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 17781,
+     "new": 309,
+     "ckpt_loss": 3,
+     "processed": 312,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 17784,
+     "new": 309,
+     "ckpt_loss": 0,
+     "processed": 309,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 17780,
+     "new": 309,
+     "ckpt_loss": 4,
+     "processed": 313,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 37,
+    "after": "tool",
+    "prompt": 18920,
+    "gen": 664,
+    "lcp": 18092,
+    "llama_cms8192": {
+     "start": 18089,
+     "new": 828,
+     "ckpt_loss": 3,
+     "processed": 831,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 18089,
+     "new": 828,
+     "ckpt_loss": 3,
+     "processed": 831,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 18092,
+     "new": 828,
+     "ckpt_loss": 0,
+     "processed": 828,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18088,
+     "new": 828,
+     "ckpt_loss": 4,
+     "processed": 832,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 39,
+    "after": "tool",
+    "prompt": 19148,
+    "gen": 701,
+    "lcp": 18919,
+    "llama_cms8192": {
+     "start": 18916,
+     "new": 229,
+     "ckpt_loss": 3,
+     "processed": 232,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 18916,
+     "new": 229,
+     "ckpt_loss": 3,
+     "processed": 232,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 18919,
+     "new": 229,
+     "ckpt_loss": 0,
+     "processed": 229,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18915,
+     "new": 229,
+     "ckpt_loss": 4,
+     "processed": 233,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 41,
+    "after": "tool",
+    "prompt": 21356,
+    "gen": 791,
+    "lcp": 19147,
+    "llama_cms8192": {
+     "start": 19144,
+     "new": 2209,
+     "ckpt_loss": 3,
+     "processed": 2212,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 19144,
+     "new": 2209,
+     "ckpt_loss": 3,
+     "processed": 2212,
+     "batches": 3,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 19147,
+     "new": 2209,
+     "ckpt_loss": 0,
+     "processed": 2209,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 19143,
+     "new": 2209,
+     "ckpt_loss": 4,
+     "processed": 2213,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 43,
+    "after": "user",
+    "prompt": 21582,
+    "gen": 497,
+    "lcp": 17783,
+    "llama_cms8192": {
+     "start": 17781,
+     "new": 3799,
+     "ckpt_loss": 2,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "llama_cms2048": {
+     "start": 17781,
+     "new": 3799,
+     "ckpt_loss": 2,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 12288,
+     "new": 3799,
+     "ckpt_loss": 5495,
+     "processed": 9294,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 3799,
+     "ckpt_loss": 17383,
+     "processed": 21182,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 45,
+    "after": "tool",
+    "prompt": 21691,
+    "gen": 526,
+    "lcp": 21581,
+    "llama_cms8192": {
+     "start": 21578,
+     "new": 110,
+     "ckpt_loss": 3,
+     "processed": 113,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "llama_cms2048": {
+     "start": 21578,
+     "new": 110,
+     "ckpt_loss": 3,
+     "processed": 113,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 21581,
+     "new": 110,
+     "ckpt_loss": 0,
+     "processed": 110,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21577,
+     "new": 110,
+     "ckpt_loss": 4,
+     "processed": 114,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 47,
+    "after": "tool",
+    "prompt": 22287,
+    "gen": 612,
+    "lcp": 21690,
+    "llama_cms8192": {
+     "start": 21687,
+     "new": 597,
+     "ckpt_loss": 3,
+     "processed": 600,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "llama_cms2048": {
+     "start": 21687,
+     "new": 597,
+     "ckpt_loss": 3,
+     "processed": 600,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 21690,
+     "new": 597,
+     "ckpt_loss": 0,
+     "processed": 597,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21686,
+     "new": 597,
+     "ckpt_loss": 4,
+     "processed": 601,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 49,
+    "after": "tool",
+    "prompt": 26015,
+    "gen": 439,
+    "lcp": 22286,
+    "llama_cms8192": {
+     "start": 22283,
+     "new": 3729,
+     "ckpt_loss": 3,
+     "processed": 3732,
+     "batches": 3,
+     "checkpoints": 27
+    },
+    "llama_cms2048": {
+     "start": 22283,
+     "new": 3729,
+     "ckpt_loss": 3,
+     "processed": 3732,
+     "batches": 3,
+     "checkpoints": 10
+    },
+    "poly": {
+     "start": 22286,
+     "new": 3729,
+     "ckpt_loss": 0,
+     "processed": 3729,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22282,
+     "new": 3729,
+     "ckpt_loss": 4,
+     "processed": 3733,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 51,
+    "after": "tool",
+    "prompt": 29393,
+    "gen": 365,
+    "lcp": 26014,
+    "llama_cms8192": {
+     "start": 26011,
+     "new": 3379,
+     "ckpt_loss": 3,
+     "processed": 3382,
+     "batches": 3,
+     "checkpoints": 30
+    },
+    "llama_cms2048": {
+     "start": 26011,
+     "new": 3379,
+     "ckpt_loss": 3,
+     "processed": 3382,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 26014,
+     "new": 3379,
+     "ckpt_loss": 0,
+     "processed": 3379,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 26010,
+     "new": 3379,
+     "ckpt_loss": 4,
+     "processed": 3383,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 53,
+    "after": "user",
+    "prompt": 29595,
+    "gen": 589,
+    "lcp": 21580,
+    "llama_cms8192": {
+     "start": 21578,
+     "new": 8015,
+     "ckpt_loss": 2,
+     "processed": 8017,
+     "batches": 4,
+     "checkpoints": 22
+    },
+    "llama_cms2048": {
+     "start": 21548,
+     "new": 8015,
+     "ckpt_loss": 32,
+     "processed": 8047,
+     "batches": 5,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 16384,
+     "new": 8015,
+     "ckpt_loss": 5196,
+     "processed": 13211,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 8015,
+     "ckpt_loss": 21180,
+     "processed": 29195,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 55,
+    "after": "tool",
+    "prompt": 29901,
+    "gen": 297,
+    "lcp": 29594,
+    "llama_cms8192": {
+     "start": 29591,
+     "new": 307,
+     "ckpt_loss": 3,
+     "processed": 310,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "llama_cms2048": {
+     "start": 29591,
+     "new": 307,
+     "ckpt_loss": 3,
+     "processed": 310,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 29594,
+     "new": 307,
+     "ckpt_loss": 0,
+     "processed": 307,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29590,
+     "new": 307,
+     "ckpt_loss": 4,
+     "processed": 311,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 57,
+    "after": "tool",
+    "prompt": 31689,
+    "gen": 386,
+    "lcp": 29900,
+    "llama_cms8192": {
+     "start": 29897,
+     "new": 1789,
+     "ckpt_loss": 3,
+     "processed": 1792,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "llama_cms2048": {
+     "start": 29897,
+     "new": 1789,
+     "ckpt_loss": 3,
+     "processed": 1792,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 29900,
+     "new": 1789,
+     "ckpt_loss": 0,
+     "processed": 1789,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29896,
+     "new": 1789,
+     "ckpt_loss": 4,
+     "processed": 1793,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 59,
+    "after": "user",
+    "prompt": 31887,
+    "gen": 576,
+    "lcp": 29593,
+    "llama_cms8192": {
+     "start": 29591,
+     "new": 2294,
+     "ckpt_loss": 2,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 29591,
+     "new": 2294,
+     "ckpt_loss": 2,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2294,
+     "ckpt_loss": 9113,
+     "processed": 11407,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2294,
+     "ckpt_loss": 29193,
+     "processed": 31487,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 61,
+    "after": "tool",
+    "prompt": 33329,
+    "gen": 450,
+    "lcp": 31886,
+    "llama_cms8192": {
+     "start": 31883,
+     "new": 1443,
+     "ckpt_loss": 3,
+     "processed": 1446,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 31883,
+     "new": 1443,
+     "ckpt_loss": 3,
+     "processed": 1446,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "poly": {
+     "start": 31886,
+     "new": 1443,
+     "ckpt_loss": 0,
+     "processed": 1443,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 31882,
+     "new": 1443,
+     "ckpt_loss": 4,
+     "processed": 1447,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 63,
+    "after": "tool",
+    "prompt": 34437,
+    "gen": 346,
+    "lcp": 33328,
+    "llama_cms8192": {
+     "start": 33325,
+     "new": 1109,
+     "ckpt_loss": 3,
+     "processed": 1112,
+     "batches": 3,
+     "checkpoints": 7
+    },
+    "llama_cms2048": {
+     "start": 33325,
+     "new": 1109,
+     "ckpt_loss": 3,
+     "processed": 1112,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "poly": {
+     "start": 33328,
+     "new": 1109,
+     "ckpt_loss": 0,
+     "processed": 1109,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 33324,
+     "new": 1109,
+     "ckpt_loss": 4,
+     "processed": 1113,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 65,
+    "after": "user",
+    "prompt": 34619,
+    "gen": 536,
+    "lcp": 31885,
+    "llama_cms8192": {
+     "start": 31848,
+     "new": 2734,
+     "ckpt_loss": 37,
+     "processed": 2771,
+     "batches": 3,
+     "checkpoints": 7
+    },
+    "llama_cms2048": {
+     "start": 31883,
+     "new": 2734,
+     "ckpt_loss": 2,
+     "processed": 2736,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2734,
+     "ckpt_loss": 11405,
+     "processed": 14139,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2734,
+     "ckpt_loss": 31485,
+     "processed": 34219,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 67,
+    "after": "tool",
+    "prompt": 34842,
+    "gen": 212,
+    "lcp": 34618,
+    "llama_cms8192": {
+     "start": 34615,
+     "new": 224,
+     "ckpt_loss": 3,
+     "processed": 227,
+     "batches": 3,
+     "checkpoints": 10
+    },
+    "llama_cms2048": {
+     "start": 34615,
+     "new": 224,
+     "ckpt_loss": 3,
+     "processed": 227,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 34618,
+     "new": 224,
+     "ckpt_loss": 0,
+     "processed": 224,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34614,
+     "new": 224,
+     "ckpt_loss": 4,
+     "processed": 228,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 69,
+    "after": "tool",
+    "prompt": 35608,
+    "gen": 524,
+    "lcp": 34841,
+    "llama_cms8192": {
+     "start": 34838,
+     "new": 767,
+     "ckpt_loss": 3,
+     "processed": 770,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "llama_cms2048": {
+     "start": 34838,
+     "new": 767,
+     "ckpt_loss": 3,
+     "processed": 770,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 34841,
+     "new": 767,
+     "ckpt_loss": 0,
+     "processed": 767,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34837,
+     "new": 767,
+     "ckpt_loss": 4,
+     "processed": 771,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 71,
+    "after": "tool",
+    "prompt": 45236,
+    "gen": 729,
+    "lcp": 35607,
+    "llama_cms8192": {
+     "start": 35604,
+     "new": 9629,
+     "ckpt_loss": 3,
+     "processed": 9632,
+     "batches": 5,
+     "checkpoints": 16
+    },
+    "llama_cms2048": {
+     "start": 35604,
+     "new": 9629,
+     "ckpt_loss": 3,
+     "processed": 9632,
+     "batches": 5,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 35607,
+     "new": 9629,
+     "ckpt_loss": 0,
+     "processed": 9629,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 35603,
+     "new": 9629,
+     "ckpt_loss": 4,
+     "processed": 9633,
+     "batches": null,
+     "checkpoints": 1
+    }
+   }
+  ],
+  "think_on-client_reasoning_yes-preserve_no": [
+   {
+    "step": 1,
+    "after": "user",
+    "prompt": 430,
+    "gen": 586,
+    "lcp": 0,
+    "llama_cms8192": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "llama_cms2048": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "poly": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": null,
+     "checkpoints": 2
+    },
+    "rs": {
+     "start": 400,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 3,
+    "after": "tool",
+    "prompt": 1435,
+    "gen": 439,
+    "lcp": 1016,
+    "llama_cms8192": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "poly": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": null,
+     "checkpoints": 4
+    },
+    "rs": {
+     "start": 425,
+     "new": 419,
+     "ckpt_loss": 591,
+     "processed": 1010,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 5,
+    "after": "tool",
+    "prompt": 4049,
+    "gen": 613,
+    "lcp": 1874,
+    "llama_cms8192": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 1430,
+     "new": 2175,
+     "ckpt_loss": 444,
+     "processed": 2619,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 7,
+    "after": "tool",
+    "prompt": 6644,
+    "gen": 608,
+    "lcp": 4662,
+    "llama_cms8192": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 4044,
+     "new": 1982,
+     "ckpt_loss": 618,
+     "processed": 2600,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 9,
+    "after": "tool",
+    "prompt": 9302,
+    "gen": 249,
+    "lcp": 7252,
+    "llama_cms8192": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 6639,
+     "new": 2050,
+     "ckpt_loss": 613,
+     "processed": 2663,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 11,
+    "after": "tool",
+    "prompt": 9754,
+    "gen": 560,
+    "lcp": 9551,
+    "llama_cms8192": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 9297,
+     "new": 203,
+     "ckpt_loss": 254,
+     "processed": 457,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 13,
+    "after": "user",
+    "prompt": 7687,
+    "gen": 186,
+    "lcp": 428,
+    "llama_cms8192": {
+     "start": 426,
+     "new": 7259,
+     "ckpt_loss": 2,
+     "processed": 7261,
+     "batches": 4,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 426,
+     "new": 7259,
+     "ckpt_loss": 2,
+     "processed": 7261,
+     "batches": 6,
+     "checkpoints": 7
+    },
+    "poly": {
+     "start": 425,
+     "new": 7259,
+     "ckpt_loss": 3,
+     "processed": 7262,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 7259,
+     "ckpt_loss": 28,
+     "processed": 7287,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 15,
+    "after": "tool",
+    "prompt": 8433,
+    "gen": 344,
+    "lcp": 7873,
+    "llama_cms8192": {
+     "start": 7873,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 7873,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": 3,
+     "checkpoints": 10
+    },
+    "poly": {
+     "start": 7873,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7682,
+     "new": 560,
+     "ckpt_loss": 191,
+     "processed": 751,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 17,
+    "after": "tool",
+    "prompt": 10805,
+    "gen": 276,
+    "lcp": 8777,
+    "llama_cms8192": {
+     "start": 8777,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 8777,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 8777,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 8428,
+     "new": 2028,
+     "ckpt_loss": 349,
+     "processed": 2377,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 19,
+    "after": "tool",
+    "prompt": 12730,
+    "gen": 334,
+    "lcp": 11081,
+    "llama_cms8192": {
+     "start": 11081,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 11081,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 11081,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 10800,
+     "new": 1649,
+     "ckpt_loss": 281,
+     "processed": 1930,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 21,
+    "after": "tool",
+    "prompt": 13078,
+    "gen": 420,
+    "lcp": 13064,
+    "llama_cms8192": {
+     "start": 13064,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 13064,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 13064,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12725,
+     "new": 14,
+     "ckpt_loss": 339,
+     "processed": 353,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 23,
+    "after": "user",
+    "prompt": 12234,
+    "gen": 321,
+    "lcp": 7685,
+    "llama_cms8192": {
+     "start": 7683,
+     "new": 4549,
+     "ckpt_loss": 2,
+     "processed": 4551,
+     "batches": 4,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 7683,
+     "new": 4549,
+     "ckpt_loss": 2,
+     "processed": 4551,
+     "batches": 6,
+     "checkpoints": 12
+    },
+    "poly": {
+     "start": 4096,
+     "new": 4549,
+     "ckpt_loss": 3589,
+     "processed": 8138,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 4549,
+     "ckpt_loss": 7285,
+     "processed": 11834,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 25,
+    "after": "tool",
+    "prompt": 12643,
+    "gen": 217,
+    "lcp": 12555,
+    "llama_cms8192": {
+     "start": 12555,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 12555,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "poly": {
+     "start": 12555,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12229,
+     "new": 88,
+     "ckpt_loss": 326,
+     "processed": 414,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 27,
+    "after": "tool",
+    "prompt": 13031,
+    "gen": 393,
+    "lcp": 12860,
+    "llama_cms8192": {
+     "start": 12860,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 12860,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "poly": {
+     "start": 12860,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12638,
+     "new": 171,
+     "ckpt_loss": 222,
+     "processed": 393,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 29,
+    "after": "tool",
+    "prompt": 16479,
+    "gen": 253,
+    "lcp": 13424,
+    "llama_cms8192": {
+     "start": 13424,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 13424,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "poly": {
+     "start": 13424,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 13026,
+     "new": 3055,
+     "ckpt_loss": 398,
+     "processed": 3453,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 31,
+    "after": "tool",
+    "prompt": 18564,
+    "gen": 399,
+    "lcp": 16732,
+    "llama_cms8192": {
+     "start": 16732,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 16732,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "poly": {
+     "start": 16732,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 16474,
+     "new": 1832,
+     "ckpt_loss": 258,
+     "processed": 2090,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 33,
+    "after": "user",
+    "prompt": 17785,
+    "gen": 379,
+    "lcp": 12232,
+    "llama_cms8192": {
+     "start": 12230,
+     "new": 5553,
+     "ckpt_loss": 2,
+     "processed": 5555,
+     "batches": 4,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 12230,
+     "new": 5553,
+     "ckpt_loss": 2,
+     "processed": 5555,
+     "batches": 5,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 8192,
+     "new": 5553,
+     "ckpt_loss": 4040,
+     "processed": 9593,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 5553,
+     "ckpt_loss": 11832,
+     "processed": 17385,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 35,
+    "after": "tool",
+    "prompt": 18404,
+    "gen": 230,
+    "lcp": 18164,
+    "llama_cms8192": {
+     "start": 18164,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 18164,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 18164,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 17780,
+     "new": 240,
+     "ckpt_loss": 384,
+     "processed": 624,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 37,
+    "after": "tool",
+    "prompt": 19387,
+    "gen": 664,
+    "lcp": 18634,
+    "llama_cms8192": {
+     "start": 18634,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 18634,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 18634,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18399,
+     "new": 753,
+     "ckpt_loss": 235,
+     "processed": 988,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 39,
+    "after": "tool",
+    "prompt": 20223,
+    "gen": 701,
+    "lcp": 20051,
+    "llama_cms8192": {
+     "start": 20051,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 20051,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 20051,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 19382,
+     "new": 172,
+     "ckpt_loss": 669,
+     "processed": 841,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 41,
+    "after": "tool",
+    "prompt": 23065,
+    "gen": 791,
+    "lcp": 20924,
+    "llama_cms8192": {
+     "start": 20924,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 20924,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 20924,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 20218,
+     "new": 2141,
+     "ckpt_loss": 706,
+     "processed": 2847,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 43,
+    "after": "user",
+    "prompt": 21582,
+    "gen": 497,
+    "lcp": 17783,
+    "llama_cms8192": {
+     "start": 17781,
+     "new": 3799,
+     "ckpt_loss": 2,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 17781,
+     "new": 3799,
+     "ckpt_loss": 2,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 12288,
+     "new": 3799,
+     "ckpt_loss": 5495,
+     "processed": 9294,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 3799,
+     "ckpt_loss": 17383,
+     "processed": 21182,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 45,
+    "after": "tool",
+    "prompt": 22140,
+    "gen": 526,
+    "lcp": 22079,
+    "llama_cms8192": {
+     "start": 22079,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 22079,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 22079,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21577,
+     "new": 61,
+     "ckpt_loss": 502,
+     "processed": 563,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 47,
+    "after": "tool",
+    "prompt": 23184,
+    "gen": 612,
+    "lcp": 22666,
+    "llama_cms8192": {
+     "start": 22666,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 22666,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 22666,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22135,
+     "new": 518,
+     "ckpt_loss": 531,
+     "processed": 1049,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 49,
+    "after": "tool",
+    "prompt": 27453,
+    "gen": 439,
+    "lcp": 23796,
+    "llama_cms8192": {
+     "start": 23796,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 23796,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 23796,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 23179,
+     "new": 3657,
+     "ckpt_loss": 617,
+     "processed": 4274,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 51,
+    "after": "tool",
+    "prompt": 31201,
+    "gen": 365,
+    "lcp": 27892,
+    "llama_cms8192": {
+     "start": 27892,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 27892,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": 3,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 27892,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 27448,
+     "new": 3309,
+     "ckpt_loss": 444,
+     "processed": 3753,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 53,
+    "after": "user",
+    "prompt": 29595,
+    "gen": 589,
+    "lcp": 21580,
+    "llama_cms8192": {
+     "start": 21578,
+     "new": 8015,
+     "ckpt_loss": 2,
+     "processed": 8017,
+     "batches": 4,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 21578,
+     "new": 8015,
+     "ckpt_loss": 2,
+     "processed": 8017,
+     "batches": 5,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 16384,
+     "new": 8015,
+     "ckpt_loss": 5196,
+     "processed": 13211,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 8015,
+     "ckpt_loss": 21180,
+     "processed": 29195,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 55,
+    "after": "tool",
+    "prompt": 30418,
+    "gen": 297,
+    "lcp": 30184,
+    "llama_cms8192": {
+     "start": 30184,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 30184,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 30184,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29590,
+     "new": 234,
+     "ckpt_loss": 594,
+     "processed": 828,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 57,
+    "after": "tool",
+    "prompt": 32448,
+    "gen": 386,
+    "lcp": 30715,
+    "llama_cms8192": {
+     "start": 30715,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 30715,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 30715,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 30413,
+     "new": 1733,
+     "ckpt_loss": 302,
+     "processed": 2035,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 59,
+    "after": "user",
+    "prompt": 31887,
+    "gen": 576,
+    "lcp": 29593,
+    "llama_cms8192": {
+     "start": 29591,
+     "new": 2294,
+     "ckpt_loss": 2,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 29591,
+     "new": 2294,
+     "ckpt_loss": 2,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2294,
+     "ckpt_loss": 9113,
+     "processed": 11407,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2294,
+     "ckpt_loss": 29193,
+     "processed": 31487,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 61,
+    "after": "tool",
+    "prompt": 33850,
+    "gen": 450,
+    "lcp": 32463,
+    "llama_cms8192": {
+     "start": 32463,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 32463,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 32463,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 31882,
+     "new": 1387,
+     "ckpt_loss": 581,
+     "processed": 1968,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 63,
+    "after": "tool",
+    "prompt": 35373,
+    "gen": 346,
+    "lcp": 34300,
+    "llama_cms8192": {
+     "start": 34300,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 34300,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 34300,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 33845,
+     "new": 1073,
+     "ckpt_loss": 455,
+     "processed": 1528,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 65,
+    "after": "user",
+    "prompt": 34619,
+    "gen": 536,
+    "lcp": 31885,
+    "llama_cms8192": {
+     "start": 31883,
+     "new": 2734,
+     "ckpt_loss": 2,
+     "processed": 2736,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 31848,
+     "new": 2734,
+     "ckpt_loss": 37,
+     "processed": 2771,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2734,
+     "ckpt_loss": 11405,
+     "processed": 14139,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2734,
+     "ckpt_loss": 31485,
+     "processed": 34219,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 67,
+    "after": "tool",
+    "prompt": 35335,
+    "gen": 212,
+    "lcp": 35155,
+    "llama_cms8192": {
+     "start": 35155,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 35155,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 35155,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34614,
+     "new": 180,
+     "ckpt_loss": 541,
+     "processed": 721,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 69,
+    "after": "tool",
+    "prompt": 36263,
+    "gen": 524,
+    "lcp": 35547,
+    "llama_cms8192": {
+     "start": 35547,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 35547,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 35547,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 35330,
+     "new": 716,
+     "ckpt_loss": 217,
+     "processed": 933,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 71,
+    "after": "tool",
+    "prompt": 46353,
+    "gen": 729,
+    "lcp": 36787,
+    "llama_cms8192": {
+     "start": 36787,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": 5,
+     "checkpoints": 7
+    },
+    "llama_cms2048": {
+     "start": 36787,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": 5,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 36787,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 36258,
+     "new": 9566,
+     "ckpt_loss": 529,
+     "processed": 10095,
+     "batches": null,
+     "checkpoints": 1
+    }
+   }
+  ],
+  "think_on-client_reasoning_yes-preserve_yes": [
+   {
+    "step": 1,
+    "after": "user",
+    "prompt": 430,
+    "gen": 586,
+    "lcp": 0,
+    "llama_cms8192": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "llama_cms2048": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "poly": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": null,
+     "checkpoints": 2
+    },
+    "rs": {
+     "start": 400,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 3,
+    "after": "tool",
+    "prompt": 1435,
+    "gen": 439,
+    "lcp": 1016,
+    "llama_cms8192": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "poly": {
+     "start": 1016,
+     "new": 419,
+     "ckpt_loss": 0,
+     "processed": 419,
+     "batches": null,
+     "checkpoints": 4
+    },
+    "rs": {
+     "start": 425,
+     "new": 419,
+     "ckpt_loss": 591,
+     "processed": 1010,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 5,
+    "after": "tool",
+    "prompt": 4049,
+    "gen": 613,
+    "lcp": 1874,
+    "llama_cms8192": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 1874,
+     "new": 2175,
+     "ckpt_loss": 0,
+     "processed": 2175,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 1430,
+     "new": 2175,
+     "ckpt_loss": 444,
+     "processed": 2619,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 7,
+    "after": "tool",
+    "prompt": 6644,
+    "gen": 608,
+    "lcp": 4662,
+    "llama_cms8192": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 4662,
+     "new": 1982,
+     "ckpt_loss": 0,
+     "processed": 1982,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 4044,
+     "new": 1982,
+     "ckpt_loss": 618,
+     "processed": 2600,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 9,
+    "after": "tool",
+    "prompt": 9302,
+    "gen": 249,
+    "lcp": 7252,
+    "llama_cms8192": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 7252,
+     "new": 2050,
+     "ckpt_loss": 0,
+     "processed": 2050,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 6639,
+     "new": 2050,
+     "ckpt_loss": 613,
+     "processed": 2663,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 11,
+    "after": "tool",
+    "prompt": 9754,
+    "gen": 560,
+    "lcp": 9551,
+    "llama_cms8192": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 9551,
+     "new": 203,
+     "ckpt_loss": 0,
+     "processed": 203,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 9297,
+     "new": 203,
+     "ckpt_loss": 254,
+     "processed": 457,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 13,
+    "after": "user",
+    "prompt": 10343,
+    "gen": 186,
+    "lcp": 10314,
+    "llama_cms8192": {
+     "start": 10314,
+     "new": 29,
+     "ckpt_loss": 0,
+     "processed": 29,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 10314,
+     "new": 29,
+     "ckpt_loss": 0,
+     "processed": 29,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 10314,
+     "new": 29,
+     "ckpt_loss": 0,
+     "processed": 29,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 9749,
+     "new": 29,
+     "ckpt_loss": 565,
+     "processed": 594,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 15,
+    "after": "tool",
+    "prompt": 11089,
+    "gen": 344,
+    "lcp": 10529,
+    "llama_cms8192": {
+     "start": 10529,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 10529,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 10529,
+     "new": 560,
+     "ckpt_loss": 0,
+     "processed": 560,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 10338,
+     "new": 560,
+     "ckpt_loss": 191,
+     "processed": 751,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 17,
+    "after": "tool",
+    "prompt": 13461,
+    "gen": 276,
+    "lcp": 11433,
+    "llama_cms8192": {
+     "start": 11433,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 11433,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 11433,
+     "new": 2028,
+     "ckpt_loss": 0,
+     "processed": 2028,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 11084,
+     "new": 2028,
+     "ckpt_loss": 349,
+     "processed": 2377,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 19,
+    "after": "tool",
+    "prompt": 15386,
+    "gen": 334,
+    "lcp": 13737,
+    "llama_cms8192": {
+     "start": 13737,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 13737,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 13737,
+     "new": 1649,
+     "ckpt_loss": 0,
+     "processed": 1649,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 13456,
+     "new": 1649,
+     "ckpt_loss": 281,
+     "processed": 1930,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 21,
+    "after": "tool",
+    "prompt": 15734,
+    "gen": 420,
+    "lcp": 15720,
+    "llama_cms8192": {
+     "start": 15720,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 15720,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": 3,
+     "checkpoints": 9
+    },
+    "poly": {
+     "start": 15720,
+     "new": 14,
+     "ckpt_loss": 0,
+     "processed": 14,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 15381,
+     "new": 14,
+     "ckpt_loss": 339,
+     "processed": 353,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 23,
+    "after": "user",
+    "prompt": 16196,
+    "gen": 321,
+    "lcp": 16154,
+    "llama_cms8192": {
+     "start": 16154,
+     "new": 42,
+     "ckpt_loss": 0,
+     "processed": 42,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 16154,
+     "new": 42,
+     "ckpt_loss": 0,
+     "processed": 42,
+     "batches": 3,
+     "checkpoints": 12
+    },
+    "poly": {
+     "start": 16154,
+     "new": 42,
+     "ckpt_loss": 0,
+     "processed": 42,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 15729,
+     "new": 42,
+     "ckpt_loss": 425,
+     "processed": 467,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 25,
+    "after": "tool",
+    "prompt": 16605,
+    "gen": 217,
+    "lcp": 16517,
+    "llama_cms8192": {
+     "start": 16517,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 16517,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "poly": {
+     "start": 16517,
+     "new": 88,
+     "ckpt_loss": 0,
+     "processed": 88,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 16191,
+     "new": 88,
+     "ckpt_loss": 326,
+     "processed": 414,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 27,
+    "after": "tool",
+    "prompt": 16993,
+    "gen": 393,
+    "lcp": 16822,
+    "llama_cms8192": {
+     "start": 16822,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 16822,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "poly": {
+     "start": 16822,
+     "new": 171,
+     "ckpt_loss": 0,
+     "processed": 171,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 16600,
+     "new": 171,
+     "ckpt_loss": 222,
+     "processed": 393,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 29,
+    "after": "tool",
+    "prompt": 20441,
+    "gen": 253,
+    "lcp": 17386,
+    "llama_cms8192": {
+     "start": 17386,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 17386,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "poly": {
+     "start": 17386,
+     "new": 3055,
+     "ckpt_loss": 0,
+     "processed": 3055,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 16988,
+     "new": 3055,
+     "ckpt_loss": 398,
+     "processed": 3453,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 31,
+    "after": "tool",
+    "prompt": 22526,
+    "gen": 399,
+    "lcp": 20694,
+    "llama_cms8192": {
+     "start": 20694,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 20694,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "poly": {
+     "start": 20694,
+     "new": 1832,
+     "ckpt_loss": 0,
+     "processed": 1832,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 20436,
+     "new": 1832,
+     "ckpt_loss": 258,
+     "processed": 2090,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 33,
+    "after": "user",
+    "prompt": 22961,
+    "gen": 379,
+    "lcp": 22925,
+    "llama_cms8192": {
+     "start": 22925,
+     "new": 36,
+     "ckpt_loss": 0,
+     "processed": 36,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 22925,
+     "new": 36,
+     "ckpt_loss": 0,
+     "processed": 36,
+     "batches": 3,
+     "checkpoints": 27
+    },
+    "poly": {
+     "start": 22925,
+     "new": 36,
+     "ckpt_loss": 0,
+     "processed": 36,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22521,
+     "new": 36,
+     "ckpt_loss": 404,
+     "processed": 440,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 35,
+    "after": "tool",
+    "prompt": 23580,
+    "gen": 230,
+    "lcp": 23340,
+    "llama_cms8192": {
+     "start": 23340,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 23340,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": 3,
+     "checkpoints": 30
+    },
+    "poly": {
+     "start": 23340,
+     "new": 240,
+     "ckpt_loss": 0,
+     "processed": 240,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22956,
+     "new": 240,
+     "ckpt_loss": 384,
+     "processed": 624,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 37,
+    "after": "tool",
+    "prompt": 24563,
+    "gen": 664,
+    "lcp": 23810,
+    "llama_cms8192": {
+     "start": 23810,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 23810,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": 3,
+     "checkpoints": 12
+    },
+    "poly": {
+     "start": 23810,
+     "new": 753,
+     "ckpt_loss": 0,
+     "processed": 753,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 23575,
+     "new": 753,
+     "ckpt_loss": 235,
+     "processed": 988,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 39,
+    "after": "tool",
+    "prompt": 25399,
+    "gen": 701,
+    "lcp": 25227,
+    "llama_cms8192": {
+     "start": 25227,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": 3,
+     "checkpoints": 6
+    },
+    "llama_cms2048": {
+     "start": 25227,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "poly": {
+     "start": 25227,
+     "new": 172,
+     "ckpt_loss": 0,
+     "processed": 172,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 24558,
+     "new": 172,
+     "ckpt_loss": 669,
+     "processed": 841,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 41,
+    "after": "tool",
+    "prompt": 28241,
+    "gen": 791,
+    "lcp": 26100,
+    "llama_cms8192": {
+     "start": 26100,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": 3,
+     "checkpoints": 9
+    },
+    "llama_cms2048": {
+     "start": 26100,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "poly": {
+     "start": 26100,
+     "new": 2141,
+     "ckpt_loss": 0,
+     "processed": 2141,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 25394,
+     "new": 2141,
+     "ckpt_loss": 706,
+     "processed": 2847,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 43,
+    "after": "user",
+    "prompt": 29067,
+    "gen": 497,
+    "lcp": 29032,
+    "llama_cms8192": {
+     "start": 29032,
+     "new": 35,
+     "ckpt_loss": 0,
+     "processed": 35,
+     "batches": 3,
+     "checkpoints": 12
+    },
+    "llama_cms2048": {
+     "start": 29032,
+     "new": 35,
+     "ckpt_loss": 0,
+     "processed": 35,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "poly": {
+     "start": 29032,
+     "new": 35,
+     "ckpt_loss": 0,
+     "processed": 35,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 28236,
+     "new": 35,
+     "ckpt_loss": 796,
+     "processed": 831,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 45,
+    "after": "tool",
+    "prompt": 29625,
+    "gen": 526,
+    "lcp": 29564,
+    "llama_cms8192": {
+     "start": 29564,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "llama_cms2048": {
+     "start": 29564,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "poly": {
+     "start": 29564,
+     "new": 61,
+     "ckpt_loss": 0,
+     "processed": 61,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29062,
+     "new": 61,
+     "ckpt_loss": 502,
+     "processed": 563,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 47,
+    "after": "tool",
+    "prompt": 30669,
+    "gen": 612,
+    "lcp": 30151,
+    "llama_cms8192": {
+     "start": 30151,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "llama_cms2048": {
+     "start": 30151,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": 3,
+     "checkpoints": 27
+    },
+    "poly": {
+     "start": 30151,
+     "new": 518,
+     "ckpt_loss": 0,
+     "processed": 518,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29620,
+     "new": 518,
+     "ckpt_loss": 531,
+     "processed": 1049,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 49,
+    "after": "tool",
+    "prompt": 34938,
+    "gen": 439,
+    "lcp": 31281,
+    "llama_cms8192": {
+     "start": 31281,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "llama_cms2048": {
+     "start": 31281,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": 3,
+     "checkpoints": 30
+    },
+    "poly": {
+     "start": 31281,
+     "new": 3657,
+     "ckpt_loss": 0,
+     "processed": 3657,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 30664,
+     "new": 3657,
+     "ckpt_loss": 617,
+     "processed": 4274,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 51,
+    "after": "tool",
+    "prompt": 38686,
+    "gen": 365,
+    "lcp": 35377,
+    "llama_cms8192": {
+     "start": 35377,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "llama_cms2048": {
+     "start": 35377,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 35377,
+     "new": 3309,
+     "ckpt_loss": 0,
+     "processed": 3309,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34933,
+     "new": 3309,
+     "ckpt_loss": 444,
+     "processed": 3753,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 53,
+    "after": "user",
+    "prompt": 39081,
+    "gen": 589,
+    "lcp": 39051,
+    "llama_cms8192": {
+     "start": 39051,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": 3,
+     "checkpoints": 27
+    },
+    "llama_cms2048": {
+     "start": 39051,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 39051,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 38681,
+     "new": 30,
+     "ckpt_loss": 370,
+     "processed": 400,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 55,
+    "after": "tool",
+    "prompt": 39904,
+    "gen": 297,
+    "lcp": 39670,
+    "llama_cms8192": {
+     "start": 39670,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": 3,
+     "checkpoints": 30
+    },
+    "llama_cms2048": {
+     "start": 39670,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 39670,
+     "new": 234,
+     "ckpt_loss": 0,
+     "processed": 234,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 39076,
+     "new": 234,
+     "ckpt_loss": 594,
+     "processed": 828,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 57,
+    "after": "tool",
+    "prompt": 41934,
+    "gen": 386,
+    "lcp": 40201,
+    "llama_cms8192": {
+     "start": 40201,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 40201,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 40201,
+     "new": 1733,
+     "ckpt_loss": 0,
+     "processed": 1733,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 39899,
+     "new": 1733,
+     "ckpt_loss": 302,
+     "processed": 2035,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 59,
+    "after": "user",
+    "prompt": 42360,
+    "gen": 576,
+    "lcp": 42320,
+    "llama_cms8192": {
+     "start": 42320,
+     "new": 40,
+     "ckpt_loss": 0,
+     "processed": 40,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 42320,
+     "new": 40,
+     "ckpt_loss": 0,
+     "processed": 40,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 42320,
+     "new": 40,
+     "ckpt_loss": 0,
+     "processed": 40,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 41929,
+     "new": 40,
+     "ckpt_loss": 391,
+     "processed": 431,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 61,
+    "after": "tool",
+    "prompt": 44323,
+    "gen": 450,
+    "lcp": 42936,
+    "llama_cms8192": {
+     "start": 42936,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 42936,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": 3,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 42936,
+     "new": 1387,
+     "ckpt_loss": 0,
+     "processed": 1387,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 42355,
+     "new": 1387,
+     "ckpt_loss": 581,
+     "processed": 1968,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 63,
+    "after": "tool",
+    "prompt": 45846,
+    "gen": 346,
+    "lcp": 44773,
+    "llama_cms8192": {
+     "start": 44773,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 44773,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 44773,
+     "new": 1073,
+     "ckpt_loss": 0,
+     "processed": 1073,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 44318,
+     "new": 1073,
+     "ckpt_loss": 455,
+     "processed": 1528,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 65,
+    "after": "user",
+    "prompt": 46222,
+    "gen": 536,
+    "lcp": 46192,
+    "llama_cms8192": {
+     "start": 46192,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 46192,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 46192,
+     "new": 30,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 45841,
+     "new": 30,
+     "ckpt_loss": 351,
+     "processed": 381,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 67,
+    "after": "tool",
+    "prompt": 46938,
+    "gen": 212,
+    "lcp": 46758,
+    "llama_cms8192": {
+     "start": 46758,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 46758,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 46758,
+     "new": 180,
+     "ckpt_loss": 0,
+     "processed": 180,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 46217,
+     "new": 180,
+     "ckpt_loss": 541,
+     "processed": 721,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 69,
+    "after": "tool",
+    "prompt": 47866,
+    "gen": 524,
+    "lcp": 47150,
+    "llama_cms8192": {
+     "start": 47150,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 47150,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 47150,
+     "new": 716,
+     "ckpt_loss": 0,
+     "processed": 716,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 46933,
+     "new": 716,
+     "ckpt_loss": 217,
+     "processed": 933,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 71,
+    "after": "tool",
+    "prompt": 57956,
+    "gen": 729,
+    "lcp": 48390,
+    "llama_cms8192": {
+     "start": 48390,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": 5,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 48390,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": 5,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 48390,
+     "new": 9566,
+     "ckpt_loss": 0,
+     "processed": 9566,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 47861,
+     "new": 9566,
+     "ckpt_loss": 529,
+     "processed": 10095,
+     "batches": null,
+     "checkpoints": 1
+    }
+   }
+  ],
+  "think_on-client_reasoning_no-preserve_yes": [
+   {
+    "step": 1,
+    "after": "user",
+    "prompt": 430,
+    "gen": 586,
+    "lcp": 0,
+    "llama_cms8192": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "llama_cms2048": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "poly": {
+     "start": 0,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 430,
+     "batches": null,
+     "checkpoints": 2
+    },
+    "rs": {
+     "start": 400,
+     "new": 430,
+     "ckpt_loss": 0,
+     "processed": 30,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 3,
+    "after": "tool",
+    "prompt": 892,
+    "gen": 439,
+    "lcp": 429,
+    "llama_cms8192": {
+     "start": 426,
+     "new": 463,
+     "ckpt_loss": 3,
+     "processed": 466,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 426,
+     "new": 463,
+     "ckpt_loss": 3,
+     "processed": 466,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "poly": {
+     "start": 429,
+     "new": 463,
+     "ckpt_loss": 0,
+     "processed": 463,
+     "batches": null,
+     "checkpoints": 4
+    },
+    "rs": {
+     "start": 425,
+     "new": 463,
+     "ckpt_loss": 4,
+     "processed": 467,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 5,
+    "after": "tool",
+    "prompt": 3112,
+    "gen": 613,
+    "lcp": 891,
+    "llama_cms8192": {
+     "start": 888,
+     "new": 2221,
+     "ckpt_loss": 3,
+     "processed": 2224,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 888,
+     "new": 2221,
+     "ckpt_loss": 3,
+     "processed": 2224,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 891,
+     "new": 2221,
+     "ckpt_loss": 0,
+     "processed": 2221,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 887,
+     "new": 2221,
+     "ckpt_loss": 4,
+     "processed": 2225,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 7,
+    "after": "tool",
+    "prompt": 5159,
+    "gen": 608,
+    "lcp": 3111,
+    "llama_cms8192": {
+     "start": 3108,
+     "new": 2048,
+     "ckpt_loss": 3,
+     "processed": 2051,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 3108,
+     "new": 2048,
+     "ckpt_loss": 3,
+     "processed": 2051,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 3111,
+     "new": 2048,
+     "ckpt_loss": 0,
+     "processed": 2048,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 3107,
+     "new": 2048,
+     "ckpt_loss": 4,
+     "processed": 2052,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 9,
+    "after": "tool",
+    "prompt": 7268,
+    "gen": 249,
+    "lcp": 5158,
+    "llama_cms8192": {
+     "start": 5155,
+     "new": 2110,
+     "ckpt_loss": 3,
+     "processed": 2113,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 5155,
+     "new": 2110,
+     "ckpt_loss": 3,
+     "processed": 2113,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 5158,
+     "new": 2110,
+     "ckpt_loss": 0,
+     "processed": 2110,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 5154,
+     "new": 2110,
+     "ckpt_loss": 4,
+     "processed": 2114,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 11,
+    "after": "tool",
+    "prompt": 7526,
+    "gen": 560,
+    "lcp": 7267,
+    "llama_cms8192": {
+     "start": 7264,
+     "new": 259,
+     "ckpt_loss": 3,
+     "processed": 262,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 7264,
+     "new": 259,
+     "ckpt_loss": 3,
+     "processed": 262,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 7267,
+     "new": 259,
+     "ckpt_loss": 0,
+     "processed": 259,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7263,
+     "new": 259,
+     "ckpt_loss": 4,
+     "processed": 263,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 13,
+    "after": "user",
+    "prompt": 7711,
+    "gen": 186,
+    "lcp": 7525,
+    "llama_cms8192": {
+     "start": 7522,
+     "new": 186,
+     "ckpt_loss": 3,
+     "processed": 189,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 7522,
+     "new": 186,
+     "ckpt_loss": 3,
+     "processed": 189,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 7525,
+     "new": 186,
+     "ckpt_loss": 0,
+     "processed": 186,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7521,
+     "new": 186,
+     "ckpt_loss": 4,
+     "processed": 190,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 15,
+    "after": "tool",
+    "prompt": 8320,
+    "gen": 344,
+    "lcp": 7710,
+    "llama_cms8192": {
+     "start": 7707,
+     "new": 610,
+     "ckpt_loss": 3,
+     "processed": 613,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 7707,
+     "new": 610,
+     "ckpt_loss": 3,
+     "processed": 613,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 7710,
+     "new": 610,
+     "ckpt_loss": 0,
+     "processed": 610,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7706,
+     "new": 610,
+     "ckpt_loss": 4,
+     "processed": 614,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 17,
+    "after": "tool",
+    "prompt": 10407,
+    "gen": 276,
+    "lcp": 8319,
+    "llama_cms8192": {
+     "start": 8316,
+     "new": 2088,
+     "ckpt_loss": 3,
+     "processed": 2091,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 8316,
+     "new": 2088,
+     "ckpt_loss": 3,
+     "processed": 2091,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 8319,
+     "new": 2088,
+     "ckpt_loss": 0,
+     "processed": 2088,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 8315,
+     "new": 2088,
+     "ckpt_loss": 4,
+     "processed": 2092,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 19,
+    "after": "tool",
+    "prompt": 12117,
+    "gen": 334,
+    "lcp": 10406,
+    "llama_cms8192": {
+     "start": 10403,
+     "new": 1711,
+     "ckpt_loss": 3,
+     "processed": 1714,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 10403,
+     "new": 1711,
+     "ckpt_loss": 3,
+     "processed": 1714,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 10406,
+     "new": 1711,
+     "ckpt_loss": 0,
+     "processed": 1711,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 10402,
+     "new": 1711,
+     "ckpt_loss": 4,
+     "processed": 1715,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 21,
+    "after": "tool",
+    "prompt": 12183,
+    "gen": 420,
+    "lcp": 12116,
+    "llama_cms8192": {
+     "start": 12113,
+     "new": 67,
+     "ckpt_loss": 3,
+     "processed": 70,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 12113,
+     "new": 67,
+     "ckpt_loss": 3,
+     "processed": 70,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 12116,
+     "new": 67,
+     "ckpt_loss": 0,
+     "processed": 67,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12112,
+     "new": 67,
+     "ckpt_loss": 4,
+     "processed": 71,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 23,
+    "after": "user",
+    "prompt": 12278,
+    "gen": 321,
+    "lcp": 12182,
+    "llama_cms8192": {
+     "start": 12179,
+     "new": 96,
+     "ckpt_loss": 3,
+     "processed": 99,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 12179,
+     "new": 96,
+     "ckpt_loss": 3,
+     "processed": 99,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 12182,
+     "new": 96,
+     "ckpt_loss": 0,
+     "processed": 96,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12178,
+     "new": 96,
+     "ckpt_loss": 4,
+     "processed": 100,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 25,
+    "after": "tool",
+    "prompt": 12400,
+    "gen": 217,
+    "lcp": 12277,
+    "llama_cms8192": {
+     "start": 12274,
+     "new": 123,
+     "ckpt_loss": 3,
+     "processed": 126,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 12274,
+     "new": 123,
+     "ckpt_loss": 3,
+     "processed": 126,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 12277,
+     "new": 123,
+     "ckpt_loss": 0,
+     "processed": 123,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12273,
+     "new": 123,
+     "ckpt_loss": 4,
+     "processed": 127,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 27,
+    "after": "tool",
+    "prompt": 12614,
+    "gen": 393,
+    "lcp": 12399,
+    "llama_cms8192": {
+     "start": 12396,
+     "new": 215,
+     "ckpt_loss": 3,
+     "processed": 218,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 12396,
+     "new": 215,
+     "ckpt_loss": 3,
+     "processed": 218,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 12399,
+     "new": 215,
+     "ckpt_loss": 0,
+     "processed": 215,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12395,
+     "new": 215,
+     "ckpt_loss": 4,
+     "processed": 219,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 29,
+    "after": "tool",
+    "prompt": 15727,
+    "gen": 253,
+    "lcp": 12613,
+    "llama_cms8192": {
+     "start": 12610,
+     "new": 3114,
+     "ckpt_loss": 3,
+     "processed": 3117,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 12610,
+     "new": 3114,
+     "ckpt_loss": 3,
+     "processed": 3117,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 12613,
+     "new": 3114,
+     "ckpt_loss": 0,
+     "processed": 3114,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12609,
+     "new": 3114,
+     "ckpt_loss": 4,
+     "processed": 3118,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 31,
+    "after": "tool",
+    "prompt": 17624,
+    "gen": 399,
+    "lcp": 15726,
+    "llama_cms8192": {
+     "start": 15723,
+     "new": 1898,
+     "ckpt_loss": 3,
+     "processed": 1901,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 15723,
+     "new": 1898,
+     "ckpt_loss": 3,
+     "processed": 1901,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 15726,
+     "new": 1898,
+     "ckpt_loss": 0,
+     "processed": 1898,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 15722,
+     "new": 1898,
+     "ckpt_loss": 4,
+     "processed": 1902,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 33,
+    "after": "user",
+    "prompt": 17849,
+    "gen": 379,
+    "lcp": 17623,
+    "llama_cms8192": {
+     "start": 17620,
+     "new": 226,
+     "ckpt_loss": 3,
+     "processed": 229,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 17620,
+     "new": 226,
+     "ckpt_loss": 3,
+     "processed": 229,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 17623,
+     "new": 226,
+     "ckpt_loss": 0,
+     "processed": 226,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 17619,
+     "new": 226,
+     "ckpt_loss": 4,
+     "processed": 230,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 35,
+    "after": "tool",
+    "prompt": 18157,
+    "gen": 230,
+    "lcp": 17848,
+    "llama_cms8192": {
+     "start": 17845,
+     "new": 309,
+     "ckpt_loss": 3,
+     "processed": 312,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 17845,
+     "new": 309,
+     "ckpt_loss": 3,
+     "processed": 312,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 17848,
+     "new": 309,
+     "ckpt_loss": 0,
+     "processed": 309,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 17844,
+     "new": 309,
+     "ckpt_loss": 4,
+     "processed": 313,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 37,
+    "after": "tool",
+    "prompt": 18984,
+    "gen": 664,
+    "lcp": 18156,
+    "llama_cms8192": {
+     "start": 18153,
+     "new": 828,
+     "ckpt_loss": 3,
+     "processed": 831,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 18153,
+     "new": 828,
+     "ckpt_loss": 3,
+     "processed": 831,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 18156,
+     "new": 828,
+     "ckpt_loss": 0,
+     "processed": 828,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18152,
+     "new": 828,
+     "ckpt_loss": 4,
+     "processed": 832,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 39,
+    "after": "tool",
+    "prompt": 19212,
+    "gen": 701,
+    "lcp": 18983,
+    "llama_cms8192": {
+     "start": 18980,
+     "new": 229,
+     "ckpt_loss": 3,
+     "processed": 232,
+     "batches": 3,
+     "checkpoints": 6
+    },
+    "llama_cms2048": {
+     "start": 18980,
+     "new": 229,
+     "ckpt_loss": 3,
+     "processed": 232,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 18983,
+     "new": 229,
+     "ckpt_loss": 0,
+     "processed": 229,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18979,
+     "new": 229,
+     "ckpt_loss": 4,
+     "processed": 233,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 41,
+    "after": "tool",
+    "prompt": 21420,
+    "gen": 791,
+    "lcp": 19211,
+    "llama_cms8192": {
+     "start": 19208,
+     "new": 2209,
+     "ckpt_loss": 3,
+     "processed": 2212,
+     "batches": 3,
+     "checkpoints": 9
+    },
+    "llama_cms2048": {
+     "start": 19208,
+     "new": 2209,
+     "ckpt_loss": 3,
+     "processed": 2212,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 19211,
+     "new": 2209,
+     "ckpt_loss": 0,
+     "processed": 2209,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 19207,
+     "new": 2209,
+     "ckpt_loss": 4,
+     "processed": 2213,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 43,
+    "after": "user",
+    "prompt": 21666,
+    "gen": 497,
+    "lcp": 21419,
+    "llama_cms8192": {
+     "start": 21416,
+     "new": 247,
+     "ckpt_loss": 3,
+     "processed": 250,
+     "batches": 3,
+     "checkpoints": 12
+    },
+    "llama_cms2048": {
+     "start": 21416,
+     "new": 247,
+     "ckpt_loss": 3,
+     "processed": 250,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "poly": {
+     "start": 21419,
+     "new": 247,
+     "ckpt_loss": 0,
+     "processed": 247,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21415,
+     "new": 247,
+     "ckpt_loss": 4,
+     "processed": 251,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 45,
+    "after": "tool",
+    "prompt": 21775,
+    "gen": 526,
+    "lcp": 21665,
+    "llama_cms8192": {
+     "start": 21662,
+     "new": 110,
+     "ckpt_loss": 3,
+     "processed": 113,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "llama_cms2048": {
+     "start": 21662,
+     "new": 110,
+     "ckpt_loss": 3,
+     "processed": 113,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 21665,
+     "new": 110,
+     "ckpt_loss": 0,
+     "processed": 110,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21661,
+     "new": 110,
+     "ckpt_loss": 4,
+     "processed": 114,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 47,
+    "after": "tool",
+    "prompt": 22371,
+    "gen": 612,
+    "lcp": 21774,
+    "llama_cms8192": {
+     "start": 21771,
+     "new": 597,
+     "ckpt_loss": 3,
+     "processed": 600,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "llama_cms2048": {
+     "start": 21771,
+     "new": 597,
+     "ckpt_loss": 3,
+     "processed": 600,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 21774,
+     "new": 597,
+     "ckpt_loss": 0,
+     "processed": 597,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21770,
+     "new": 597,
+     "ckpt_loss": 4,
+     "processed": 601,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 49,
+    "after": "tool",
+    "prompt": 26099,
+    "gen": 439,
+    "lcp": 22370,
+    "llama_cms8192": {
+     "start": 22367,
+     "new": 3729,
+     "ckpt_loss": 3,
+     "processed": 3732,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "llama_cms2048": {
+     "start": 22367,
+     "new": 3729,
+     "ckpt_loss": 3,
+     "processed": 3732,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 22370,
+     "new": 3729,
+     "ckpt_loss": 0,
+     "processed": 3729,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22366,
+     "new": 3729,
+     "ckpt_loss": 4,
+     "processed": 3733,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 51,
+    "after": "tool",
+    "prompt": 29477,
+    "gen": 365,
+    "lcp": 26098,
+    "llama_cms8192": {
+     "start": 26095,
+     "new": 3379,
+     "ckpt_loss": 3,
+     "processed": 3382,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "llama_cms2048": {
+     "start": 26095,
+     "new": 3379,
+     "ckpt_loss": 3,
+     "processed": 3382,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 26098,
+     "new": 3379,
+     "ckpt_loss": 0,
+     "processed": 3379,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 26094,
+     "new": 3379,
+     "ckpt_loss": 4,
+     "processed": 3383,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 53,
+    "after": "user",
+    "prompt": 29699,
+    "gen": 589,
+    "lcp": 29476,
+    "llama_cms8192": {
+     "start": 29473,
+     "new": 223,
+     "ckpt_loss": 3,
+     "processed": 226,
+     "batches": 3,
+     "checkpoints": 27
+    },
+    "llama_cms2048": {
+     "start": 29473,
+     "new": 223,
+     "ckpt_loss": 3,
+     "processed": 226,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 29476,
+     "new": 223,
+     "ckpt_loss": 0,
+     "processed": 223,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29472,
+     "new": 223,
+     "ckpt_loss": 4,
+     "processed": 227,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 55,
+    "after": "tool",
+    "prompt": 30005,
+    "gen": 297,
+    "lcp": 29698,
+    "llama_cms8192": {
+     "start": 29695,
+     "new": 307,
+     "ckpt_loss": 3,
+     "processed": 310,
+     "batches": 3,
+     "checkpoints": 30
+    },
+    "llama_cms2048": {
+     "start": 29695,
+     "new": 307,
+     "ckpt_loss": 3,
+     "processed": 310,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 29698,
+     "new": 307,
+     "ckpt_loss": 0,
+     "processed": 307,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29694,
+     "new": 307,
+     "ckpt_loss": 4,
+     "processed": 311,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 57,
+    "after": "tool",
+    "prompt": 31793,
+    "gen": 386,
+    "lcp": 30004,
+    "llama_cms8192": {
+     "start": 30001,
+     "new": 1789,
+     "ckpt_loss": 3,
+     "processed": 1792,
+     "batches": 3,
+     "checkpoints": 7
+    },
+    "llama_cms2048": {
+     "start": 30001,
+     "new": 1789,
+     "ckpt_loss": 3,
+     "processed": 1792,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 30004,
+     "new": 1789,
+     "ckpt_loss": 0,
+     "processed": 1789,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 30000,
+     "new": 1789,
+     "ckpt_loss": 4,
+     "processed": 1793,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 59,
+    "after": "user",
+    "prompt": 32003,
+    "gen": 576,
+    "lcp": 31792,
+    "llama_cms8192": {
+     "start": 31789,
+     "new": 211,
+     "ckpt_loss": 3,
+     "processed": 214,
+     "batches": 3,
+     "checkpoints": 10
+    },
+    "llama_cms2048": {
+     "start": 31789,
+     "new": 211,
+     "ckpt_loss": 3,
+     "processed": 214,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 31792,
+     "new": 211,
+     "ckpt_loss": 0,
+     "processed": 211,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 31788,
+     "new": 211,
+     "ckpt_loss": 4,
+     "processed": 215,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 61,
+    "after": "tool",
+    "prompt": 33445,
+    "gen": 450,
+    "lcp": 32002,
+    "llama_cms8192": {
+     "start": 31999,
+     "new": 1443,
+     "ckpt_loss": 3,
+     "processed": 1446,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "llama_cms2048": {
+     "start": 31999,
+     "new": 1443,
+     "ckpt_loss": 3,
+     "processed": 1446,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 32002,
+     "new": 1443,
+     "ckpt_loss": 0,
+     "processed": 1443,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 31998,
+     "new": 1443,
+     "ckpt_loss": 4,
+     "processed": 1447,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 63,
+    "after": "tool",
+    "prompt": 34553,
+    "gen": 346,
+    "lcp": 33444,
+    "llama_cms8192": {
+     "start": 33441,
+     "new": 1109,
+     "ckpt_loss": 3,
+     "processed": 1112,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "llama_cms2048": {
+     "start": 33441,
+     "new": 1109,
+     "ckpt_loss": 3,
+     "processed": 1112,
+     "batches": 3,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 33444,
+     "new": 1109,
+     "ckpt_loss": 0,
+     "processed": 1109,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 33440,
+     "new": 1109,
+     "ckpt_loss": 4,
+     "processed": 1113,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 65,
+    "after": "user",
+    "prompt": 34747,
+    "gen": 536,
+    "lcp": 34552,
+    "llama_cms8192": {
+     "start": 34549,
+     "new": 195,
+     "ckpt_loss": 3,
+     "processed": 198,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "llama_cms2048": {
+     "start": 34549,
+     "new": 195,
+     "ckpt_loss": 3,
+     "processed": 198,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 34552,
+     "new": 195,
+     "ckpt_loss": 0,
+     "processed": 195,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34548,
+     "new": 195,
+     "ckpt_loss": 4,
+     "processed": 199,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 67,
+    "after": "tool",
+    "prompt": 34970,
+    "gen": 212,
+    "lcp": 34746,
+    "llama_cms8192": {
+     "start": 34743,
+     "new": 224,
+     "ckpt_loss": 3,
+     "processed": 227,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "llama_cms2048": {
+     "start": 34743,
+     "new": 224,
+     "ckpt_loss": 3,
+     "processed": 227,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 34746,
+     "new": 224,
+     "ckpt_loss": 0,
+     "processed": 224,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34742,
+     "new": 224,
+     "ckpt_loss": 4,
+     "processed": 228,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 69,
+    "after": "tool",
+    "prompt": 35736,
+    "gen": 524,
+    "lcp": 34969,
+    "llama_cms8192": {
+     "start": 34966,
+     "new": 767,
+     "ckpt_loss": 3,
+     "processed": 770,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "llama_cms2048": {
+     "start": 34966,
+     "new": 767,
+     "ckpt_loss": 3,
+     "processed": 770,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 34969,
+     "new": 767,
+     "ckpt_loss": 0,
+     "processed": 767,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34965,
+     "new": 767,
+     "ckpt_loss": 4,
+     "processed": 771,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 71,
+    "after": "tool",
+    "prompt": 45364,
+    "gen": 729,
+    "lcp": 35735,
+    "llama_cms8192": {
+     "start": 35732,
+     "new": 9629,
+     "ckpt_loss": 3,
+     "processed": 9632,
+     "batches": 5,
+     "checkpoints": 28
+    },
+    "llama_cms2048": {
+     "start": 35732,
+     "new": 9629,
+     "ckpt_loss": 3,
+     "processed": 9632,
+     "batches": 5,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 35735,
+     "new": 9629,
+     "ckpt_loss": 0,
+     "processed": 9629,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 35731,
+     "new": 9629,
+     "ckpt_loss": 4,
+     "processed": 9633,
+     "batches": null,
+     "checkpoints": 1
+    }
+   }
+  ],
+  "think_off": [
+   {
+    "step": 1,
+    "after": "user",
+    "prompt": 432,
+    "gen": 41,
+    "lcp": 0,
+    "llama_cms8192": {
+     "start": 0,
+     "new": 432,
+     "ckpt_loss": 0,
+     "processed": 432,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "llama_cms2048": {
+     "start": 0,
+     "new": 432,
+     "ckpt_loss": 0,
+     "processed": 432,
+     "batches": 3,
+     "checkpoints": 2
+    },
+    "poly": {
+     "start": 0,
+     "new": 432,
+     "ckpt_loss": 0,
+     "processed": 432,
+     "batches": null,
+     "checkpoints": 2
+    },
+    "rs": {
+     "start": 400,
+     "new": 432,
+     "ckpt_loss": 0,
+     "processed": 32,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 3,
+    "after": "tool",
+    "prompt": 894,
+    "gen": 43,
+    "lcp": 473,
+    "llama_cms8192": {
+     "start": 473,
+     "new": 421,
+     "ckpt_loss": 0,
+     "processed": 421,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 473,
+     "new": 421,
+     "ckpt_loss": 0,
+     "processed": 421,
+     "batches": 3,
+     "checkpoints": 5
+    },
+    "poly": {
+     "start": 473,
+     "new": 421,
+     "ckpt_loss": 0,
+     "processed": 421,
+     "batches": null,
+     "checkpoints": 4
+    },
+    "rs": {
+     "start": 425,
+     "new": 421,
+     "ckpt_loss": 48,
+     "processed": 469,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 5,
+    "after": "tool",
+    "prompt": 3114,
+    "gen": 63,
+    "lcp": 937,
+    "llama_cms8192": {
+     "start": 937,
+     "new": 2177,
+     "ckpt_loss": 0,
+     "processed": 2177,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 937,
+     "new": 2177,
+     "ckpt_loss": 0,
+     "processed": 2177,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "poly": {
+     "start": 937,
+     "new": 2177,
+     "ckpt_loss": 0,
+     "processed": 2177,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 887,
+     "new": 2177,
+     "ckpt_loss": 50,
+     "processed": 2227,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 7,
+    "after": "tool",
+    "prompt": 5161,
+    "gen": 57,
+    "lcp": 3177,
+    "llama_cms8192": {
+     "start": 3177,
+     "new": 1984,
+     "ckpt_loss": 0,
+     "processed": 1984,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 3177,
+     "new": 1984,
+     "ckpt_loss": 0,
+     "processed": 1984,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "poly": {
+     "start": 3177,
+     "new": 1984,
+     "ckpt_loss": 0,
+     "processed": 1984,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 3107,
+     "new": 1984,
+     "ckpt_loss": 70,
+     "processed": 2054,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 9,
+    "after": "tool",
+    "prompt": 7270,
+    "gen": 53,
+    "lcp": 5218,
+    "llama_cms8192": {
+     "start": 5218,
+     "new": 2052,
+     "ckpt_loss": 0,
+     "processed": 2052,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 5218,
+     "new": 2052,
+     "ckpt_loss": 0,
+     "processed": 2052,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "poly": {
+     "start": 5218,
+     "new": 2052,
+     "ckpt_loss": 0,
+     "processed": 2052,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 5154,
+     "new": 2052,
+     "ckpt_loss": 64,
+     "processed": 2116,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 11,
+    "after": "tool",
+    "prompt": 7528,
+    "gen": 154,
+    "lcp": 7323,
+    "llama_cms8192": {
+     "start": 7323,
+     "new": 205,
+     "ckpt_loss": 0,
+     "processed": 205,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 7323,
+     "new": 205,
+     "ckpt_loss": 0,
+     "processed": 205,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "poly": {
+     "start": 7323,
+     "new": 205,
+     "ckpt_loss": 0,
+     "processed": 205,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7263,
+     "new": 205,
+     "ckpt_loss": 60,
+     "processed": 265,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 13,
+    "after": "user",
+    "prompt": 7689,
+    "gen": 47,
+    "lcp": 428,
+    "llama_cms8192": {
+     "start": 428,
+     "new": 7261,
+     "ckpt_loss": 0,
+     "processed": 7261,
+     "batches": 4,
+     "checkpoints": 5
+    },
+    "llama_cms2048": {
+     "start": 428,
+     "new": 7261,
+     "ckpt_loss": 0,
+     "processed": 7261,
+     "batches": 6,
+     "checkpoints": 7
+    },
+    "poly": {
+     "start": 425,
+     "new": 7261,
+     "ckpt_loss": 3,
+     "processed": 7264,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 7261,
+     "ckpt_loss": 28,
+     "processed": 7289,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 15,
+    "after": "tool",
+    "prompt": 8298,
+    "gen": 57,
+    "lcp": 7736,
+    "llama_cms8192": {
+     "start": 7736,
+     "new": 562,
+     "ckpt_loss": 0,
+     "processed": 562,
+     "batches": 3,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 7736,
+     "new": 562,
+     "ckpt_loss": 0,
+     "processed": 562,
+     "batches": 3,
+     "checkpoints": 10
+    },
+    "poly": {
+     "start": 7736,
+     "new": 562,
+     "ckpt_loss": 0,
+     "processed": 562,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 7682,
+     "new": 562,
+     "ckpt_loss": 54,
+     "processed": 616,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 17,
+    "after": "tool",
+    "prompt": 10385,
+    "gen": 59,
+    "lcp": 8355,
+    "llama_cms8192": {
+     "start": 8355,
+     "new": 2030,
+     "ckpt_loss": 0,
+     "processed": 2030,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 8355,
+     "new": 2030,
+     "ckpt_loss": 0,
+     "processed": 2030,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 8355,
+     "new": 2030,
+     "ckpt_loss": 0,
+     "processed": 2030,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 8291,
+     "new": 2030,
+     "ckpt_loss": 64,
+     "processed": 2094,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 19,
+    "after": "tool",
+    "prompt": 12095,
+    "gen": 50,
+    "lcp": 10444,
+    "llama_cms8192": {
+     "start": 10444,
+     "new": 1651,
+     "ckpt_loss": 0,
+     "processed": 1651,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 10444,
+     "new": 1651,
+     "ckpt_loss": 0,
+     "processed": 1651,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 10444,
+     "new": 1651,
+     "ckpt_loss": 0,
+     "processed": 1651,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 10378,
+     "new": 1651,
+     "ckpt_loss": 66,
+     "processed": 1717,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 21,
+    "after": "tool",
+    "prompt": 12161,
+    "gen": 51,
+    "lcp": 12145,
+    "llama_cms8192": {
+     "start": 12145,
+     "new": 16,
+     "ckpt_loss": 0,
+     "processed": 16,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 12145,
+     "new": 16,
+     "ckpt_loss": 0,
+     "processed": 16,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 12145,
+     "new": 16,
+     "ckpt_loss": 0,
+     "processed": 16,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12088,
+     "new": 16,
+     "ckpt_loss": 57,
+     "processed": 73,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 23,
+    "after": "user",
+    "prompt": 12236,
+    "gen": 32,
+    "lcp": 7685,
+    "llama_cms8192": {
+     "start": 7685,
+     "new": 4551,
+     "ckpt_loss": 0,
+     "processed": 4551,
+     "batches": 4,
+     "checkpoints": 8
+    },
+    "llama_cms2048": {
+     "start": 7685,
+     "new": 4551,
+     "ckpt_loss": 0,
+     "processed": 4551,
+     "batches": 6,
+     "checkpoints": 12
+    },
+    "poly": {
+     "start": 6144,
+     "new": 4551,
+     "ckpt_loss": 1541,
+     "processed": 6092,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 4551,
+     "ckpt_loss": 7285,
+     "processed": 11836,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 25,
+    "after": "tool",
+    "prompt": 12358,
+    "gen": 41,
+    "lcp": 12268,
+    "llama_cms8192": {
+     "start": 12268,
+     "new": 90,
+     "ckpt_loss": 0,
+     "processed": 90,
+     "batches": 3,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 12268,
+     "new": 90,
+     "ckpt_loss": 0,
+     "processed": 90,
+     "batches": 3,
+     "checkpoints": 15
+    },
+    "poly": {
+     "start": 12268,
+     "new": 90,
+     "ckpt_loss": 0,
+     "processed": 90,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12229,
+     "new": 90,
+     "ckpt_loss": 39,
+     "processed": 129,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 27,
+    "after": "tool",
+    "prompt": 12572,
+    "gen": 56,
+    "lcp": 12399,
+    "llama_cms8192": {
+     "start": 12399,
+     "new": 173,
+     "ckpt_loss": 0,
+     "processed": 173,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 12399,
+     "new": 173,
+     "ckpt_loss": 0,
+     "processed": 173,
+     "batches": 3,
+     "checkpoints": 18
+    },
+    "poly": {
+     "start": 12399,
+     "new": 173,
+     "ckpt_loss": 0,
+     "processed": 173,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12351,
+     "new": 173,
+     "ckpt_loss": 48,
+     "processed": 221,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 29,
+    "after": "tool",
+    "prompt": 15685,
+    "gen": 63,
+    "lcp": 12628,
+    "llama_cms8192": {
+     "start": 12628,
+     "new": 3057,
+     "ckpt_loss": 0,
+     "processed": 3057,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 12628,
+     "new": 3057,
+     "ckpt_loss": 0,
+     "processed": 3057,
+     "batches": 3,
+     "checkpoints": 21
+    },
+    "poly": {
+     "start": 12628,
+     "new": 3057,
+     "ckpt_loss": 0,
+     "processed": 3057,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 12565,
+     "new": 3057,
+     "ckpt_loss": 63,
+     "processed": 3120,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 31,
+    "after": "tool",
+    "prompt": 17582,
+    "gen": 187,
+    "lcp": 15748,
+    "llama_cms8192": {
+     "start": 15748,
+     "new": 1834,
+     "ckpt_loss": 0,
+     "processed": 1834,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 15748,
+     "new": 1834,
+     "ckpt_loss": 0,
+     "processed": 1834,
+     "batches": 3,
+     "checkpoints": 24
+    },
+    "poly": {
+     "start": 15748,
+     "new": 1834,
+     "ckpt_loss": 0,
+     "processed": 1834,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 15678,
+     "new": 1834,
+     "ckpt_loss": 70,
+     "processed": 1904,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 33,
+    "after": "user",
+    "prompt": 17787,
+    "gen": 66,
+    "lcp": 12232,
+    "llama_cms8192": {
+     "start": 12232,
+     "new": 5555,
+     "ckpt_loss": 0,
+     "processed": 5555,
+     "batches": 4,
+     "checkpoints": 11
+    },
+    "llama_cms2048": {
+     "start": 12232,
+     "new": 5555,
+     "ckpt_loss": 0,
+     "processed": 5555,
+     "batches": 5,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 8192,
+     "new": 5555,
+     "ckpt_loss": 4040,
+     "processed": 9595,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 5555,
+     "ckpt_loss": 11832,
+     "processed": 17387,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 35,
+    "after": "tool",
+    "prompt": 18095,
+    "gen": 72,
+    "lcp": 17853,
+    "llama_cms8192": {
+     "start": 17853,
+     "new": 242,
+     "ckpt_loss": 0,
+     "processed": 242,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 17853,
+     "new": 242,
+     "ckpt_loss": 0,
+     "processed": 242,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 17853,
+     "new": 242,
+     "ckpt_loss": 0,
+     "processed": 242,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 17780,
+     "new": 242,
+     "ckpt_loss": 73,
+     "processed": 315,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 37,
+    "after": "tool",
+    "prompt": 18922,
+    "gen": 54,
+    "lcp": 18167,
+    "llama_cms8192": {
+     "start": 18167,
+     "new": 755,
+     "ckpt_loss": 0,
+     "processed": 755,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 18167,
+     "new": 755,
+     "ckpt_loss": 0,
+     "processed": 755,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 18167,
+     "new": 755,
+     "ckpt_loss": 0,
+     "processed": 755,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18088,
+     "new": 755,
+     "ckpt_loss": 79,
+     "processed": 834,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 39,
+    "after": "tool",
+    "prompt": 19150,
+    "gen": 65,
+    "lcp": 18976,
+    "llama_cms8192": {
+     "start": 18976,
+     "new": 174,
+     "ckpt_loss": 0,
+     "processed": 174,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 18976,
+     "new": 174,
+     "ckpt_loss": 0,
+     "processed": 174,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 18976,
+     "new": 174,
+     "ckpt_loss": 0,
+     "processed": 174,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 18915,
+     "new": 174,
+     "ckpt_loss": 61,
+     "processed": 235,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 41,
+    "after": "tool",
+    "prompt": 21358,
+    "gen": 209,
+    "lcp": 19215,
+    "llama_cms8192": {
+     "start": 19215,
+     "new": 2143,
+     "ckpt_loss": 0,
+     "processed": 2143,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 19215,
+     "new": 2143,
+     "ckpt_loss": 0,
+     "processed": 2143,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 19215,
+     "new": 2143,
+     "ckpt_loss": 0,
+     "processed": 2143,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 19143,
+     "new": 2143,
+     "ckpt_loss": 72,
+     "processed": 2215,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 43,
+    "after": "user",
+    "prompt": 21584,
+    "gen": 46,
+    "lcp": 17783,
+    "llama_cms8192": {
+     "start": 17783,
+     "new": 3801,
+     "ckpt_loss": 0,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 14
+    },
+    "llama_cms2048": {
+     "start": 17783,
+     "new": 3801,
+     "ckpt_loss": 0,
+     "processed": 3801,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 12288,
+     "new": 3801,
+     "ckpt_loss": 5495,
+     "processed": 9296,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 3801,
+     "ckpt_loss": 17383,
+     "processed": 21184,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 45,
+    "after": "tool",
+    "prompt": 21693,
+    "gen": 76,
+    "lcp": 21630,
+    "llama_cms8192": {
+     "start": 21630,
+     "new": 63,
+     "ckpt_loss": 0,
+     "processed": 63,
+     "batches": 3,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 21630,
+     "new": 63,
+     "ckpt_loss": 0,
+     "processed": 63,
+     "batches": 3,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 21630,
+     "new": 63,
+     "ckpt_loss": 0,
+     "processed": 63,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21577,
+     "new": 63,
+     "ckpt_loss": 53,
+     "processed": 116,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 47,
+    "after": "tool",
+    "prompt": 22289,
+    "gen": 69,
+    "lcp": 21769,
+    "llama_cms8192": {
+     "start": 21769,
+     "new": 520,
+     "ckpt_loss": 0,
+     "processed": 520,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 21769,
+     "new": 520,
+     "ckpt_loss": 0,
+     "processed": 520,
+     "batches": 3,
+     "checkpoints": 25
+    },
+    "poly": {
+     "start": 21769,
+     "new": 520,
+     "ckpt_loss": 0,
+     "processed": 520,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 21686,
+     "new": 520,
+     "ckpt_loss": 83,
+     "processed": 603,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 49,
+    "after": "tool",
+    "prompt": 26017,
+    "gen": 67,
+    "lcp": 22358,
+    "llama_cms8192": {
+     "start": 22358,
+     "new": 3659,
+     "ckpt_loss": 0,
+     "processed": 3659,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 22358,
+     "new": 3659,
+     "ckpt_loss": 0,
+     "processed": 3659,
+     "batches": 3,
+     "checkpoints": 28
+    },
+    "poly": {
+     "start": 22358,
+     "new": 3659,
+     "ckpt_loss": 0,
+     "processed": 3659,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 22282,
+     "new": 3659,
+     "ckpt_loss": 76,
+     "processed": 3735,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 51,
+    "after": "tool",
+    "prompt": 29395,
+    "gen": 190,
+    "lcp": 26084,
+    "llama_cms8192": {
+     "start": 26084,
+     "new": 3311,
+     "ckpt_loss": 0,
+     "processed": 3311,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 26084,
+     "new": 3311,
+     "ckpt_loss": 0,
+     "processed": 3311,
+     "batches": 3,
+     "checkpoints": 31
+    },
+    "poly": {
+     "start": 26084,
+     "new": 3311,
+     "ckpt_loss": 0,
+     "processed": 3311,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 26010,
+     "new": 3311,
+     "ckpt_loss": 74,
+     "processed": 3385,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 53,
+    "after": "user",
+    "prompt": 29597,
+    "gen": 70,
+    "lcp": 21580,
+    "llama_cms8192": {
+     "start": 21580,
+     "new": 8017,
+     "ckpt_loss": 0,
+     "processed": 8017,
+     "batches": 4,
+     "checkpoints": 17
+    },
+    "llama_cms2048": {
+     "start": 21580,
+     "new": 8017,
+     "ckpt_loss": 0,
+     "processed": 8017,
+     "batches": 5,
+     "checkpoints": 23
+    },
+    "poly": {
+     "start": 16384,
+     "new": 8017,
+     "ckpt_loss": 5196,
+     "processed": 13213,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 8017,
+     "ckpt_loss": 21180,
+     "processed": 29197,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 55,
+    "after": "tool",
+    "prompt": 29903,
+    "gen": 53,
+    "lcp": 29667,
+    "llama_cms8192": {
+     "start": 29667,
+     "new": 236,
+     "ckpt_loss": 0,
+     "processed": 236,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 29667,
+     "new": 236,
+     "ckpt_loss": 0,
+     "processed": 236,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 29667,
+     "new": 236,
+     "ckpt_loss": 0,
+     "processed": 236,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29590,
+     "new": 236,
+     "ckpt_loss": 77,
+     "processed": 313,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 57,
+    "after": "tool",
+    "prompt": 31691,
+    "gen": 168,
+    "lcp": 29956,
+    "llama_cms8192": {
+     "start": 29956,
+     "new": 1735,
+     "ckpt_loss": 0,
+     "processed": 1735,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 29956,
+     "new": 1735,
+     "ckpt_loss": 0,
+     "processed": 1735,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 29956,
+     "new": 1735,
+     "ckpt_loss": 0,
+     "processed": 1735,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 29896,
+     "new": 1735,
+     "ckpt_loss": 60,
+     "processed": 1795,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 59,
+    "after": "user",
+    "prompt": 31889,
+    "gen": 53,
+    "lcp": 29593,
+    "llama_cms8192": {
+     "start": 29593,
+     "new": 2296,
+     "ckpt_loss": 0,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 20
+    },
+    "llama_cms2048": {
+     "start": 29593,
+     "new": 2296,
+     "ckpt_loss": 0,
+     "processed": 2296,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2296,
+     "ckpt_loss": 9113,
+     "processed": 11409,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2296,
+     "ckpt_loss": 29193,
+     "processed": 31489,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 61,
+    "after": "tool",
+    "prompt": 33331,
+    "gen": 33,
+    "lcp": 31942,
+    "llama_cms8192": {
+     "start": 31942,
+     "new": 1389,
+     "ckpt_loss": 0,
+     "processed": 1389,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 31942,
+     "new": 1389,
+     "ckpt_loss": 0,
+     "processed": 1389,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "poly": {
+     "start": 31942,
+     "new": 1389,
+     "ckpt_loss": 0,
+     "processed": 1389,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 31882,
+     "new": 1389,
+     "ckpt_loss": 60,
+     "processed": 1449,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 63,
+    "after": "tool",
+    "prompt": 34439,
+    "gen": 162,
+    "lcp": 33364,
+    "llama_cms8192": {
+     "start": 33364,
+     "new": 1075,
+     "ckpt_loss": 0,
+     "processed": 1075,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 33364,
+     "new": 1075,
+     "ckpt_loss": 0,
+     "processed": 1075,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 33364,
+     "new": 1075,
+     "ckpt_loss": 0,
+     "processed": 1075,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 33324,
+     "new": 1075,
+     "ckpt_loss": 40,
+     "processed": 1115,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 65,
+    "after": "user",
+    "prompt": 34621,
+    "gen": 41,
+    "lcp": 31885,
+    "llama_cms8192": {
+     "start": 31885,
+     "new": 2736,
+     "ckpt_loss": 0,
+     "processed": 2736,
+     "batches": 3,
+     "checkpoints": 23
+    },
+    "llama_cms2048": {
+     "start": 31848,
+     "new": 2736,
+     "ckpt_loss": 37,
+     "processed": 2773,
+     "batches": 3,
+     "checkpoints": 13
+    },
+    "poly": {
+     "start": 20480,
+     "new": 2736,
+     "ckpt_loss": 11405,
+     "processed": 14141,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 400,
+     "new": 2736,
+     "ckpt_loss": 31485,
+     "processed": 34221,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 67,
+    "after": "tool",
+    "prompt": 34844,
+    "gen": 48,
+    "lcp": 34662,
+    "llama_cms8192": {
+     "start": 34662,
+     "new": 182,
+     "ckpt_loss": 0,
+     "processed": 182,
+     "batches": 3,
+     "checkpoints": 26
+    },
+    "llama_cms2048": {
+     "start": 34662,
+     "new": 182,
+     "ckpt_loss": 0,
+     "processed": 182,
+     "batches": 3,
+     "checkpoints": 16
+    },
+    "poly": {
+     "start": 34662,
+     "new": 182,
+     "ckpt_loss": 0,
+     "processed": 182,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34614,
+     "new": 182,
+     "ckpt_loss": 48,
+     "processed": 230,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 69,
+    "after": "tool",
+    "prompt": 35610,
+    "gen": 60,
+    "lcp": 34892,
+    "llama_cms8192": {
+     "start": 34892,
+     "new": 718,
+     "ckpt_loss": 0,
+     "processed": 718,
+     "batches": 3,
+     "checkpoints": 29
+    },
+    "llama_cms2048": {
+     "start": 34892,
+     "new": 718,
+     "ckpt_loss": 0,
+     "processed": 718,
+     "batches": 3,
+     "checkpoints": 19
+    },
+    "poly": {
+     "start": 34892,
+     "new": 718,
+     "ckpt_loss": 0,
+     "processed": 718,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 34837,
+     "new": 718,
+     "ckpt_loss": 55,
+     "processed": 773,
+     "batches": null,
+     "checkpoints": 1
+    }
+   },
+   {
+    "step": 71,
+    "after": "tool",
+    "prompt": 45238,
+    "gen": 166,
+    "lcp": 35670,
+    "llama_cms8192": {
+     "start": 35670,
+     "new": 9568,
+     "ckpt_loss": 0,
+     "processed": 9568,
+     "batches": 5,
+     "checkpoints": 7
+    },
+    "llama_cms2048": {
+     "start": 35670,
+     "new": 9568,
+     "ckpt_loss": 0,
+     "processed": 9568,
+     "batches": 5,
+     "checkpoints": 22
+    },
+    "poly": {
+     "start": 35670,
+     "new": 9568,
+     "ckpt_loss": 0,
+     "processed": 9568,
+     "batches": null,
+     "checkpoints": 6
+    },
+    "rs": {
+     "start": 35603,
+     "new": 9568,
+     "ckpt_loss": 67,
+     "processed": 9635,
+     "batches": null,
+     "checkpoints": 1
+    }
+   }
+  ]
+ }
+}

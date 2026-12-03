@@ -1,0 +1,31 @@
+{
+ "schritt": "p0-alt-stop",
+ "aktion": "stop",
+ "erwartung": "",
+ "bis_health_s": null,
+ "mem_vor": {
+  "MemAvailable": 7.5,
+  "MemFree": 1.89,
+  "Cached": 27.37,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 7.5,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 5.97,
+  "max_belegt_GB": 25.1
+ },
+ "mem_nach": {
+  "MemAvailable": 31.68,
+  "MemFree": 26.02,
+  "Cached": 5.97,
+  "Shmem": 0.0
+ },
+ "unit": {
+  "ActiveState": "inactive",
+  "MainPID": "0",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 450 chars]"
+}

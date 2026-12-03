@@ -1,0 +1,25 @@
+0.00.042.471 I srv  llama_server: initializing ...
+0.00.042.481 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.043.876 I srv  init_listene: The UI is disabled
+0.00.043.878 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.044.115 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.047.103 I srv    load_model: loading model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf'
+0.01.756.677 I cmn          init: llama threadpool init, n_threads = 10
+0.01.875.219 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.01.875.222 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.01.875.222 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.02.176.371 I srv    load_model: loaded multimodal model, '~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf'
+0.02.203.623 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+0.02.211.086 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.02.211.314 I srv  server_run_i: model loaded
+0.02.211.318 I srv  server_on_li: listening on http://127.0.0.1:8091
+0.02.962.748 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.962.912 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.03.350.911 I slot print_timing: id  0 | task 0 | prompt eval time =     194.92 ms /    15 tokens (   12.99 ms per token,    76.95 tokens per second)
+0.03.350.914 I slot print_timing: id  0 | task 0 |        eval time =     193.04 ms /    11 tokens (   19.30 ms per token,    51.80 tokens per second)
+0.03.350.915 I slot print_timing: id  0 | task 0 |       total time =     387.97 ms /    26 tokens
+0.03.350.918 I slot print_timing: id  0 | task 0 |    graphs reused =         10
+0.03.350.919 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.03.350.936 I slot      release: id  0 | task 0 | stop processing: n_tokens = 25, truncated = 0
+0.03.352.917 I srv    operator(): operator(): cleaning up before exit...

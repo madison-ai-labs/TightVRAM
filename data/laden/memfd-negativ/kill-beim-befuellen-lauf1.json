@@ -1,0 +1,46 @@
+{
+ "fall": "kill-beim-befuellen",
+ "ok": false,
+ "pruef": {
+  "store_leer_nach_kill": true,
+  "shmem_frei_nach_kill": false,
+  "zweimal_neu_angelegt": true,
+  "nichts_wiederhergestellt": true,
+  "veroeffentlicht": true,
+  "store_1_nach_neustart": true,
+  "antwort_gleich_ref": true
+ },
+ "mem_basis": {
+  "MemAvailable": 31.67,
+  "MemFree": 27.15,
+  "Cached": 4.83,
+  "Shmem": 0.01
+ },
+ "mem_beim_kill": {
+  "MemAvailable": 10.51,
+  "MemFree": 6.26,
+  "Cached": 24.8,
+  "Shmem": 20.23
+ },
+ "mem_1s_nach_kill": {
+  "MemAvailable": 11.0,
+  "MemFree": 6.76,
+  "Cached": 8.76,
+  "Shmem": 4.19
+ },
+ "unit_1s_nach_kill": {
+  "ActiveState": "active",
+  "MainPID": "465724",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "store_1s_nach_kill": [],
+ "bis_health_ab_kill_s": 20.84,
+ "store_nach": [
+  [
+   "llama-experten",
+   9631
+  ]
+ ],
+ "journal": "[redacted: 1073 chars]"
+}

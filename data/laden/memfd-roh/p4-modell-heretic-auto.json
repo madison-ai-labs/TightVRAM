@@ -1,0 +1,31 @@
+{
+ "schritt": "p4-modell-heretic-auto",
+ "aktion": "restart",
+ "erwartung": "kein memfd in diesem Modus -> FDSTOREREMOVE, Shmem frei",
+ "bis_health_s": 8.58,
+ "mem_vor": {
+  "MemAvailable": 9.8,
+  "MemFree": 9.46,
+  "Cached": 21.68,
+  "Shmem": 21.01
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 9.8,
+  "max_Shmem_GB": 21.01,
+  "max_Cached_ohne_Shmem_GB": 21.91,
+  "max_belegt_GB": 22.8
+ },
+ "mem_nach": {
+  "MemAvailable": 29.91,
+  "MemFree": 8.35,
+  "Cached": 23.13,
+  "Shmem": 1.22
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "462029",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 805 chars]"
+}

@@ -1,0 +1,65 @@
+{
+ "schritt": "n2-identity",
+ "aktion": "restart",
+ "erwartung": "inject=identity verify= memfd=True",
+ "bis_health_s": 18.76,
+ "mem_vor": {
+  "MemAvailable": 8.1,
+  "MemFree": 2.86,
+  "Cached": 27.0,
+  "Shmem": 21.44
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.1,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.59,
+  "max_belegt_GB": 24.51
+ },
+ "mem_nach": {
+  "MemAvailable": 8.53,
+  "MemFree": 3.41,
+  "Cached": 26.88,
+  "Shmem": 21.44
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "464951",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 1442 chars]",
+ "fall": "n2-identity",
+ "ok": true,
+ "store_vor": [
+  [
+   "llama-experten",
+   4482
+  ]
+ ],
+ "store_nach": [
+  [
+   "llama-experten",
+   5527
+  ]
+ ],
+ "pruef": {
+  "log": {
+   "memfd-inject: identity": true,
+   "ungueltig: Modellidentitaet": true,
+   "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+   "neu angelegt": true,
+   "veroeffentlicht (FDSTORE=1)": true
+  },
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "speicher": {
+  "min_MemAvailable_GB": 8.1,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.59,
+  "max_belegt_GB": 24.51
+ }
+}

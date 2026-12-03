@@ -1,0 +1,72 @@
+7.0.0-43-generic
+ 13:18:33 up 1 day,  2:00,  1 user,  load average: 0.11, 1.48, 3.75
+== buddyinfo vorher
+Node 0, zone      DMA      0      0      0      0      0      0      0      0      1      1      2 
+Node 0, zone    DMA32    302    341    382    495    380    276    153    122     79      7      0 
+Node 0, zone   Normal  15552  24755  20991  13015   8829   5548   5492   4059   2303    374      1 
+thp_migration_success 0
+thp_migration_fail 0
+thp_migration_split 0
+compact_stall 96597
+compact_fail 57269
+compact_success 39328
+htlb_buddy_alloc_success 2057
+htlb_buddy_alloc_fail 0
+thp_fault_alloc 271185
+thp_fault_fallback 5247
+thp_fault_fallback_charge 0
+thp_collapse_alloc 57
+thp_collapse_alloc_failed 0
+thp_file_alloc 1982
+thp_file_fallback 66
+thp_file_fallback_charge 0
+thp_file_mapped 20784
+thp_split_page 0
+thp_split_page_failed 0
+thp_deferred_split_page 339
+thp_underused_split_page 0
+thp_split_pmd 344
+thp_scan_exceed_none_pte 7
+thp_scan_exceed_swap_pte 0
+thp_scan_exceed_share_pte 0
+thp_split_pud 0
+thp_zero_page_alloc 1
+thp_zero_page_alloc_failed 0
+thp_swpout 0
+thp_swpout_fallback 0
+9700
+== Lauf 1
+size 20.21 GB = 9637 Hugepages
+  [vorher] MemFree=9182496 kB Cached=21387748 kB HugePages_Total=0 HugePages_Surp=0
+mmap (Reservierung) 1.472 s
+  [nach mmap] MemFree=11637024 kB Cached=21608 kB HugePages_Total=9637 HugePages_Surp=9637
+fill 0.696 s (29.0 GB/s)
+  [nach fill] MemFree=11601108 kB Cached=39080 kB HugePages_Total=9637 HugePages_Surp=9637
+register FAIL invalid argument
+munmap+close 0.042 s
+  [nach close] MemFree=31291600 kB Cached=26040 kB HugePages_Total=0 HugePages_Surp=0
+== Lauf 2
+size 20.21 GB = 9637 Hugepages
+  [vorher] MemFree=31308092 kB Cached=21144 kB HugePages_Total=0 HugePages_Surp=0
+mmap (Reservierung) 0.860 s
+  [nach mmap] MemFree=11581880 kB Cached=23076 kB HugePages_Total=9637 HugePages_Surp=9637
+fill 0.682 s (29.7 GB/s)
+  [nach fill] MemFree=11577864 kB Cached=25440 kB HugePages_Total=9637 HugePages_Surp=9637
+register FAIL invalid argument
+munmap+close 0.041 s
+  [nach close] MemFree=31286916 kB Cached=39904 kB HugePages_Total=0 HugePages_Surp=0
+== 4K-Rueckfall-Check: overcommit 0, nr_hugepages 0 -> mmap muss sauber scheitern
+0
+size 1.00 GB = 477 Hugepages
+  [vorher] MemFree=31295760 kB Cached=38772 kB HugePages_Total=0 HugePages_Surp=0
+mmap FAIL Cannot allocate memory nach 0.000 s
+  [nach FAIL] MemFree=31295392 kB Cached=38772 kB HugePages_Total=0 HugePages_Surp=0
+compact_stall 98220
+compact_fail 57378
+compact_success 40842
+== buddyinfo nachher
+Node 0, zone      DMA      0      0      0      0      0      0      0      0      1      1      2 
+Node 0, zone    DMA32    281    340    367    478    414    334    255    146     91     51    359 
+Node 0, zone   Normal   1806   7322  12016  11578   9403   7526   5799   4278   2947   2431   3787 
+0
+0

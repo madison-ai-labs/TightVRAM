@@ -1,0 +1,57 @@
+{
+ "schritt": "n6-ohne-env",
+ "aktion": "restart",
+ "erwartung": "inject= verify= memfd=False",
+ "bis_health_s": 16.33,
+ "mem_vor": {
+  "MemAvailable": 8.21,
+  "MemFree": 3.29,
+  "Cached": 26.68,
+  "Shmem": 21.44
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.21,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.24,
+  "max_belegt_GB": 24.4
+ },
+ "mem_nach": {
+  "MemAvailable": 8.51,
+  "MemFree": 4.01,
+  "Cached": 26.26,
+  "Shmem": 21.44
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "465601",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 1006 chars]",
+ "fall": "n6-ohne-env",
+ "ok": true,
+ "store_vor": [
+  [
+   "llama-experten",
+   13718
+  ]
+ ],
+ "store_nach": [],
+ "pruef": {
+  "log": {
+   "dieser Start nutzt keinen memfd": true,
+   "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true
+  },
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "speicher": {
+  "min_MemAvailable_GB": 8.21,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 5.24,
+  "max_belegt_GB": 24.4
+ }
+}

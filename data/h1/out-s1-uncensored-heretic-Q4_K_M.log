@@ -1,0 +1,13 @@
+think_on-client_reasoning_no-preserve_no done
+think_on-client_reasoning_yes-preserve_no done
+think_on-client_reasoning_yes-preserve_yes done
+think_on-client_reasoning_no-preserve_yes done
+Traceback (most recent call last):
+  File "~/bench/h1/h1_prefix_sim.py", line 291, in <module>
+    main()
+    ~~~~^^
+  File "~/bench/h1/h1_prefix_sim.py", line 263, in main
+    rows = run_variant(sess, tmpl, tok, think, cr, pres, policies, nb, nub)
+  File "~/bench/h1/h1_prefix_sim.py", line 218, in run_variant
+    raise RuntimeError(f"step {m['h_step']}: generation prompt is not a prefix of the rendered reply")
+RuntimeError: step 1: generation prompt is not a prefix of the rendered reply

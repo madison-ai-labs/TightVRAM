@@ -1,0 +1,23 @@
+Basis: {'MemAvailable': 31.3, 'MemFree': 8.63, 'Cached': 22.97, 'Shmem': 0.0}
+=== p0_alt: Referenz: bisheriger Dienst-Build (pf), coding-pf, gleiche Unit-Bedingungen.
+{"schritt": "p0-alt-start", "bis_health_s": 14.93, "speicher_waehrend": {"min_MemAvailable_GB": 8.41, "max_Shmem_GB": 21.44, "max_Cached_ohne_Shmem_GB": 22.97, "max_belegt_GB": 24.23}, "mem_nach": {"MemAvailable": 8.41, "MemFree": 1.6, "Cached": 28.53, "Shmem": 21.44}}
+  unit: {'ActiveState': 'active', 'MainPID': '457456', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  bench alt 0: {'prompt_n': 7239, 'pp_tps': 2098.3, 'predicted_n': 256, 'tg_tps': 34.56}
+  bench alt 1: {'prompt_n': 7282, 'pp_tps': 2190.9, 'predicted_n': 256, 'tg_tps': 35.35}
+  bench alt 2: {'prompt_n': 7269, 'pp_tps': 2186.9, 'predicted_n': 256, 'tg_tps': 34.72}
+{"schritt": "p0-alt-stop", "bis_health_s": null, "speicher_waehrend": {"min_MemAvailable_GB": 7.46, "max_Shmem_GB": 21.44, "max_Cached_ohne_Shmem_GB": 6.08, "max_belegt_GB": 25.17}, "mem_nach": {"MemAvailable": 31.65, "MemFree": 25.83, "Cached": 6.08, "Shmem": 0.0}}
+  unit: {'ActiveState': 'inactive', 'MainPID': '0', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Stopping llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui"...
+  | llama-memfd-test.service: Deactivated successfully.
+  | Stopped llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | llama-memfd-test.service: Consumed 4min 5.837s CPU time over 50.358s wall clock time, 23.1G memory peak.
+=== p1_erster_start: 
+{"schritt": "p1-erster-start", "bis_health_s": 18.59, "speicher_waehrend": {"min_MemAvailable_GB": 8.44, "max_Shmem_GB": 21.44, "max_Cached_ohne_Shmem_GB": 1.11, "max_belegt_GB": 24.16}, "mem_nach": {"MemAvailable": 8.46, "MemFree": 7.68, "Cached": 22.54, "Shmem": 21.44}}
+  unit: {'ActiveState': 'active', 'MainPID': '457599', 'NFileDescriptorStore': '0', 'NRestarts': '0'}
+  | Started llama-memfd-test.service - [systemd-run] /bin/bash -c "exec \$LLAMA_BIN \$LLAMA_ARGS --host 127.0.0.1 --port 8082 --no-webui".
+  | ggml_backend_cuda_host_buffer_from_ptr: cudaHostRegister 19275.31 MiB: operation not supported
+  | 0.03.247.952 W ggml_backend_cuda_host_buffer_from_ptr: cudaHostRegister 19275.31 MiB: operation not supported
+  | llama-memfd: cudaHostRegister des neuen memfd fehlgeschlagen -> bisheriger Pfad
+  bench neu-frisch 0: {'prompt_n': 7240, 'pp_tps': 2097.6, 'predicted_n': 256, 'tg_tps': 35.25}
+  bench neu-frisch 1: {'prompt_n': 7284, 'pp_tps': 2188.9, 'predicted_n': 256, 'tg_tps': 35.32}

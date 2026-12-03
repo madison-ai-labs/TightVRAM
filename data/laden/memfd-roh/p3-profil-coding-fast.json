@@ -1,0 +1,31 @@
+{
+ "schritt": "p3-profil-coding-fast",
+ "aktion": "restart",
+ "erwartung": "gleiches Modell, ub 8192/ctx 64k: wiederhergestellt",
+ "bis_health_s": 5.22,
+ "mem_vor": {
+  "MemAvailable": 8.44,
+  "MemFree": 7.6,
+  "Cached": 22.61,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.14,
+  "max_Shmem_GB": 21.57,
+  "max_Cached_ohne_Shmem_GB": 1.19,
+  "max_belegt_GB": 24.46
+ },
+ "mem_nach": {
+  "MemAvailable": 8.14,
+  "MemFree": 7.3,
+  "Cached": 22.74,
+  "Shmem": 21.57
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461657",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 785 chars]"
+}

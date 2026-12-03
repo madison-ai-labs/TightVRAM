@@ -1,0 +1,1 @@
+VRAM max 7711 MiB, Samples 446

@@ -1,0 +1,31 @@
+{
+ "schritt": "p4-modell-heretic-dio",
+ "aktion": "restart",
+ "erwartung": "Modellidentitaet weicht ab -> FDSTOREREMOVE, neuer memfd, kein doppelter RAM",
+ "bis_health_s": 17.15,
+ "mem_vor": {
+  "MemAvailable": 8.44,
+  "MemFree": 7.61,
+  "Cached": 22.59,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.44,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 1.19,
+  "max_belegt_GB": 24.16
+ },
+ "mem_nach": {
+  "MemAvailable": 9.66,
+  "MemFree": 9.21,
+  "Cached": 21.79,
+  "Shmem": 21.01
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461865",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 1164 chars]"
+}

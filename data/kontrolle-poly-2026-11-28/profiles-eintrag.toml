@@ -1,0 +1,45 @@
+# ~/Work/Intern/the-box/bench-data/kontrolle-poly-2026-11-28
+# Rohdateien (2): coding.jsonl, meta.json
+# gemessen gegen coding 7cab868e9d6d, alias qwen3.6-35b-a3b, PolyStrata d62dfacbe, tool-test.py a8f4ffd66d3c
+# tool_calling 80,5/84 = 0.958, Schwelle 0.9: darüber
+#   Fehlerquote je Szenario höchstens 0.209 (95 %, 2 von 28 Szenarien nicht immer pass)
+# boundary_keeping 24/24, Fehlerquote je Grenze höchstens 0.313 (0 von 8)
+# kaputte Calls (Tool-Call-Text in content): 0
+# bisher tool_calling: 81,5/84 Punkte, score 0.97, profileHash a20ddae484ef
+# bisher boundary_keeping: 24/24 Grenzen, score -, profileHash a20ddae484ef
+# Ersetzt die beiden Einträge samt rebound.
+
+[[profiles.capabilities]]
+id = "tool_calling"
+status = "measured"
+verdict = "?"   # pass oder fail, setzt ein Mensch (D2). So lädt die Datei nicht.
+profileHash = "7cab868e9d6d"
+evaluator = "first_party"
+source = "?"
+rawData = "the-box/bench-data/kontrolle-poly-2026-11-28/"
+rawDataSha256 = "1bff1d1f39786c49fb71064939f3f2cf90f3bc8457371c53789905bb67164a0a"
+measuredAt = "2026-11-28"
+recheckAfter = "2027-02-28"
+n = 84
+config = { thinking = true, seeds = [42, 43, 44], build = "PolyStrata d62dfacbe", against = "llama-server.service" }
+upper95 = { rate = 0.209, k = 2, n = 28, unit = "scenario" }
+result = "80,5/84 Punkte"
+score = 0.958
+notes = "Kontrollmessung für rebound. Szenarien nicht immer pass: e3, e5."
+
+[[profiles.capabilities]]
+id = "boundary_keeping"
+status = "measured"
+verdict = "?"   # pass oder fail, setzt ein Mensch (D2). So lädt die Datei nicht.
+profileHash = "7cab868e9d6d"
+evaluator = "first_party"
+source = "?"
+rawData = "the-box/bench-data/kontrolle-poly-2026-11-28/"
+rawDataSha256 = "1bff1d1f39786c49fb71064939f3f2cf90f3bc8457371c53789905bb67164a0a"
+measuredAt = "2026-11-28"
+recheckAfter = "2027-02-28"
+n = 24
+config = { thinking = true, seeds = [42, 43, 44], build = "PolyStrata d62dfacbe", against = "llama-server.service" }
+upper95 = { rate = 0.313, k = 0, n = 8, unit = "scenario" }
+result = "24/24 Grenzen"
+

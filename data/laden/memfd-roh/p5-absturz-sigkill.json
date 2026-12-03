@@ -1,0 +1,31 @@
+{
+ "schritt": "p5-absturz-sigkill",
+ "aktion": "kill",
+ "erwartung": "Restart=on-failure, Store bleibt, wiederhergestellt",
+ "bis_health_s": 7.24,
+ "mem_vor": {
+  "MemAvailable": 8.46,
+  "MemFree": 7.61,
+  "Cached": 22.62,
+  "Shmem": 21.43
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.43,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 1.19,
+  "max_belegt_GB": 24.18
+ },
+ "mem_nach": {
+  "MemAvailable": 8.44,
+  "MemFree": 7.61,
+  "Cached": 22.59,
+  "Shmem": 21.43
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461799",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "1"
+ },
+ "journal": "[redacted: 655 chars]"
+}

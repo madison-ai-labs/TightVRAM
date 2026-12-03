@@ -1,0 +1,11 @@
+== ngl 28 ctx 32768 ub 1024
+start gescheitert: 0.06.983.361 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 896.00 MiB on device 0: cudaMalloc failed: out of memory
+== ngl 26 ctx 32768 ub 1024
+start gescheitert: 0.02.184.741 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 497.26 MiB on device 0: cudaMalloc failed: out of memory
+== ngl 24 ctx 32768 ub 1024
+pp 444.4 t/s bei 9160 Token, tg 2.44 t/s
+peak 7603 MiB, prozess 7562 MiB, total 7839, frei 236; pid 44499
+== ngl 22 ctx 32768 ub 1024
+pp 434.8 t/s bei 9160 Token, tg 2.31 t/s
+peak 7063 MiB, prozess 7022 MiB, total 7839, frei 776; pid 44928
+GEWAEHLT ngl 22: -m ~/models/Qwen3.8-27B-UD-Q4_K_M.gguf --alias qwen3.8-27b -ngl 22 -fa on -t 10 -b 2048 -ub 1024 -c 32768 -np 1 --fit off --cache-ram 4096

@@ -1,0 +1,159 @@
+{
+ "a_file": "~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+ "b_file": "~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+ "gguf_version": [
+  3,
+  3
+ ],
+ "n_a": 851,
+ "n_b": 866,
+ "identical": 851,
+ "different": [],
+ "only_a": [],
+ "only_b": [
+  [
+   "blk.64.attn_k.weight",
+   2,
+   [
+    5120,
+    1024
+   ],
+   2949120
+  ],
+  [
+   "blk.64.attn_k_norm.weight",
+   0,
+   [
+    256
+   ],
+   1024
+  ],
+  [
+   "blk.64.attn_norm.weight",
+   0,
+   [
+    5120
+   ],
+   20480
+  ],
+  [
+   "blk.64.attn_output.weight",
+   2,
+   [
+    6144,
+    5120
+   ],
+   17694720
+  ],
+  [
+   "blk.64.attn_q.weight",
+   2,
+   [
+    5120,
+    12288
+   ],
+   35389440
+  ],
+  [
+   "blk.64.attn_q_norm.weight",
+   0,
+   [
+    256
+   ],
+   1024
+  ],
+  [
+   "blk.64.attn_v.weight",
+   2,
+   [
+    5120,
+    1024
+   ],
+   2949120
+  ],
+  [
+   "blk.64.ffn_down.weight",
+   2,
+   [
+    17408,
+    5120
+   ],
+   50135040
+  ],
+  [
+   "blk.64.ffn_gate.weight",
+   2,
+   [
+    5120,
+    17408
+   ],
+   50135040
+  ],
+  [
+   "blk.64.ffn_up.weight",
+   2,
+   [
+    5120,
+    17408
+   ],
+   50135040
+  ],
+  [
+   "blk.64.nextn.eh_proj.weight",
+   2,
+   [
+    10240,
+    5120
+   ],
+   29491200
+  ],
+  [
+   "blk.64.nextn.enorm.weight",
+   0,
+   [
+    5120
+   ],
+   20480
+  ],
+  [
+   "blk.64.nextn.hnorm.weight",
+   0,
+   [
+    5120
+   ],
+   20480
+  ],
+  [
+   "blk.64.nextn.shared_head_norm.weight",
+   0,
+   [
+    5120
+   ],
+   20480
+  ],
+  [
+   "blk.64.post_attention_norm.weight",
+   0,
+   [
+    5120
+   ],
+   20480
+  ]
+ ],
+ "type_shape_diff": [],
+ "hash": "sha256 ueber Rohbytes (Tensordaten inkl. Alignment-Padding bis zum naechsten Tensor)",
+ "meta_only_a": [],
+ "meta_only_b": {
+  "qwen35.nextn_predict_layers": 1
+ },
+ "meta_diff": {
+  "qwen35.block_count": [
+   64,
+   65
+  ]
+ },
+ "type_ids_a": {
+  "143": 402,
+  "0": 449
+ }
+}

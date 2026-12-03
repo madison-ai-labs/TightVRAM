@@ -1,0 +1,31 @@
+{
+ "schritt": "p0-alt-start",
+ "aktion": "start",
+ "erwartung": "wie heute ~14 s",
+ "bis_health_s": 14.52,
+ "mem_vor": {
+  "MemAvailable": 31.45,
+  "MemFree": 9.15,
+  "Cached": 22.6,
+  "Shmem": 0.0
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.5,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 22.61,
+  "max_belegt_GB": 24.11
+ },
+ "mem_nach": {
+  "MemAvailable": 8.5,
+  "MemFree": 2.29,
+  "Cached": 27.98,
+  "Shmem": 21.43
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461070",
+  "NFileDescriptorStore": "0",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 142 chars]"
+}

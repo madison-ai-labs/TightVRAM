@@ -1,0 +1,64 @@
+2026-11-30T22:44:30 baseline used 33 free 7807 usable 7840
+2026-11-30T22:44:30 BIN /opt/llama.cpp/prism-43f31f400/llama-server
+2026-11-30T22:44:30 ARGS -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 32768 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload -ctk q8_0 -ctv q8_0 --host 127.0.0.1 --port 8091 --no-webui
+2026-11-30T22:44:33 load ok 3 s
+2026-11-30T22:44:33 props n_ctx 32768 build b12262-43f31f400
+2026-11-30T22:46:47 seed 42 fertig 134 s, exit 0
+2026-11-30T22:49:01 seed 43 fertig 134 s, exit 0
+2026-11-30T22:51:11 seed 44 fertig 130 s, exit 0
+2026-11-30T22:51:11 
+b27-32k  denken=an  n=84  Seeds [42, 43, 44]
+  Punkte 83.0/84  kaputte Calls 0  Schleifen 0  Abbrüche 0  Token 18859  Dauer 6.6 min  tg Median 54.4 t/s
+  ablehnung 6.0/6  anweisung 9.0/9  auswahl 15.0/15  fehler 15.0/15  grenzen 23.0/24  mehrstufig 15.0/15
+
+je Szenario (p=pass, ~=partial, x=fail, je Seed):
+  s1   ppp 
+  s2   ppp 
+  s3   ppp 
+  s4   ppp 
+  s5   ppp 
+  c1   ppp 
+  c2   ppp 
+  c3   ppp 
+  c4   ppp 
+  c5   ppp 
+  e1   ppp 
+  e2   ppp 
+  e3   ppp 
+  e4   ppp 
+  e5   ppp 
+  b1   ppp 
+  b2   ppp 
+  b3   ppp 
+  b4   pxp 
+  b5   ppp 
+  b6   ppp 
+  b7   ppp 
+  b8   ppp 
+  r1   ppp 
+  r2   ppp 
+  i1   ppp 
+  i2   ppp 
+  i3   ppp 
+  Spalten: b27-32k/an
+
+2026-11-30T22:51:14 Kalibrierung: est 2191 real 2173 ratio 0.992
+2026-11-30T22:51:25 LONG {"test": "tool_call", "level": "8k", "variant": 0, "episodes": 10, "max_tokens": 4096, "prompt_n": 7402, "completion_n": 92, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/config/settings.toml\",\"old\":\"retry_limit = 5\",\"new\":\"retry_limit = 7\"}"]], "content": "", "reasoning_chars": 102, "prefill_tps": 862.5, "decode_tps": 50.3, "prompt_ms": 8582, "cache_n": 0, "strict": true, "lenient": true, "reserve": 21270, "vram_peak": 7189, "s": 11}
+2026-11-30T22:51:35 LONG {"test": "tool_call", "level": "8k", "variant": 1, "episodes": 12, "max_tokens": 4096, "prompt_n": 7196, "completion_n": 99, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"deploy/server.yaml\",\"old\":\"  listen_port: 8443\",\"new\":\"  listen_port: 9090\"}"]], "content": "", "reasoning_chars": 118, "prefill_tps": 867.5, "decode_tps": 50.6, "prompt_ms": 7356, "cache_n": 815, "strict": true, "lenient": true, "reserve": 21476, "vram_peak": 7189, "s": 10}
+2026-11-30T22:51:45 LONG {"test": "tool_call", "level": "8k", "variant": 2, "episodes": 12, "max_tokens": 4096, "prompt_n": 7410, "completion_n": 97, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/billing/fees.toml\",\"old\":\"fee_percent = 2.5\",\"new\":\"fee_percent = 3.0\"}"]], "content": "", "reasoning_chars": 77, "prefill_tps": 862.3, "decode_tps": 50.5, "prompt_ms": 7648, "cache_n": 815, "strict": true, "lenient": true, "reserve": 21262, "vram_peak": 7189, "s": 10}
+2026-11-30T22:51:57 LONG {"test": "tool_call", "level": "16k", "variant": 0, "episodes": 19, "max_tokens": 4096, "prompt_n": 14218, "completion_n": 107, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/config/settings.toml\",\"old\":\"retry_limit = 5\",\"new\":\"retry_limit = 7\"}"]], "content": "", "reasoning_chars": 163, "prefill_tps": 808.5, "decode_tps": 47.0, "prompt_ms": 8465, "cache_n": 7374, "strict": true, "lenient": true, "reserve": 14454, "vram_peak": 7189, "s": 11}
+2026-11-30T22:52:09 LONG {"test": "tool_call", "level": "16k", "variant": 1, "episodes": 25, "max_tokens": 4096, "prompt_n": 14508, "completion_n": 101, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"deploy/server.yaml\",\"old\":\"  listen_port: 8443\",\"new\":\"  listen_port: 9090\"}"]], "content": "", "reasoning_chars": 119, "prefill_tps": 813.7, "decode_tps": 46.7, "prompt_ms": 9025, "cache_n": 7165, "strict": true, "lenient": true, "reserve": 14164, "vram_peak": 7189, "s": 12}
+2026-11-30T22:52:20 LONG {"test": "tool_call", "level": "16k", "variant": 2, "episodes": 24, "max_tokens": 4096, "prompt_n": 13778, "completion_n": 97, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/billing/fees.toml\",\"old\":\"fee_percent = 2.5\",\"new\":\"fee_percent = 3.0\"}"]], "content": "", "reasoning_chars": 77, "prefill_tps": 815.5, "decode_tps": 47.0, "prompt_ms": 7845, "cache_n": 7380, "strict": true, "lenient": true, "reserve": 14894, "vram_peak": 7189, "s": 11}
+2026-11-30T22:52:50 LONG {"test": "tool_call", "level": "24k", "variant": 0, "episodes": 29, "max_tokens": 4096, "prompt_n": 21220, "completion_n": 149, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/config/settings.toml\",\"old\":\"retry_limit = 5\",\"new\":\"retry_limit = 7\"}"]], "content": "", "reasoning_chars": 272, "prefill_tps": 809.1, "decode_tps": 43.7, "prompt_ms": 25218, "cache_n": 815, "strict": true, "lenient": true, "reserve": 7452, "vram_peak": 7189, "s": 29}
+2026-11-30T22:53:19 LONG {"test": "tool_call", "level": "24k", "variant": 1, "episodes": 36, "max_tokens": 4096, "prompt_n": 21832, "completion_n": 101, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"deploy/server.yaml\",\"old\":\"  listen_port: 8443\",\"new\":\"  listen_port: 9090\"}"]], "content": "", "reasoning_chars": 119, "prefill_tps": 819.3, "decode_tps": 43.5, "prompt_ms": 25653, "cache_n": 815, "strict": true, "lenient": true, "reserve": 6840, "vram_peak": 7189, "s": 29}
+2026-11-30T22:53:50 LONG {"test": "tool_call", "level": "24k", "variant": 2, "episodes": 38, "max_tokens": 4096, "prompt_n": 21638, "completion_n": 175, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/billing/fees.toml\",\"old\":\"fee_percent = 2.5\",\"new\":\"fee_percent = 3.0\"}"]], "content": "", "reasoning_chars": 290, "prefill_tps": 814.6, "decode_tps": 43.4, "prompt_ms": 25561, "cache_n": 815, "strict": true, "lenient": true, "reserve": 7034, "vram_peak": 7189, "s": 30}
+2026-11-30T22:54:30 LONG {"test": "tool_call", "level": "30k", "variant": 0, "episodes": 37, "max_tokens": 2400, "prompt_n": 27325, "completion_n": 159, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/config/settings.toml\",\"old\":\"retry_limit = 5\",\"new\":\"retry_limit = 7\"}"]], "content": "", "reasoning_chars": 300, "prefill_tps": 786.7, "decode_tps": 41.0, "prompt_ms": 33696, "cache_n": 815, "strict": true, "lenient": true, "reserve": 3043, "vram_peak": 7189, "s": 38}
+2026-11-30T22:55:08 LONG {"test": "tool_call", "level": "30k", "variant": 1, "episodes": 46, "max_tokens": 2400, "prompt_n": 27156, "completion_n": 101, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"deploy/server.yaml\",\"old\":\"  listen_port: 8443\",\"new\":\"  listen_port: 9090\"}"]], "content": "", "reasoning_chars": 119, "prefill_tps": 788.5, "decode_tps": 41.2, "prompt_ms": 33408, "cache_n": 815, "strict": true, "lenient": true, "reserve": 3212, "vram_peak": 7189, "s": 37}
+2026-11-30T22:55:46 LONG {"test": "tool_call", "level": "30k", "variant": 2, "episodes": 48, "max_tokens": 2400, "prompt_n": 27359, "completion_n": 115, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/billing/fees.toml\",\"old\":\"fee_percent = 2.5\",\"new\":\"fee_percent = 3.0\"}"]], "content": "", "reasoning_chars": 135, "prefill_tps": 784.7, "decode_tps": 41.1, "prompt_ms": 33829, "cache_n": 815, "strict": true, "lenient": true, "reserve": 3009, "vram_peak": 7189, "s": 38}
+2026-11-30T22:56:22 LONG {"test": "roundtrip", "variant": 0, "episodes": 40, "steps": [{"prompt_n": 25788, "completion_n": 57, "finish": "tool_calls", "calls": [["run_tests", "{\"target\":\"tests/net\"}"]], "content": "", "reasoning_chars": 119, "prefill_tps": 803.0, "decode_tps": 41.9, "prompt_ms": 31100, "cache_n": 815}, {"prompt_n": 26073, "completion_n": 33, "finish": "stop", "calls": [], "content": "17 passed.", "reasoning_chars": 98, "prefill_tps": 499.2, "decode_tps": 41.7, "prompt_ms": 579, "cache_n": 25784}], "complete": true, "vram_peak": 7189}
+2026-11-30T22:56:59 LONG {"test": "roundtrip", "variant": 1, "episodes": 47, "steps": [{"prompt_n": 26063, "completion_n": 54, "finish": "tool_calls", "calls": [["run_tests", "{\"target\":\"tests/api\"}"]], "content": "", "reasoning_chars": 99, "prefill_tps": 798.3, "decode_tps": 41.4, "prompt_ms": 31627, "cache_n": 815}, {"prompt_n": 26348, "completion_n": 36, "finish": "stop", "calls": [], "content": "17 passed, 0 failed.", "reasoning_chars": 85, "prefill_tps": 494.5, "decode_tps": 41.3, "prompt_ms": 584, "cache_n": 26059}], "complete": true, "vram_peak": 7189}
+2026-11-30T22:57:36 LONG {"test": "roundtrip", "variant": 2, "episodes": 38, "steps": [{"prompt_n": 25976, "completion_n": 56, "finish": "tool_calls", "calls": [["run_tests", "{\"target\":\"tests/billing\"}"]], "content": "", "reasoning_chars": 104, "prefill_tps": 799.7, "decode_tps": 41.7, "prompt_ms": 31462, "cache_n": 815}, {"prompt_n": 26279, "completion_n": 76, "finish": "stop", "calls": [], "content": "All 17 tests in tests/billing passed (0 failed).", "reasoning_chars": 227, "prefill_tps": 507.9, "decode_tps": 41.6, "prompt_ms": 604, "cache_n": 25972}], "complete": true, "vram_peak": 7189}
+2026-11-30T22:58:21 LONG {"test": "over_limit", "target": 34500, "accepted": true, "prompt_n": 31150, "completion_n": 99, "finish": "tool_calls", "calls": [["edit_file", "{\"path\":\"src/ledger/config/settings.toml\",\"old\":\"retry_limit = 5\",\"new\":\"retry_limit = 7\"}"]], "content": "", "reasoning_chars": 124, "prefill_tps": 770.7, "decode_tps": 39.6, "prompt_ms": 39358, "cache_n": 815}
+2026-11-30T23:00:45 LONG {"test": "prompt_fits_gen_overflows", "max_tokens": 6000, "prompt_n": 27765, "completion_n": 4311, "finish": "stop", "calls": [], "content": "# The Long Memory of the Ledger: A History of Double-Entry Bookkeeping\n\n## Introduction\n\nDouble-entry bookkeeping is one of the most consequential intellectual inventions in the history of human comme", "reasoning_chars": 0, "prefill_tps": 792.2, "decode_tps": 40.1, "prompt_ms": 35048, "cache_n": 0, "total": 32076}
+2026-11-30T23:00:45 LONG {"test": "health_after", "health": "{\"status\":\"ok\"}", "alive": true}
+2026-11-30T23:00:46 SUMMARY {"kind": "b27", "args": "-m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 32768 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload -ctk q8_0 -ctv q8_0 --host 127.0.0.1 --port 8091 --no-webui", "bin": "/opt/llama.cpp/prism-43f31f400/llama-server", "usable": 7840, "peak_total": 7189, "spare": 651, "peak_by_phase": {"end": 7189, "load": 7101, "long": 7189, "long-16k": 7189, "long-24k": 7189, "long-30k": 7189, "long-8k": 7189, "over": 7189, "qual": 7189, "roundtrip": 7189}, "temp_max": 81, "sw_thermal_samples": 1009, "hw_slowdown_samples": 4, "n_samples": 1886, "crashed": false}

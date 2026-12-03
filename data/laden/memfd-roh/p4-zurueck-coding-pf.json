@@ -1,0 +1,31 @@
+{
+ "schritt": "p4-zurueck-coding-pf",
+ "aktion": "restart",
+ "erwartung": "Store leer -> neuer memfd",
+ "bis_health_s": 17.08,
+ "mem_vor": {
+  "MemAvailable": 29.9,
+  "MemFree": 8.35,
+  "Cached": 23.13,
+  "Shmem": 1.22
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.51,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 21.92,
+  "max_belegt_GB": 24.1
+ },
+ "mem_nach": {
+  "MemAvailable": 8.51,
+  "MemFree": 1.75,
+  "Cached": 28.52,
+  "Shmem": 21.43
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "462106",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 815 chars]"
+}

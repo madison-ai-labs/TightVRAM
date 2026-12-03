@@ -1,0 +1,31 @@
+{
+ "schritt": "p1-erster-start",
+ "aktion": "start",
+ "erwartung": "neuer memfd, fallocate+register, dio-Read, FDSTORE",
+ "bis_health_s": 17.67,
+ "mem_vor": {
+  "MemAvailable": 31.79,
+  "MemFree": 32.0,
+  "Cached": 0.07,
+  "Shmem": 0.0
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.16,
+  "max_Shmem_GB": 21.43,
+  "max_Cached_ohne_Shmem_GB": 1.09,
+  "max_belegt_GB": 24.44
+ },
+ "mem_nach": {
+  "MemAvailable": 8.17,
+  "MemFree": 7.41,
+  "Cached": 22.52,
+  "Shmem": 21.43
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "461345",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 371 chars]"
+}

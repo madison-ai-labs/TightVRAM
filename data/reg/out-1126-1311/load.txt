@@ -1,0 +1,21 @@
+prof-r1 health_after=14.441642702 s
+LOADPROF alloc CUDA0 2.14 GB 0.000 s
+LOADPROF alloc CUDA_Host 20.21 GB 4.891 s
+LOADPROF t_since_start 93199.195 s (vor load_all_data)
+LOADPROF load_all_data 0.779 s | dio-host: calls 0 chunks 0 bytes 0.00 GB alloc 0.000 s read 0.000 s (0.00 GB/s) copy 0.000 s (0.00 GB/s) free 0.000 s
+LOADPROF t_since_start 93199.998 s (vor load_all_data)
+LOADPROF load_all_data 7.568 s | dio-host: calls 121 chunks 373 bytes 20.21 GB alloc 0.001 s read 5.997 s (3.37 GB/s) copy 1.331 s (15.19 GB/s) free 0.237 s
+prof-r2 health_after=14.543284228 s
+LOADPROF alloc CUDA0 2.14 GB 0.000 s
+LOADPROF alloc CUDA_Host 20.21 GB 4.677 s
+LOADPROF t_since_start 93218.731 s (vor load_all_data)
+LOADPROF load_all_data 0.802 s | dio-host: calls 0 chunks 0 bytes 0.00 GB alloc 0.000 s read 0.000 s (0.00 GB/s) copy 0.000 s (0.00 GB/s) free 0.000 s
+LOADPROF t_since_start 93219.567 s (vor load_all_data)
+LOADPROF load_all_data 7.696 s | dio-host: calls 121 chunks 373 bytes 20.21 GB alloc 0.001 s read 6.024 s (3.36 GB/s) copy 1.413 s (14.31 GB/s) free 0.257 s
+prof-r3 health_after=14.184793605 s
+LOADPROF alloc CUDA0 2.14 GB 0.000 s
+LOADPROF alloc CUDA_Host 20.21 GB 4.555 s
+LOADPROF t_since_start 93238.157 s (vor load_all_data)
+LOADPROF load_all_data 0.785 s | dio-host: calls 0 chunks 0 bytes 0.00 GB alloc 0.000 s read 0.000 s (0.00 GB/s) copy 0.000 s (0.00 GB/s) free 0.000 s
+LOADPROF t_since_start 93238.964 s (vor load_all_data)
+LOADPROF load_all_data 7.582 s | dio-host: calls 121 chunks 373 bytes 20.21 GB alloc 0.001 s read 6.000 s (3.37 GB/s) copy 1.328 s (15.22 GB/s) free 0.252 s

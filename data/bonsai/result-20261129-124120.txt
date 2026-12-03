@@ -1,0 +1,17 @@
+VRAM vor Start: 33 MiB
+== base: 
+geladen nach 4s
+{"T":"0","tg":55.395373911727525,"pp":286.77946659019216,"n":512,"draft":null,"acc":null}
+{"T":"0.6","tg":55.44457598516386,"pp":421.2318994841042,"n":512,"draft":null,"acc":null}
+{"T":"0","tg":55.45603855486122,"pp":437.26637985753575,"n":512,"draft":null,"acc":null}
+{"T":"0.6","tg":55.45296937086165,"pp":432.2605834123487,"n":512,"draft":null,"acc":null}
+VRAM-Peak MiB: 6213
+== mtp: --spec-type draft-mtp
+geladen nach 3s
+{"T":"0","tg":86.45503399239364,"pp":214.399336053669,"n":512,"draft":482,"acc":270}
+{"T":"0.6","tg":92.89025952011546,"pp":289.56897813287173,"n":512,"draft":447,"acc":286}
+{"T":"0","tg":86.87877214962394,"pp":297.14263805151114,"n":512,"draft":482,"acc":270}
+{"T":"0.6","tg":92.86649051716822,"pp":295.76483833112303,"n":512,"draft":447,"acc":286}
+0.20.749.555 I slot print_timing: id  0 | task 474 | draft acceptance = 0.56017 (  270 accepted /   482 generated), mean len =  2.12
+0.26.574.323 I slot print_timing: id  0 | task 719 | draft acceptance = 0.63982 (  286 accepted /   447 generated), mean len =  2.28
+VRAM-Peak MiB: 6811

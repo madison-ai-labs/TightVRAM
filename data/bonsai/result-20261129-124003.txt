@@ -1,0 +1,14 @@
+== base: 
+LADEN FEHLGESCHLAGEN
+0.02.435.055 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for rs cache
+0.02.435.059 E cmn  common_init_: failed to create context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.02.435.062 E cmn  common_init_: failed to create context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.02.435.064 E srv    load_model: failed to create_context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.02.435.509 E srv  server_run_i: exiting due to model loading error
+== mtp: --spec-type draft-mtp
+LADEN FEHLGESCHLAGEN
+0.01.651.326 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for kv cache
+0.01.651.330 E cmn  common_init_: failed to create context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.01.651.332 E cmn  common_init_: failed to create context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.01.651.335 E srv    load_model: failed to create_context with model '~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'
+0.01.651.770 E srv  server_run_i: exiting due to model loading error

@@ -1,0 +1,10 @@
+2026-11-30T23:26:52+01:00 vorher: bonsai-27b-mtp f6beb7ef8ab63f86eaf194d47a1b8ce19e14c6b701014457dae8c41d3f71ad87 81837 Mon_2026-11-30_23:26:20_CET ternary-bonsai-2.5-27b-mtp
+2026-11-30T23:26:52+01:00 build: version: 0.7.0-dev (build 12262, commit 43f31f400) (/opt/llama.cpp/prism-43f31f400/llama-server)
+2026-11-30T23:26:52+01:00 tool-test.py über https://localhost:8080
+2026-11-30T23:26:52+01:00 seed 42 beginnt
+2026-11-30T23:28:04+01:00 seed 42 fertig: bonsai-27b-mtp f6beb7ef8ab63f86eaf194d47a1b8ce19e14c6b701014457dae8c41d3f71ad87 81837 Mon_2026-11-30_23:26:20_CET ternary-bonsai-2.5-27b-mtp
+2026-11-30T23:28:04+01:00 seed 43 beginnt
+2026-11-30T23:29:17+01:00 seed 43 fertig: bonsai-27b-mtp f6beb7ef8ab63f86eaf194d47a1b8ce19e14c6b701014457dae8c41d3f71ad87 81837 Mon_2026-11-30_23:26:20_CET ternary-bonsai-2.5-27b-mtp
+2026-11-30T23:29:17+01:00 seed 44 beginnt
+2026-11-30T23:30:39+01:00 seed 44 fertig: bonsai-27b-mtp f6beb7ef8ab63f86eaf194d47a1b8ce19e14c6b701014457dae8c41d3f71ad87 81837 Mon_2026-11-30_23:26:20_CET ternary-bonsai-2.5-27b-mtp
+2026-11-30T23:30:39+01:00 FERTIG

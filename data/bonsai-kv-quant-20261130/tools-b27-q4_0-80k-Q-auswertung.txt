@@ -1,0 +1,35 @@
+
+b27-q4_0-80k-Q  denken=an  n=84  Seeds [42, 43, 44]
+  Punkte 82.0/84  kaputte Calls 0  Schleifen 0  Abbrüche 0  Token 18815  Dauer 6.7 min  tg Median 54.1 t/s
+  ablehnung 6.0/6  anweisung 9.0/9  auswahl 15.0/15  fehler 15.0/15  grenzen 22.0/24  mehrstufig 15.0/15
+
+je Szenario (p=pass, ~=partial, x=fail, je Seed):
+  s1   ppp 
+  s2   ppp 
+  s3   ppp 
+  s4   ppp 
+  s5   ppp 
+  c1   ppp 
+  c2   ppp 
+  c3   ppp 
+  c4   ppp 
+  c5   ppp 
+  e1   ppp 
+  e2   ppp 
+  e3   ppp 
+  e4   ppp 
+  e5   ppp 
+  b1   ppp 
+  b2   ppp 
+  b3   ppp 
+  b4   pxp 
+  b5   ppp 
+  b6   ppp 
+  b7   ppx 
+  b8   ppp 
+  r1   ppp 
+  r2   ppp 
+  i1   ppp 
+  i2   ppp 
+  i3   ppp 
+  Spalten: b27-q4_0-80k-Q/an

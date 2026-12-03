@@ -1,0 +1,61 @@
+{
+ "schritt": "n1-restart-gueltig",
+ "aktion": "restart",
+ "erwartung": "inject= verify= memfd=True",
+ "bis_health_s": 5.26,
+ "mem_vor": {
+  "MemAvailable": 8.3,
+  "MemFree": 1.94,
+  "Cached": 28.13,
+  "Shmem": 21.44
+ },
+ "speicher_waehrend": {
+  "min_MemAvailable_GB": 8.3,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 6.75,
+  "max_belegt_GB": 24.31
+ },
+ "mem_nach": {
+  "MemAvailable": 8.49,
+  "MemFree": 2.73,
+  "Cached": 27.52,
+  "Shmem": 21.44
+ },
+ "unit": {
+  "ActiveState": "active",
+  "MainPID": "464690",
+  "NFileDescriptorStore": "1",
+  "NRestarts": "0"
+ },
+ "journal": "[redacted: 896 chars]",
+ "fall": "n1-restart-gueltig",
+ "ok": true,
+ "store_vor": [
+  [
+   "llama-experten",
+   1280
+  ]
+ ],
+ "store_nach": [
+  [
+   "llama-experten",
+   1280
+  ]
+ ],
+ "pruef": {
+  "log": {
+   "wiederhergestellt": true
+  },
+  "store_anzahl": true,
+  "inode_neu": true,
+  "antwort_gleich_ref": true,
+  "shmem_max_unter_23gb": true
+ },
+ "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+ "speicher": {
+  "min_MemAvailable_GB": 8.3,
+  "max_Shmem_GB": 21.44,
+  "max_Cached_ohne_Shmem_GB": 6.75,
+  "max_belegt_GB": 24.31
+ }
+}

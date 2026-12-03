@@ -1,0 +1,50 @@
+{
+ "exe": "/opt/polystrata/current/bin/strata-poly",
+ "cwd": "/opt/polystrata/current/terminal",
+ "tokenizer": "/opt/polystrata/current/tokenizer/tokenizer",
+ "model_name": "qwen3.6-35b-a3b",
+ "aliases": [
+  "qwen3.6-35b-a3b",
+  "qwen3.6-35b-a3b-poly"
+ ],
+ "port": 8095,
+ "host": "127.0.0.1",
+ "mtp": false,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "repetition_penalty": 1.0
+ },
+ "log": "~/bench/mtp-gleich-20261129/lauf/engine-w1b.log",
+ "env": {
+  "STRATA_ROUTE_TAIL_SKIP": "0"
+ },
+ "args": [
+  "--model",
+  "~/models/Qwen3.6-35B-A3B-MTP-UD-Q4_K_XL.gguf",
+  "--max-context",
+  "131072",
+  "--kv",
+  "fp16",
+  "--vram-reserve-mib",
+  "512",
+  "--expert-profile",
+  "~/bench/mtp-gleich-20261129/lauf/profile-w1b.txt",
+  "--tail-skip",
+  "0",
+  "--skip-weight",
+  "0",
+  "--route-top",
+  "0",
+  "--cache-bias",
+  "0",
+  "--window",
+  "1",
+  "--lookup",
+  "0",
+  "--no-draft"
+ ]
+}

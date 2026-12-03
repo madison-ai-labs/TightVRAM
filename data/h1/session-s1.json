@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "source_repo": "https://github.com/ggml-org/llama.cpp",
+  "commit": "a866b4ade63921826c530307a368fbca3a334a0b",
+  "seed": 1,
+  "scale": 1.0,
+  "generator": "h5_session_gen.py",
+  "n_messages": 73,
+  "n_user": 8
+ },
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "bash",
+    "description": "Run a read-only shell command in the repository root and return stdout+stderr.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "command": {
+       "type": "string",
+       "description": "The command to run"
+      }
+     },
+     "required": [
+      "command"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_file",
+    "description": "Read a line range of a file in the repository.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "path": {
+       "type": "string"
+      },
+      "start": {
+       "type": "integer"
+      },
+      "end": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "path",
+      "start",
+      "end"
+     ]
+    }
+   }
+  }
+ ],
+ "messages": "[redacted: 206516 chars]"
+}

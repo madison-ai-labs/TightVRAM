@@ -1,0 +1,37 @@
+{
+ "art": "kontrollmessung",
+ "werkzeug": "tool-test.py",
+ "tool_test_sha256": "a8f4ffd66d3cf50e815c59d8e2ef81e0ccdcd3cfdf4d07e9cbfcc6df3fe156b8",
+ "tool_test": "~/bench/kontrolle-tools/tool-test.py",
+ "profil": "qwen3-4b-abl",
+ "engine": "llama",
+ "against": "llama-server.service",
+ "profile_hash_erwartet": "ea3e2d247a23",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "think": true,
+ "port": 8080,
+ "build": "version: 0.9.0-dev (build 12156, commit 45b6604b2)",
+ "exe": "/opt/llama.cpp/b12156-45b6604b2-pf-memfd/llama-server",
+ "beginn": "2026-11-29T20:01:54+01:00",
+ "ende": "2026-11-29T20:14:21+01:00",
+ "vorher": {
+  "profil": "qwen3-4b-abl",
+  "profile_hash": "ea3e2d247a2390437b99944b10af69eea6e989329079dc9d9c63692168926c60",
+  "pid": 55105,
+  "seit": "Sun 2026-11-29 15:58:31 CET",
+  "alias": "qwen3-4b-abliterated"
+ },
+ "nachher": {
+  "profil": "qwen3-4b-abl",
+  "profile_hash": "ea3e2d247a2390437b99944b10af69eea6e989329079dc9d9c63692168926c60",
+  "pid": 55105,
+  "seit": "Sun 2026-11-29 15:58:31 CET",
+  "alias": "qwen3-4b-abliterated"
+ },
+ "fertig": true,
+ "grund": null
+}

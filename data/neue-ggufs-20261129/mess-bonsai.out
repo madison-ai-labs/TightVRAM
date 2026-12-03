@@ -1,0 +1,32 @@
+33 MiB
+== bonsai-c32768-u512: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 32768 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload
+start gescheitert: 0.02.856.401 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 149.62 MiB on device 0: cudaMalloc failed: out of memory
+== bonsai-c24576-u512: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 24576 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload
+  prompt.json: pp 914.3 t/s bei 9160 Token, tg 51.33 t/s bei 88 Token, draft -/-
+  antwort: Die vorliegenden Zeilen listet 399 konsecutive Datenpunkte auf, bei denen jeweils ein Messwert einem spezifischen Einheit (0 bis 12) zugeordnet ist und alle Ein
+  prompt-tg.json: pp 329.0 t/s bei 49 Token, tg 55.98 t/s bei 256 Token, draft -/-
+  antwort: ```python import csv from typing import Dict, Any, List   def calculate_grouped_means(     csv_path: str,     group_by: str,     value_column: str ) -> Dict[str
+  peak 7569 MiB, prozess 7528 MiB, total 7839, frei 270; pid 49366
+== bonsai-c16384-u512: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 16384 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload
+  prompt.json: pp 911.0 t/s bei 9160 Token, tg 51.39 t/s bei 104 Token, draft -/-
+  antwort: Die Zeilen enthalten eine sequenzielle Liste von 400 Messdaten (von Zeile 0 bis Zeile 399), bei denen jeweils ein Messwert in einer von zwölf sich zyklisch wied
+  prompt-tg.json: pp 326.3 t/s bei 49 Token, tg 55.99 t/s bei 256 Token, draft -/-
+  antwort: ```python import csv import os from typing import Dict, List, Tuple   def calculate_grouped_mean(     filepath: str,     group_column: str,     value_column: st
+  peak 7049 MiB, prozess 7008 MiB, total 7839, frei 790; pid 49616
+GEWAEHLT bonsai: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf --alias ternary-bonsai-2.5-27b -ngl 99 -fa on -t 10 -b 2048 -ub 512 -c 16384 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload
+== bonsai-mtp-c24576-u128: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf --alias ternary-bonsai-2.5-27b-mtp -ngl 99 -fa on -t 10 -b 2048 -ub 128 -c 24576 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload --spec-type draft-mtp
+start gescheitert: 0.03.048.588 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 448.88 MiB on device 0: cudaMalloc failed: out of memory
+== bonsai-mtp-c16384-u128: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf --alias ternary-bonsai-2.5-27b-mtp -ngl 99 -fa on -t 10 -b 2048 -ub 128 -c 16384 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload --spec-type draft-mtp
+  prompt.json: pp 813.3 t/s bei 9160 Token, tg 73.33 t/s bei 103 Token, draft 50/106
+  antwort: Die vorliegenden Zeilen enthalten 400 aufeinanderfolgende Messwerte (von Zeile 0 bis 399) für zwanzig verschiedene Einheiten, wobei die Einheiten in einem zykli
+  prompt-tg.json: pp 268.7 t/s bei 49 Token, tg 108.16 t/s bei 256 Token, draft 157/195
+  antwort: ```python import csv from typing import Dict, List, Any   def group_and_average(csv_file: str, group_col: str, value_col: str) -> Dict[str, float]:     """     
+  peak 7559 MiB, prozess 7518 MiB, total 7839, frei 280; pid 49854
+== bonsai-mtp-c12288-u128: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf --alias ternary-bonsai-2.5-27b-mtp -ngl 99 -fa on -t 10 -b 2048 -ub 128 -c 12288 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload --spec-type draft-mtp
+  prompt.json: pp 810.1 t/s bei 9160 Token, tg 69.90 t/s bei 93 Token, draft 42/100
+  antwort: Die Zeilen enthalten eine fortlaufende Liste von Messdaten, bei der jeder Eintrag einen spezifischen Wert, die entsprechende Einheitenangabe (cycelisch von 0 bi
+  prompt-tg.json: pp 267.5 t/s bei 49 Token, tg 101.02 t/s bei 256 Token, draft 150/210
+  antwort: ```python import csv from collections import defaultdict from typing import Optional, Union   def calculate_group_mean(     file_path: str,     group_column: st
+  peak 7289 MiB, prozess 7248 MiB, total 7839, frei 550; pid 50035
+GEWAEHLT bonsai-mtp: -m ~/models/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf --alias ternary-bonsai-2.5-27b-mtp -ngl 99 -fa on -t 10 -b 2048 -ub 128 -c 12288 -np 1 --fit off --cache-ram 4096 --mmproj ~/models/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf --no-mmproj-offload --spec-type draft-mtp
+FERTIG

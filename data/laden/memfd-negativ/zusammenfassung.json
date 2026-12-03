@@ -1,0 +1,527 @@
+[
+ {
+  "fall": "n0-start",
+  "ok": true,
+  "bis_health_s": 17.32,
+  "store_vor": [],
+  "store_nach": [
+   [
+    "llama-experten",
+    1280
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.51,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 22.95,
+   "max_belegt_GB": 24.1
+  },
+  "mem_nach": {
+   "MemAvailable": 8.51,
+   "MemFree": 2.17,
+   "Cached": 28.1,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n1-restart-gueltig",
+  "ok": true,
+  "bis_health_s": 5.26,
+  "store_vor": [
+   [
+    "llama-experten",
+    1280
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    1280
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "wiederhergestellt": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.3,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 6.75,
+   "max_belegt_GB": 24.31
+  },
+  "mem_nach": {
+   "MemAvailable": 8.49,
+   "MemFree": 2.73,
+   "Cached": 27.52,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n2-version",
+  "ok": true,
+  "bis_health_s": 18.97,
+  "store_vor": [
+   [
+    "llama-experten",
+    1280
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    18695
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: version": true,
+    "ungueltig: Formatversion": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.16,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 6.09,
+   "max_belegt_GB": 24.45
+  },
+  "mem_nach": {
+   "MemAvailable": 8.17,
+   "MemFree": 2.67,
+   "Cached": 27.26,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n2-complete",
+  "ok": true,
+  "bis_health_s": 19.47,
+  "store_vor": [
+   [
+    "llama-experten",
+    18695
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    4482
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: complete": true,
+    "ungueltig: nicht vollstaendig": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 7.98,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.84,
+   "max_belegt_GB": 24.63
+  },
+  "mem_nach": {
+   "MemAvailable": 8.28,
+   "MemFree": 3.04,
+   "Cached": 27.0,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n2-identity",
+  "ok": true,
+  "bis_health_s": 18.76,
+  "store_vor": [
+   [
+    "llama-experten",
+    4482
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    5527
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: identity": true,
+    "ungueltig: Modellidentitaet": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.1,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.59,
+   "max_belegt_GB": 24.51
+  },
+  "mem_nach": {
+   "MemAvailable": 8.53,
+   "MemFree": 3.41,
+   "Cached": 26.88,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n2-layout",
+  "ok": true,
+  "bis_health_s": 18.75,
+  "store_vor": [
+   [
+    "llama-experten",
+    5527
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    19762
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: layout": true,
+    "ungueltig: Tensorlayout": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.3,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.46,
+   "max_belegt_GB": 24.31
+  },
+  "mem_nach": {
+   "MemAvailable": 8.41,
+   "MemFree": 3.41,
+   "Cached": 26.77,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n2-content-in",
+  "ok": true,
+  "bis_health_s": 18.76,
+  "store_vor": [
+   [
+    "llama-experten",
+    19762
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    239
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: content-in": true,
+    "ungueltig: Inhalt weicht von der GGUF ab": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true,
+    "veroeffentlicht (FDSTORE=1)": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.18,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.34,
+   "max_belegt_GB": 24.43
+  },
+  "mem_nach": {
+   "MemAvailable": 8.19,
+   "MemFree": 3.31,
+   "Cached": 26.64,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n3-content-out-stichprobe",
+  "ok": true,
+  "bis_health_s": 5.13,
+  "store_vor": [
+   [
+    "llama-experten",
+    239
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    239
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "memfd-inject: content-out": true,
+    "wiederhergestellt": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.0,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.21,
+   "max_belegt_GB": 24.61
+  },
+  "mem_nach": {
+   "MemAvailable": 8.26,
+   "MemFree": 3.37,
+   "Cached": 26.65,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n4-content-out-vollpruefung",
+  "ok": true,
+  "bis_health_s": 18.65,
+  "store_vor": [
+   [
+    "llama-experten",
+    239
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    13718
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "Vollpruefung: Abweichung": true,
+    "ungueltig: Inhalt weicht von der GGUF ab (Vollpruefung)": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true,
+    "neu angelegt": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.07,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.21,
+   "max_belegt_GB": 24.54
+  },
+  "mem_nach": {
+   "MemAvailable": 8.38,
+   "MemFree": 3.62,
+   "Cached": 26.52,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n5-vollpruefung-sauber",
+  "ok": true,
+  "bis_health_s": 12.19,
+  "store_vor": [
+   [
+    "llama-experten",
+    13718
+   ]
+  ],
+  "store_nach": [
+   [
+    "llama-experten",
+    13718
+   ]
+  ],
+  "pruef": {
+   "log": {
+    "Vollpruefung:": true,
+    "gleich": true,
+    "wiederhergestellt": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.19,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.25,
+   "max_belegt_GB": 24.42
+  },
+  "mem_nach": {
+   "MemAvailable": 8.41,
+   "MemFree": 3.5,
+   "Cached": 26.68,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "n6-ohne-env",
+  "ok": true,
+  "bis_health_s": 16.33,
+  "store_vor": [
+   [
+    "llama-experten",
+    13718
+   ]
+  ],
+  "store_nach": [],
+  "pruef": {
+   "log": {
+    "dieser Start nutzt keinen memfd": true,
+    "Seiten freigegeben (punch hole, st_blocks 0); FDSTOREREMOVE gesendet, von systemd bestaetigt": true
+   },
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": "    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\ndef main",
+  "speicher": {
+   "min_MemAvailable_GB": 8.21,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 5.24,
+   "max_belegt_GB": 24.4
+  },
+  "mem_nach": {
+   "MemAvailable": 8.51,
+   "MemFree": 4.01,
+   "Cached": 26.26,
+   "Shmem": 21.44
+  }
+ },
+ {
+  "fall": "kill-beim-befuellen",
+  "ok": false,
+  "pruef": {
+   "store_leer_nach_kill": true,
+   "shmem_frei_nach_kill": false,
+   "zweimal_neu_angelegt": true,
+   "nichts_wiederhergestellt": true,
+   "veroeffentlicht": true,
+   "store_1_nach_neustart": true,
+   "antwort_gleich_ref": true
+  },
+  "mem_basis": {
+   "MemAvailable": 31.67,
+   "MemFree": 27.15,
+   "Cached": 4.83,
+   "Shmem": 0.01
+  },
+  "mem_beim_kill": {
+   "MemAvailable": 10.51,
+   "MemFree": 6.26,
+   "Cached": 24.8,
+   "Shmem": 20.23
+  },
+  "mem_1s_nach_kill": {
+   "MemAvailable": 11.0,
+   "MemFree": 6.76,
+   "Cached": 8.76,
+   "Shmem": 4.19
+  },
+  "unit_1s_nach_kill": {
+   "ActiveState": "active",
+   "MainPID": "465724",
+   "NFileDescriptorStore": "0",
+   "NRestarts": "0"
+  },
+  "store_1s_nach_kill": [],
+  "bis_health_ab_kill_s": 20.84,
+  "store_nach": [
+   [
+    "llama-experten",
+    9631
+   ]
+  ],
+  "journal": "[redacted: 1073 chars]"
+ },
+ {
+  "fall": "n7-stopp",
+  "ok": true,
+  "bis_health_s": null,
+  "store_vor": [
+   [
+    "llama-experten",
+    9631
+   ]
+  ],
+  "store_nach": [],
+  "pruef": {
+   "log": {},
+   "store_anzahl": true,
+   "inode_neu": true,
+   "antwort_gleich_ref": true,
+   "shmem_max_unter_23gb": true
+  },
+  "antwort": null,
+  "speicher": {
+   "min_MemAvailable_GB": 8.1,
+   "max_Shmem_GB": 21.44,
+   "max_Cached_ohne_Shmem_GB": 4.3,
+   "max_belegt_GB": 24.51
+  },
+  "mem_nach": {
+   "MemAvailable": 31.6,
+   "MemFree": 27.6,
+   "Cached": 4.31,
+   "Shmem": 0.01
+  }
+ }
+]
