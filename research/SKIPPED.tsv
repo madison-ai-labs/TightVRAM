@@ -1,0 +1,454 @@
+path	reason	bytes
+data/bild-latenz/bilder/code-1024.jpg	excluded	94159
+data/bild-latenz/bilder/code-1280.jpg	excluded	127431
+data/bild-latenz/bilder/code-1280.png	excluded	232839
+data/bild-latenz/bilder/code-2560.png	excluded	494080
+data/bild-latenz/bilder/code-512.jpg	excluded	29575
+data/bild-latenz/bilder/code-768.jpg	excluded	57615
+data/bild-latenz/bilder/code-crop-1024.jpg	excluded	118100
+data/bild-latenz/bilder/diagramm-1024.jpg	excluded	77610
+data/bild-latenz/bilder/diagramm-1280.jpg	excluded	99863
+data/bild-latenz/bilder/diagramm-1280.png	excluded	137451
+data/bild-latenz/bilder/diagramm-2560.png	excluded	355075
+data/bild-latenz/bilder/diagramm-512.jpg	excluded	29809
+data/bild-latenz/bilder/diagramm-768.jpg	excluded	51989
+data/bild-latenz/bilder/fehler-1024.jpg	excluded	156651
+data/bild-latenz/bilder/fehler-1280.jpg	excluded	224231
+data/bild-latenz/bilder/fehler-1280.png	excluded	363546
+data/bild-latenz/bilder/fehler-2560.png	excluded	633306
+data/bild-latenz/bilder/fehler-512.jpg	excluded	46520
+data/bild-latenz/bilder/fehler-768.jpg	excluded	97076
+data/bild-latenz/bilder/foto-1024.jpg	excluded	69124
+data/bild-latenz/bilder/foto-1280.jpg	excluded	98786
+data/bild-latenz/bilder/foto-1280.png	excluded	1003497
+data/bild-latenz/bilder/foto-2560.png	excluded	4401357
+data/bild-latenz/bilder/foto-512.jpg	excluded	25591
+data/bild-latenz/bilder/foto-768.jpg	excluded	45070
+data/bild-latenz/bilder/leiter-1024.jpg	excluded	138247
+data/bild-latenz/bilder/leiter-1280.jpg	excluded	197383
+data/bild-latenz/bilder/leiter-1280.png	excluded	259984
+data/bild-latenz/bilder/leiter-2560.png	excluded	609913
+data/bild-latenz/bilder/leiter-512.jpg	excluded	47846
+data/bild-latenz/bilder/leiter-768.jpg	excluded	93208
+data/bild-latenz/bilder/manifest.json	excluded	216584
+data/bild-latenz/bilder/tabelle-1024.jpg	excluded	126734
+data/bild-latenz/bilder/tabelle-1280.jpg	excluded	171295
+data/bild-latenz/bilder/tabelle-1280.png	excluded	215762
+data/bild-latenz/bilder/tabelle-2560.png	excluded	458297
+data/bild-latenz/bilder/tabelle-512.jpg	excluded	43037
+data/bild-latenz/bilder/tabelle-768.jpg	excluded	82101
+data/bild-latenz/bilder/tabelle-crop-1024.jpg	excluded	85115
+data/bild-latenz/bilder/webseite-1024.jpg	excluded	130241
+data/bild-latenz/bilder/webseite-1280.jpg	excluded	177514
+data/bild-latenz/bilder/webseite-1280.png	excluded	238788
+data/bild-latenz/bilder/webseite-2560.png	excluded	508220
+data/bild-latenz/bilder/webseite-512.jpg	excluded	45395
+data/bild-latenz/bilder/webseite-768.jpg	excluded	86363
+data/bild-latenz/mac-vision/bin/liblev.dylib	binary	33488
+data/bild-latenz/mac-vision/bin/visionbench	binary	335320
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40291
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40450
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	12169
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	12036
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	44290
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	44291
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	37989
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37851
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	45483
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	45527
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	38207
+data/bild-latenz/mac-vision/raw/ocr-run2/code-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	38064
+data/bild-latenz/mac-vision/raw/ocr-run2/code-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	53397
+data/bild-latenz/mac-vision/raw/ocr-run2/code-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	51987
+data/bild-latenz/mac-vision/raw/ocr-run2/code-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40199
+data/bild-latenz/mac-vision/raw/ocr-run2/code-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40150
+data/bild-latenz/mac-vision/raw/ocr-run2/code-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	3954
+data/bild-latenz/mac-vision/raw/ocr-run2/code-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	7006
+data/bild-latenz/mac-vision/raw/ocr-run2/code-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr-run2/code-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	853
+data/bild-latenz/mac-vision/raw/ocr-run2/code-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	24324
+data/bild-latenz/mac-vision/raw/ocr-run2/code-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	23974
+data/bild-latenz/mac-vision/raw/ocr-run2/code-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2109
+data/bild-latenz/mac-vision/raw/ocr-run2/code-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2098
+data/bild-latenz/mac-vision/raw/ocr-run2/code-crop-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	19897
+data/bild-latenz/mac-vision/raw/ocr-run2/code-crop-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	19774
+data/bild-latenz/mac-vision/raw/ocr-run2/code-crop-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	18696
+data/bild-latenz/mac-vision/raw/ocr-run2/code-crop-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	18665
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	9483
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	9491
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	6707
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	6634
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10502
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10543
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8724
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	8711
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10422
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10475
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8738
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	8709
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10739
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10755
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	9563
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	9553
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	4031
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	4055
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	853
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	856
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10017
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10062
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2213
+data/bild-latenz/mac-vision/raw/ocr-run2/diagramm-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2160
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	38112
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37011
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	29744
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	29413
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40064
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39104
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40347
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40242
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	41499
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40782
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40472
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40364
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	43455
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	43027
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40876
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40823
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	16023
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14273
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	858
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	853
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	32263
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	33206
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	6053
+data/bild-latenz/mac-vision/raw/ocr-run2/fehler-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	5910
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	852
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	853
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	852
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	845
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	856
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	854
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	853
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	855
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	857
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	855
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	847
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	844
+data/bild-latenz/mac-vision/raw/ocr-run2/foto-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	53586
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	67757
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	11588
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	11423
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	74961
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	80362
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22258
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	21991
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	82871
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	82415
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22171
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	21839
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	87327
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	87129
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	51765
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	51751
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	11386
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	18568
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	844
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	35195
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	49116
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	3983
+data/bild-latenz/mac-vision/raw/ocr-run2/leiter-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	3905
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	39749
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37798
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	25849
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	25218
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40806
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39955
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30718
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30360
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40124
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39416
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30411
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30032
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40827
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40274
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30904
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30690
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	25069
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	28228
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	847
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40499
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	38650
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	12406
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	11990
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-crop-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10688
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-crop-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10704
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-crop-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8014
+data/bild-latenz/mac-vision/raw/ocr-run2/tabelle-crop-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	7929
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	27484
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	27527
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	14414
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14320
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	28782
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	28633
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22645
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	22573
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	29037
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	29015
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22968
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	22841
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30103
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30142
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2765
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2766
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	14533
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14618
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	1393
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	1387
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	23400
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	23796
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	4613
+data/bild-latenz/mac-vision/raw/ocr-run2/webseite-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	4433
+data/bild-latenz/mac-vision/raw/ocr/code-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40292
+data/bild-latenz/mac-vision/raw/ocr/code-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40458
+data/bild-latenz/mac-vision/raw/ocr/code-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	12172
+data/bild-latenz/mac-vision/raw/ocr/code-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	12038
+data/bild-latenz/mac-vision/raw/ocr/code-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	44287
+data/bild-latenz/mac-vision/raw/ocr/code-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	44309
+data/bild-latenz/mac-vision/raw/ocr/code-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	37978
+data/bild-latenz/mac-vision/raw/ocr/code-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37862
+data/bild-latenz/mac-vision/raw/ocr/code-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	45494
+data/bild-latenz/mac-vision/raw/ocr/code-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	45522
+data/bild-latenz/mac-vision/raw/ocr/code-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	38200
+data/bild-latenz/mac-vision/raw/ocr/code-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	38074
+data/bild-latenz/mac-vision/raw/ocr/code-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	53403
+data/bild-latenz/mac-vision/raw/ocr/code-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	51994
+data/bild-latenz/mac-vision/raw/ocr/code-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40191
+data/bild-latenz/mac-vision/raw/ocr/code-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40148
+data/bild-latenz/mac-vision/raw/ocr/code-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	3950
+data/bild-latenz/mac-vision/raw/ocr/code-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	6994
+data/bild-latenz/mac-vision/raw/ocr/code-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	840
+data/bild-latenz/mac-vision/raw/ocr/code-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	843
+data/bild-latenz/mac-vision/raw/ocr/code-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	24329
+data/bild-latenz/mac-vision/raw/ocr/code-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	23974
+data/bild-latenz/mac-vision/raw/ocr/code-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2096
+data/bild-latenz/mac-vision/raw/ocr/code-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2092
+data/bild-latenz/mac-vision/raw/ocr/code-crop-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	19906
+data/bild-latenz/mac-vision/raw/ocr/code-crop-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	19775
+data/bild-latenz/mac-vision/raw/ocr/code-crop-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	18698
+data/bild-latenz/mac-vision/raw/ocr/code-crop-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	18667
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	9487
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	9482
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	6717
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	6632
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10503
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10528
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8732
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	8708
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10437
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10464
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8750
+data/bild-latenz/mac-vision/raw/ocr/diagramm-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	8704
+data/bild-latenz/mac-vision/raw/ocr/diagramm-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10741
+data/bild-latenz/mac-vision/raw/ocr/diagramm-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10743
+data/bild-latenz/mac-vision/raw/ocr/diagramm-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	9563
+data/bild-latenz/mac-vision/raw/ocr/diagramm-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	9560
+data/bild-latenz/mac-vision/raw/ocr/diagramm-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	4018
+data/bild-latenz/mac-vision/raw/ocr/diagramm-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	4053
+data/bild-latenz/mac-vision/raw/ocr/diagramm-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr/diagramm-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr/diagramm-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10010
+data/bild-latenz/mac-vision/raw/ocr/diagramm-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10057
+data/bild-latenz/mac-vision/raw/ocr/diagramm-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2216
+data/bild-latenz/mac-vision/raw/ocr/diagramm-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2160
+data/bild-latenz/mac-vision/raw/ocr/fehler-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	38107
+data/bild-latenz/mac-vision/raw/ocr/fehler-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37007
+data/bild-latenz/mac-vision/raw/ocr/fehler-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	29738
+data/bild-latenz/mac-vision/raw/ocr/fehler-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	29418
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40063
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39114
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40361
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40249
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	41498
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40788
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40484
+data/bild-latenz/mac-vision/raw/ocr/fehler-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40376
+data/bild-latenz/mac-vision/raw/ocr/fehler-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	43441
+data/bild-latenz/mac-vision/raw/ocr/fehler-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	43041
+data/bild-latenz/mac-vision/raw/ocr/fehler-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40890
+data/bild-latenz/mac-vision/raw/ocr/fehler-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40820
+data/bild-latenz/mac-vision/raw/ocr/fehler-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	16036
+data/bild-latenz/mac-vision/raw/ocr/fehler-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14283
+data/bild-latenz/mac-vision/raw/ocr/fehler-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	842
+data/bild-latenz/mac-vision/raw/ocr/fehler-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/fehler-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	32265
+data/bild-latenz/mac-vision/raw/ocr/fehler-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	33210
+data/bild-latenz/mac-vision/raw/ocr/fehler-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	6056
+data/bild-latenz/mac-vision/raw/ocr/fehler-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	5913
+data/bild-latenz/mac-vision/raw/ocr/foto-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	852
+data/bild-latenz/mac-vision/raw/ocr/foto-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	851
+data/bild-latenz/mac-vision/raw/ocr/foto-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	844
+data/bild-latenz/mac-vision/raw/ocr/foto-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	847
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	845
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	844
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	850
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	845
+data/bild-latenz/mac-vision/raw/ocr/foto-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/foto-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr/foto-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	852
+data/bild-latenz/mac-vision/raw/ocr/foto-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	847
+data/bild-latenz/mac-vision/raw/ocr/foto-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	852
+data/bild-latenz/mac-vision/raw/ocr/foto-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/foto-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	849
+data/bild-latenz/mac-vision/raw/ocr/foto-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	840
+data/bild-latenz/mac-vision/raw/ocr/foto-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	847
+data/bild-latenz/mac-vision/raw/ocr/foto-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr/foto-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	850
+data/bild-latenz/mac-vision/raw/ocr/foto-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	841
+data/bild-latenz/mac-vision/raw/ocr/foto-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/leiter-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	53575
+data/bild-latenz/mac-vision/raw/ocr/leiter-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	67759
+data/bild-latenz/mac-vision/raw/ocr/leiter-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	11588
+data/bild-latenz/mac-vision/raw/ocr/leiter-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	11426
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	74963
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	80366
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22263
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	21990
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	82861
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	82423
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22164
+data/bild-latenz/mac-vision/raw/ocr/leiter-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	21848
+data/bild-latenz/mac-vision/raw/ocr/leiter-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	87319
+data/bild-latenz/mac-vision/raw/ocr/leiter-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	87132
+data/bild-latenz/mac-vision/raw/ocr/leiter-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	51778
+data/bild-latenz/mac-vision/raw/ocr/leiter-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	51754
+data/bild-latenz/mac-vision/raw/ocr/leiter-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	11387
+data/bild-latenz/mac-vision/raw/ocr/leiter-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	18568
+data/bild-latenz/mac-vision/raw/ocr/leiter-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	843
+data/bild-latenz/mac-vision/raw/ocr/leiter-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	848
+data/bild-latenz/mac-vision/raw/ocr/leiter-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	35201
+data/bild-latenz/mac-vision/raw/ocr/leiter-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	49112
+data/bild-latenz/mac-vision/raw/ocr/leiter-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	3987
+data/bild-latenz/mac-vision/raw/ocr/leiter-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	3900
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	39750
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	37794
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	25838
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	25217
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40812
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39957
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30719
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30362
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40140
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	39424
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30402
+data/bild-latenz/mac-vision/raw/ocr/tabelle-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30045
+data/bild-latenz/mac-vision/raw/ocr/tabelle-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40833
+data/bild-latenz/mac-vision/raw/ocr/tabelle-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	40286
+data/bild-latenz/mac-vision/raw/ocr/tabelle-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30897
+data/bild-latenz/mac-vision/raw/ocr/tabelle-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30696
+data/bild-latenz/mac-vision/raw/ocr/tabelle-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	25071
+data/bild-latenz/mac-vision/raw/ocr/tabelle-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	28233
+data/bild-latenz/mac-vision/raw/ocr/tabelle-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	846
+data/bild-latenz/mac-vision/raw/ocr/tabelle-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	841
+data/bild-latenz/mac-vision/raw/ocr/tabelle-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	40505
+data/bild-latenz/mac-vision/raw/ocr/tabelle-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	38649
+data/bild-latenz/mac-vision/raw/ocr/tabelle-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	12413
+data/bild-latenz/mac-vision/raw/ocr/tabelle-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	11992
+data/bild-latenz/mac-vision/raw/ocr/tabelle-crop-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	10686
+data/bild-latenz/mac-vision/raw/ocr/tabelle-crop-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	10712
+data/bild-latenz/mac-vision/raw/ocr/tabelle-crop-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	8013
+data/bild-latenz/mac-vision/raw/ocr/tabelle-crop-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	7929
+data/bild-latenz/mac-vision/raw/ocr/webseite-1024-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	27491
+data/bild-latenz/mac-vision/raw/ocr/webseite-1024-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	27520
+data/bild-latenz/mac-vision/raw/ocr/webseite-1024-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	14409
+data/bild-latenz/mac-vision/raw/ocr/webseite-1024-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14326
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	28764
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	28642
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22643
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	22579
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	29040
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	29022
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	22953
+data/bild-latenz/mac-vision/raw/ocr/webseite-1280-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	22845
+data/bild-latenz/mac-vision/raw/ocr/webseite-2560-png.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	30109
+data/bild-latenz/mac-vision/raw/ocr/webseite-2560-png.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	30151
+data/bild-latenz/mac-vision/raw/ocr/webseite-2560-png.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	2767
+data/bild-latenz/mac-vision/raw/ocr/webseite-2560-png.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	2772
+data/bild-latenz/mac-vision/raw/ocr/webseite-512-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	14532
+data/bild-latenz/mac-vision/raw/ocr/webseite-512-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	14616
+data/bild-latenz/mac-vision/raw/ocr/webseite-512-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	1400
+data/bild-latenz/mac-vision/raw/ocr/webseite-512-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	1395
+data/bild-latenz/mac-vision/raw/ocr/webseite-768-jpg.acc-lc.json	large-dir (OCR per-box raw output, 8 MB total)	23407
+data/bild-latenz/mac-vision/raw/ocr/webseite-768-jpg.acc-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	23795
+data/bild-latenz/mac-vision/raw/ocr/webseite-768-jpg.fast-lc.json	large-dir (OCR per-box raw output, 8 MB total)	4610
+data/bild-latenz/mac-vision/raw/ocr/webseite-768-jpg.fast-nolc.json	large-dir (OCR per-box raw output, 8 MB total)	4428
+data/h2d/h2d	binary	992832
+data/inference-engine-evaluation-20261126/configurations/workload-a.jsonl	excluded	1104745
+data/inference-engine-evaluation-20261126/profiles/calib-corpus.txt	excluded	37814
+data/inference-engine-evaluation-20261126/profiles/workload-calib.jsonl	excluded	39363
+data/inference-engine-evaluation-20261126/quality/kld-corpus.txt	excluded	92632
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-1856-0.5.trace	excluded	1815880
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-1856-0.95.trace	excluded	1815880
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-1856-0.trace	excluded	7222600
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-3840-0.5.trace	excluded	1816160
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-3840-0.95.trace	excluded	1816160
+data/inference-engine-evaluation-20261126/raw/abl-up-tune/out/run-3840-0.trace	excluded	1816160
+data/inference-engine-evaluation-20261126/tightvram-readme-iee.md	excluded	6282
+data/inference-engine-evaluation-20261126/tightvram-readme-kontrolle.md	excluded	1176
+data/inference-engine-evaluation-20261126/tightvram-readme-vision.md	excluded	1251
+data/inference-engine-evaluation-20261126/tightvram-stage.py	excluded	7966
+data/laden/hp	binary	997304
+data/laden/memfd-inject	binary	17712
+data/laden/seal	binary	997104
+data/live-routing-20261129/tools.json	excluded	4182
+data/live-routing-20261201-kv32k/tools.json	excluded	4182
+data/moe-trace/agent-base.json	excluded	3681
+data/moe-trace/h0/Q4_K_M.stdout	excluded	7736
+data/moe-trace/h0/Q4_K_M/h0-union-per-layer.json	excluded	1020567
+data/moe-trace/h0/Q4_K_M/h0-union.md	excluded	9053
+data/moe-trace/h0/UD-Q4_K_XL.stdout	excluded	7740
+data/moe-trace/h0/UD-Q4_K_XL/h0-union-per-layer.json	excluded	1030166
+data/moe-trace/h0/UD-Q4_K_XL/h0-union.md	excluded	9057
+data/moe-trace/moe-trace	excluded	41648
+data/moe-trace/prompts/agent-quelltext.txt	excluded	49612
+data/moe-trace/prompts/agent-tools.txt	excluded	4589
+data/moe-trace/prompts/chat-en.txt	excluded	178
+data/moe-trace/prompts/code-neu.txt	excluded	283
+data/moe-trace/prompts/doku-deutsch.txt	excluded	40762
+data/moe-trace/prompts/meta.json	excluded	356
+data/moe-trace/prompts/review.txt	excluded	30143
+data/moe-trace/agent-base.json	excluded	3681
+data/moe-trace/moe-trace	binary	41648
+data/mtp-fork-check/run3-20261125-170722/modelle/old.gguf.tier	binary	40972
+data/mtp-fork-check/run3-20261125-174153/modelle/old.gguf.tier	binary	40972
+data/reg/reg	binary	997384
+data/sampling-coding-2026-11-15/tools.json	excluded	4182
+data/schnelleres-laden-20261126/memfd/tightvram-stage.py	excluded	3436
+data/stabilitaet-budget2560/memtester.log	excluded	157461
+data/stabilitaet-rssfile-grenze/memtester.log	excluded	720921
+data/stabilitaet/memtester.log	excluded	409903
+data/xmp-on/memtester.log	excluded	5426890
+data/xmp-on/memtester.log	large	5426890
+scripts/bench/gemm	binary	1002944
+scripts/bench/server/llama-profile	excluded	573
+scripts/bench/server/llama-server.service	excluded	767
+scripts/bench/server/profiles/coding.env	excluded	807
+scripts/bench/stream	binary	16752
+data/tensor-transport-20261125/skripte/tt	binary	87192
+data/loadmode/spec-lv5/1-dio_kalt_spec-server.log	private (log level 5 dumps full request bodies incl. agent prompts)	1880555
